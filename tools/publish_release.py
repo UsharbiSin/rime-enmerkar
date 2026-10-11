@@ -28,6 +28,17 @@ def api(path: str, missing_ok: bool = False) -> dict | None:
     return None if value is None else json.loads(value)
 
 
+def find_release(repository: str, tag: str) -> dict | None:
+    response = gh("api", "--paginate", "--slurp",
+                  f"repos/{repository}/releases?per_page=100")
+    pages = json.loads(response)
+    matches = [release for page in pages for release in page
+               if release["tag_name"] == tag]
+    if len(matches) > 1:
+        raise RuntimeError("Multiple releases have the requested tag")
+    return matches[0] if matches else None
+
+
 def publish(root: Path = ROOT) -> bool:
     repository = os.environ.get("GITHUB_REPOSITORY", "")
     revision = os.environ.get("GITHUB_SHA", "")
@@ -42,7 +53,7 @@ def publish(root: Path = ROOT) -> bool:
     current = read_version(root / "VERSION.json")
     tag = format_version(current)
     tag_path = quote(tag, safe="")
-    existing = api(f"repos/{repository}/releases/tags/{tag_path}", missing_ok=True)
+    existing = find_release(repository, tag)
     if existing and not existing["draft"]:
         print(f"Already published: {tag}; no release or tag was changed.")
         return False
