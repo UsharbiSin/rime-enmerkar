@@ -1,6 +1,6 @@
 # 通用配置
 
-[English](common.md) · **中文**
+[𒁾 · 阿卡德语](common.akk.md) · [English](common.md) · **中文**
 
 [中文首页](../../README.zh-CN.md) · [Linux](linux.zh-CN.md) · [macOS](macos.zh-CN.md) ·
 [Windows](windows.zh-CN.md) · [Android](android.zh-CN.md) · [iOS](ios.zh-CN.md)

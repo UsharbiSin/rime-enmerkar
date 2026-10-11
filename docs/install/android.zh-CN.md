@@ -1,6 +1,6 @@
 # Android — Trime（同文输入法）
 
-[English](android.md) · **中文**
+[𒁾 · 阿卡德语](android.akk.md) · [English](android.md) · **中文**
 
 [中文首页](../../README.zh-CN.md) · [通用配置](common.zh-CN.md)
 

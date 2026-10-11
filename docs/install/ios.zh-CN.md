@@ -1,6 +1,6 @@
 # iOS — Hamster（仓输入法）
 
-[English](ios.md) · **中文**
+[𒁾 · 阿卡德语](ios.akk.md) · [English](ios.md) · **中文**
 
 [中文首页](../../README.zh-CN.md) · [通用配置](common.zh-CN.md)
 

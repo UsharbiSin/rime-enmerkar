@@ -1,6 +1,6 @@
 # macOS — Squirrel（鼠须管）
 
-[English](macos.md) · **中文**
+[𒁾 · 阿卡德语](macos.akk.md) · [English](macos.md) · **中文**
 
 [中文首页](../../README.zh-CN.md) · [通用配置](common.zh-CN.md)
 

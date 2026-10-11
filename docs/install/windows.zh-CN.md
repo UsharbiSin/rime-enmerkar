@@ -1,6 +1,6 @@
 # Windows — Weasel（小狼毫）
 
-[English](windows.md) · **中文**
+[𒁾 · 阿卡德语](windows.akk.md) · [English](windows.md) · **中文**
 
 [中文首页](../../README.zh-CN.md) · [通用配置](common.zh-CN.md)
 
