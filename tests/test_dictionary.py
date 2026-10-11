@@ -1,6 +1,8 @@
 # 𒁀𒀀𒊒𒌝.
 import hashlib
 import io
+import os
+import stat
 import json
 from pathlib import Path
 import tempfile
@@ -9,7 +11,7 @@ from unittest.mock import patch
 import xml.etree.ElementTree as ET
 
 from tools.build_dictionary import (NAMESPACE, OGSL_XML_URL, clean_to_safe_ascii,
-                                    extract, load_locked_xml, render, valid_sign)
+                                    atomic_write, extract, load_locked_xml, render, valid_sign)
 
 
 def document(signs: str) -> bytes:
@@ -164,3 +166,31 @@ class DictionaryTests(unittest.TestCase):
                  self.assertRaises(TimeoutError):
                 load_locked_xml(lock, cache_path=cache)
             self.assertEqual(cache.read_bytes(), b"old revision")
+
+    @unittest.skipIf(os.name == "nt", "POSIX file permission semantics")
+    def test_atomic_write_keeps_existing_file_permissions(self):
+        for mode in (0o644, 0o640, 0o600):
+            with self.subTest(mode=mode), tempfile.TemporaryDirectory() as tmp:
+                path = Path(tmp) / "dictionary.yaml"
+                path.write_bytes(b"old")
+                path.chmod(mode)
+                atomic_write(path, b"new")
+                self.assertEqual(path.read_bytes(), b"new")
+                self.assertEqual(stat.S_IMODE(path.stat().st_mode), mode)
+
+    @unittest.skipIf(os.name == "nt", "POSIX file permission semantics")
+    def test_new_generated_file_is_readable(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "dictionary.yaml"
+            atomic_write(path, b"new")
+            self.assertEqual(stat.S_IMODE(path.stat().st_mode), 0o644)
+
+    def test_failed_atomic_replace_preserves_destination(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "dictionary.yaml"
+            path.write_bytes(b"old")
+            with patch("tools.build_dictionary.os.replace", side_effect=PermissionError), \
+                 self.assertRaises(PermissionError):
+                atomic_write(path, b"new")
+            self.assertEqual(path.read_bytes(), b"old")
+            self.assertEqual(list(Path(tmp).iterdir()), [path])

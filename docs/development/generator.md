@@ -58,7 +58,9 @@ ASCII keyboard mappings remain `h c x f j , o` for `ḫ ṣ ṭ š ŋ ʾ ś`.
 
 The output header imports `enmerkar_symbols`. `data/dictionary-stats.json`
 records the entry counts and hashes. `--check` compares exact generated
-bytes with the checked-in files and does not rewrite them.
+bytes with the checked-in files and does not rewrite them. Regeneration
+preserves existing destination permissions; new artifacts use mode `0644`
+on systems with POSIX permissions.
 
 ## Refreshing OGSL
 

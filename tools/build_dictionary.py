@@ -9,6 +9,7 @@ import json
 import os
 from pathlib import Path
 import re
+import stat
 import tempfile
 import unicodedata
 from urllib.request import Request, urlopen
@@ -112,6 +113,10 @@ def render(entries: tuple[tuple[str, str], ...], version: str) -> str:
 
 def atomic_write(path: Path, data: bytes) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
+    try:
+        mode = stat.S_IMODE(path.stat().st_mode)
+    except FileNotFoundError:
+        mode = 0o644
     with tempfile.NamedTemporaryFile(dir=path.parent, prefix=".enmerkar-", delete=False) as f:
         temporary = Path(f.name)
         try:
@@ -122,6 +127,7 @@ def atomic_write(path: Path, data: bytes) -> None:
             temporary.unlink(missing_ok=True)
             raise
     try:
+        os.chmod(temporary, mode)
         os.replace(temporary, path)
     finally:
         temporary.unlink(missing_ok=True)
