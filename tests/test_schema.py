@@ -46,6 +46,8 @@ class SchemaTests(unittest.TestCase):
                                  code, expected], capture_output=True, text=True,
                                 timeout=30)
         self.assertEqual(result.returncode, 0, (code, expected, result.stdout, result.stderr))
+        self.assertNotIn("Error loading table", result.stderr)
+        self.assertNotIn("Error opening table file", result.stderr)
         if committed:
             self.assertIn(f"COMMIT\t{expected}", result.stdout.splitlines())
 

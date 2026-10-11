@@ -36,7 +36,6 @@ engine:
   translators:
     - punct_translator
     - script_translator
-    - table_translator@custom_symbols
 
   filters:
     - uniquifier
@@ -44,12 +43,6 @@ engine:
 recognizer:
   patterns:
     abc: "^;[0-9]$"
-
-custom_symbols:
-  dictionary: enmerkar_symbols
-  enable_sentence: false
-  enable_encoder: false
-  initial_quality: 100
 
 speller:
   alphabet: "abcdefghijklmnopqrstuvwxyz,;AIUEHCXFJO"
