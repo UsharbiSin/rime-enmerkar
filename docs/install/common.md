@@ -1,5 +1,7 @@
 # Shared setup
 
+[𒁾 · Akkadian](common.akk.md) · **English** · [中文](common.zh-CN.md)
+
 [Home](../../README.en.md) · [Linux](linux.md) · [macOS](macos.md) ·
 [Windows](windows.md) · [Android](android.md) · [iOS](ios.md)
 
