@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
 
 from tools.version import (MAX_COMPONENT, format_version, numeral,
                            parse_numeral, parse_version, read_version)
@@ -71,3 +72,42 @@ class VersionTests(unittest.TestCase):
             sync_metadata(root)
             for file in (root / "rime").glob("*.yaml"):
                 self.assertIn('version: "𒁹.𒐕.𒑱"', file.read_text(encoding="utf-8"))
+
+    def test_sync_validates_all_targets_before_writing(self):
+        from tools.version import sync_metadata
+        for invalid in (None, b"no_version: 1\n", b"version: 1\nversion: 2\n", b"\xff"):
+            with self.subTest(invalid=invalid), tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                (root / "rime").mkdir()
+                (root / "VERSION.json").write_text('{"major":1,"minor":60,"patch":0}')
+                schema = root / "rime/enmerkar.schema.yaml"
+                original = b'schema:\n  version: "old"\n'
+                schema.write_bytes(original)
+                symbols = root / "rime/enmerkar_symbols.dict.yaml"
+                if invalid is not None:
+                    symbols.write_bytes(invalid)
+                with self.assertRaises((FileNotFoundError, ValueError, UnicodeDecodeError)):
+                    sync_metadata(root)
+                self.assertEqual(schema.read_bytes(), original)
+                if invalid is not None:
+                    self.assertEqual(symbols.read_bytes(), invalid)
+
+    def test_sync_read_failure_does_not_change_the_first_target(self):
+        from tools.version import sync_metadata
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "rime").mkdir()
+            (root / "VERSION.json").write_text('{"major":1,"minor":60,"patch":0}')
+            schema = root / "rime/enmerkar.schema.yaml"
+            original = b'schema:\n  version: "old"\n'
+            schema.write_bytes(original)
+            read_text = Path.read_text
+
+            def read(path, *args, **kwargs):
+                if path.name == "enmerkar_symbols.dict.yaml":
+                    raise PermissionError(path)
+                return read_text(path, *args, **kwargs)
+
+            with patch.object(Path, "read_text", read), self.assertRaises(PermissionError):
+                sync_metadata(root)
+            self.assertEqual(schema.read_bytes(), original)

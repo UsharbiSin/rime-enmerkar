@@ -75,6 +75,7 @@ def read_version(path: Path = ROOT / "VERSION.json") -> tuple[int, int, int]:
 
 def sync_metadata(root: Path = ROOT) -> None:
     version = format_version(read_version(root / "VERSION.json"))
+    changes = []
     for name, prefix in (("enmerkar.schema.yaml", "  "),
                          ("enmerkar_symbols.dict.yaml", "")):
         path = root / "rime" / name
@@ -83,6 +84,8 @@ def sync_metadata(root: Path = ROOT) -> None:
             f'{prefix}version: "{version}"', path.read_text(encoding="utf-8"))
         if count != 1:
             raise ValueError(f"Expected exactly one version field: {path}")
+        changes.append((path, text))
+    for path, text in changes:
         path.write_text(text, encoding="utf-8")
 
 
