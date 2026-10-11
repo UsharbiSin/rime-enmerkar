@@ -36,3 +36,12 @@ class DocumentationTests(unittest.TestCase):
                     continue
                 with self.subTest(path=path.relative_to(ROOT), target=target):
                     self.assertTrue((path.parent / target.split("#")[0]).exists())
+
+    def test_symbol_shortcut_alternatives_remain_separate(self):
+        pattern = re.compile(r";[A-Za-z0-9,](?: ;[A-Za-z0-9,])*")
+        for name in READMES:
+            text = (ROOT / name).read_text(encoding="utf-8")
+            for code in re.findall(r"`([^`\n]+)`", text):
+                if code.startswith(";") and code != ";":
+                    with self.subTest(name=name, code=code):
+                        self.assertIsNotNone(pattern.fullmatch(code))
