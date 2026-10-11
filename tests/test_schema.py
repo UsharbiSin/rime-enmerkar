@@ -41,15 +41,17 @@ class SchemaTests(unittest.TestCase):
                         "-o", str(cls.probe_binary), *shlex.split(flags)], check=True,
                        capture_output=True, text=True, timeout=90)
 
-    def probe(self, code, expected):
+    def probe(self, code, expected, committed=False):
         result = subprocess.run([str(self.probe_binary), str(self.user), str(self.shared),
                                  code, expected], capture_output=True, text=True,
                                 timeout=30)
         self.assertEqual(result.returncode, 0, (code, expected, result.stdout, result.stderr))
+        if committed:
+            self.assertIn(f"COMMIT\t{expected}", result.stdout.splitlines())
 
     def test_sign_readings(self):
         for code, sign in [("a", "𒀀"), ("en", "𒂗"), ("me", "𒈨"),
-                           ("ir", "𒅕"), ("kar", "𒃸"), ("fa", "𒊭")]:
+                           ("ir", "𒅕"), ("kar", "𒃸"), ("fa", "𒊭"), ("v", "𒄑𒉌")]:
             with self.subTest(code=code): self.probe(code, sign)
 
     def test_symbol_shortcuts(self):
@@ -62,7 +64,13 @@ class SchemaTests(unittest.TestCase):
                 self.probe(code, sign)
 
     def test_numeric_candidate_selection(self):
-        self.probe("a1", "𒀀")
+        self.probe("a1", "𒀀", committed=True)
 
     def test_space_commit(self):
-        self.probe("a ", "𒀀")
+        self.probe("a ", "𒀀", committed=True)
+
+    def test_numeric_only_signs_are_reachable(self):
+        for code, sign in (("noneovereight", "𒑟"),
+                           ("noneoversix", "𒑡"), ("noneoverfour", "𒑢")):
+            with self.subTest(code=code):
+                self.probe(code, sign)

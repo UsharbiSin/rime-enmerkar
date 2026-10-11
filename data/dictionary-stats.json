@@ -1,11 +1,13 @@
 {
-  "dictionary_sha256": "19492ec53debe574929521d0a11a4b244e9361b12d8f4c01ef3c3ec5fb5d719b",
+  "dictionary_sha256": "8496e5f1a8eabfdcbe98c796b836ec64c3586992d2c3d2ff889998c701c2519c",
   "encoded_sign_records": 1913,
-  "entries": 9023,
+  "entries": 9027,
+  "project_numeric_aliases": 4,
   "sign_records": 2389,
   "skipped_empty_readings": 11,
   "skipped_unencoded_or_invalid_signs": 476,
+  "source_reading_pairs": 9023,
   "source_sha256": "c37ef5fd9c9c3f7275e6c741d13bfc79f99f39703e716b0a97fef1859fc7a463",
-  "unique_codes": 8450,
+  "unique_codes": 8453,
   "unique_sign_strings": 1848
 }

@@ -61,6 +61,9 @@ patch:
 | `ir` | 𒅕 |
 | `kar` | 𒃸 |
 | `fa` | 𒊭 |
+| `noneovereight` | 𒑟 |
+| `noneoversix` | 𒑡 |
+| `noneoverfour` | 𒑢 |
 
 | 𒈬 | 𒈬 |
 | --- | --- |

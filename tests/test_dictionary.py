@@ -11,7 +11,7 @@ from unittest.mock import patch
 import xml.etree.ElementTree as ET
 
 from tools.build_dictionary import (NAMESPACE, OGSL_XML_URL, clean_to_safe_ascii,
-                                    atomic_write, extract, load_locked_xml, render, valid_sign)
+                                    atomic_write, extract, load_locked_xml, numeric_reading_alias, render, valid_sign)
 
 
 def document(signs: str) -> bytes:
@@ -194,3 +194,28 @@ class DictionaryTests(unittest.TestCase):
                 atomic_write(path, b"new")
             self.assertEqual(path.read_bytes(), b"old")
             self.assertEqual(list(Path(tmp).iterdir()), [path])
+
+    def test_numeric_readings_have_typeable_project_aliases(self):
+        self.assertEqual(numeric_reading_alias("1/8"), "noneovereight")
+        self.assertEqual(numeric_reading_alias("18"), "noneeight")
+        self.assertEqual(numeric_reading_alias("60"), "nsixzero")
+        for value in ("", "du3", "1/", "1/2/3", "⅓", "1 / 8"):
+            with self.subTest(value=value):
+                self.assertIsNone(numeric_reading_alias(value))
+        result = extract(document(sign("𒑟", "x1245f", "1/8")))
+        self.assertEqual(result.entries, (("𒑟", "18"), ("𒑟", "noneovereight")))
+        self.assertEqual(result.statistics["source_reading_pairs"], 1)
+        self.assertEqual(result.statistics["project_numeric_aliases"], 1)
+
+    def test_every_sign_has_a_nonnumeric_input_code(self):
+        import re
+        from collections import defaultdict
+        from tools.version import ROOT
+        rows = (ROOT / "rime/enmerkar.dict.yaml").read_text(encoding="utf-8")
+        codes = defaultdict(set)
+        for line in rows.split("...\n", 1)[1].splitlines():
+            text, code = line.split("\t")
+            codes[text].update((code, re.sub(r"[0-9v]", "", code)))
+        for sign, choices in codes.items():
+            with self.subTest(sign=sign):
+                self.assertTrue(any(re.fullmatch(r"[a-z,]+", code) for code in choices))
