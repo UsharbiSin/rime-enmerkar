@@ -141,20 +141,33 @@ def load_locked_xml(lock_path: Path, input_path: Path | None = None,
     expected_sha = lock.get("sha256", "")
     if not re.fullmatch(r"[0-9a-f]{64}", expected_sha):
         raise ValueError("𒁾: sha256")
-    target = input_path or cache_path
-    if target and target.exists():
-        if target.stat().st_size > MAX_XML_BYTES:
-            raise ValueError(f"𒁾: {target}")
-        xml = target.read_bytes()
-    elif input_path:
-        raise FileNotFoundError(input_path)
-    else:
-        request = Request(expected_url, headers={"User-Agent":"rime-enmerkar/1"})
-        with urlopen(request, timeout=30) as response:
-            xml = response.read(MAX_XML_BYTES + 1)
-    if len(xml) > MAX_XML_BYTES or hashlib.sha256(xml).hexdigest() != expected_sha:
+    def checked(data: bytes) -> bool:
+        return (len(data) <= MAX_XML_BYTES
+                and hashlib.sha256(data).hexdigest() == expected_sha)
+
+    if input_path is not None:
+        with input_path.open("rb") as source:
+            xml = source.read(MAX_XML_BYTES + 1)
+        if not checked(xml):
+            raise ValueError("𒁾: SHA-256")
+        return xml, lock
+
+    if cache_path is not None:
+        try:
+            with cache_path.open("rb") as source:
+                cached = source.read(MAX_XML_BYTES + 1)
+        except OSError:
+            pass
+        else:
+            if checked(cached):
+                return cached, lock
+
+    request = Request(expected_url, headers={"User-Agent": "rime-enmerkar/1"})
+    with urlopen(request, timeout=30) as response:
+        xml = response.read(MAX_XML_BYTES + 1)
+    if not checked(xml):
         raise ValueError("𒁾: SHA-256")
-    if cache_path and not input_path and not cache_path.exists():
+    if cache_path is not None:
         atomic_write(cache_path, xml)
     return xml, lock
 
