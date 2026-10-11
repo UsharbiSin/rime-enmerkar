@@ -84,11 +84,18 @@ def changes(root: Path, current: tuple[int, int, int]) -> str:
 def build(root: Path = ROOT, destination: Path | None = None,
           change_text: str | None = None) -> Path:
     destination = destination or root / "dist"
-    destination.mkdir(parents=True, exist_ok=True)
     files = collect(root)
     components = read_version(root / "VERSION.json")
     version = format_version(components)
     lock = json.loads(files["data/ogsl.lock.json"])
+    template = (root / ".github/release-template.md").read_text(encoding="utf-8")
+    token = re.compile(r"\{\{(version|source_commit|changes)\}\}")
+    if "{{" in token.sub("", template):
+        raise ValueError("Unresolved release-note placeholder")
+    replacements = {"version": version, "source_commit": lock["source_commit"],
+                    "changes": changes(root, components) if change_text is None else change_text}
+    notes = token.sub(lambda match: replacements[match.group(1)], template)
+    destination.mkdir(parents=True, exist_ok=True)
     archive = destination / "rime-enmerkar.zip"
     with zipfile.ZipFile(archive, "w", compression=zipfile.ZIP_DEFLATED,
                          compresslevel=9) as output:
@@ -111,13 +118,6 @@ def build(root: Path = ROOT, destination: Path | None = None,
         f"{digest((destination / name).read_bytes())}  {name}\n"
         for name in ("rime-enmerkar.zip", "manifest.json"))
     (destination / "SHA256SUMS").write_text(checksum_text, encoding="utf-8")
-    notes = (root / ".github/release-template.md").read_text(encoding="utf-8")
-    replacements = {"version": version, "source_commit": lock["source_commit"],
-                    "changes": changes(root, components) if change_text is None else change_text}
-    for key, value in replacements.items():
-        notes = notes.replace("{{" + key + "}}", value)
-    if "{{" in notes:
-        raise ValueError("Unresolved release-note placeholder")
     (destination / "RELEASE.md").write_text(notes, encoding="utf-8")
     return archive
 
