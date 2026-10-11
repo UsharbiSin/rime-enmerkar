@@ -1,0 +1,93 @@
+name: 𒁀𒀀𒊒𒌝
+
+on:
+  pull_request:
+    branches: ["𒁼", "𒆕"]
+  push:
+    branches: ["𒁼", "𒆕"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: enmerkar-${{ github.workflow }}-${{ github.ref }}
+  queue: max
+  cancel-in-progress: false
+
+env:
+  PYTHONUTF8: "1"
+
+jobs:
+  unit:
+    name: 𒁀𒀀𒊒𒌝 (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, macos-15, windows-2025]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover -s tests -v
+      - run: python -m tools.build_dictionary --check
+      - run: python -m tools.package_release
+
+  rime:
+    name: 𒅆𒀉𒊒𒌝
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y librime-dev librime-bin librime-data g++ pkg-config
+      - run: python -m unittest tests.test_schema -v
+        env:
+          ENMERKAR_REQUIRE_RIME: "1"
+
+  gate:
+    name: 𒁀𒀀𒊒𒌝
+    if: ${{ always() }}
+    needs: [unit, rime]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - env:
+          UNIT_RESULT: ${{ needs.unit.result }}
+          RIME_RESULT: ${{ needs.rime.result }}
+        run: test "$UNIT_RESULT" = success && test "$RIME_RESULT" = success
+
+  publish:
+    name: 𒊭𒉺𒊒𒌝
+    if: >-
+      github.ref == 'refs/heads/𒁼' &&
+      (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    needs: gate
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        with:
+          python-version: "3.12"
+      - run: python -m tools.build_dictionary --check
+      - run: python -m tools.publish_release
+        env:
+          GH_TOKEN: ${{ github.token }}

@@ -1,0 +1,97 @@
+# 𒁾𒊭𒅆𒀉𒊑𒅎.
+schema:
+  schema_id: enmerkar
+  name: "𒂗𒈨𒅕𒃸"
+  version: "𒑱.𒁹.𒑱"
+  author:
+    - "Ported from eggrobin/Enmerkar"
+  description: |
+    𒁾𒊭𒅆𒀉𒊑𒅎.
+    OGSL (Oracc Global Sign List)
+
+switches:
+  - name: ascii_mode
+    reset: 0
+  - name: full_shape
+    reset: 0
+  - name: ascii_punct
+    reset: 1
+
+engine:
+  processors:
+    - ascii_composer
+    - recognizer
+    - key_binder
+    - speller
+    - punctuator
+    - selector
+    - navigator
+    - express_editor
+  segmentors:
+    - ascii_segmentor
+    - matcher
+    - abc_segmentor
+    - punct_segmentor
+    - fallback_segmentor
+  translators:
+    - punct_translator
+    - script_translator
+
+  filters:
+    - uniquifier
+
+recognizer:
+  patterns:
+    abc: "^;[0-9]$"
+
+speller:
+  alphabet: "abcdefghijklmnopqrstuvwxyz,;AIUEHCXFJO"
+  delimiter: " '"
+  algebra:
+    - derive/[0-9v]//
+  auto_select: true
+  auto_select_pattern: "^;[A-Za-z0-9,v]$"
+
+translator:
+  dictionary: enmerkar
+  enable_completion: true
+  enable_encoder: false
+  enable_sentence: false
+  spelling_hints: 99
+
+  preedit_format:
+    - xform/h/ḫ/
+    - xform/c/ṣ/
+    - xform/x/ṭ/
+    - xform/f/š/
+    - xform/j/ŋ/
+    - xform/,/ʾ/
+    - xform/o/ś/
+
+  comment_format:
+    - xform/h/ḫ/
+    - xform/c/ṣ/
+    - xform/x/ṭ/
+    - xform/f/š/
+    - xform/j/ŋ/
+    - xform/,/ʾ/
+    - xform/o/ś/
+    - xform/0/₀/
+    - xform/1/₁/
+    - xform/2/₂/
+    - xform/3/₃/
+    - xform/4/₄/
+    - xform/5/₅/
+    - xform/6/₆/
+    - xform/7/₇/
+    - xform/8/₈/
+    - xform/9/₉/
+    - xform/v/ₓ/
+
+punctuator:
+  import_preset: default
+
+key_binder:
+  bindings:
+    - { when: has_menu, accept: minus, send: Page_Up }
+    - { when: has_menu, accept: equal, send: Page_Down }
