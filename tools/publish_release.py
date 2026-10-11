@@ -12,6 +12,7 @@ from tools.package_release import build
 from tools.version import ROOT, format_version, parse_version, read_version
 
 ASSETS = ("rime-enmerkar.zip", "manifest.json", "SHA256SUMS")
+MAX_TAG_DEPTH = 16
 
 
 def gh(*arguments: str, missing_ok: bool = False) -> str | None:
@@ -37,6 +38,26 @@ def find_release(repository: str, tag: str) -> dict | None:
     if len(matches) > 1:
         raise RuntimeError("Multiple releases have the requested tag")
     return matches[0] if matches else None
+
+
+def resolve_tag_commit(repository: str, reference: dict | None) -> str:
+    seen: set[str] = set()
+    for depth in range(MAX_TAG_DEPTH + 1):
+        target = reference.get("object") if isinstance(reference, dict) else None
+        if not isinstance(target, dict):
+            raise RuntimeError("Invalid release tag reference")
+        revision = target.get("sha")
+        if not isinstance(revision, str) or not re.fullmatch(r"[0-9a-f]{40}", revision):
+            raise RuntimeError("Invalid release tag object identifier")
+        if target.get("type") == "commit":
+            return revision
+        if target.get("type") != "tag":
+            raise RuntimeError("A release tag must resolve to a commit")
+        if revision in seen or depth == MAX_TAG_DEPTH:
+            raise RuntimeError("Cyclic or excessively deep release tag chain")
+        seen.add(revision)
+        reference = api(f"repos/{repository}/git/tags/{revision}")
+    raise RuntimeError("Unresolved release tag reference")
 
 
 def publish(root: Path = ROOT) -> bool:
@@ -66,7 +87,7 @@ def publish(root: Path = ROOT) -> bool:
         if previous_version > current:
             raise RuntimeError("The version is older than an existing release tag")
     ref = api(f"repos/{repository}/git/ref/tags/{tag_path}", missing_ok=True)
-    if ref and (ref["object"]["type"] != "commit" or ref["object"]["sha"] != revision):
+    if ref is not None and resolve_tag_commit(repository, ref) != revision:
         raise RuntimeError("An existing tag points to a different commit")
     if existing and existing["target_commitish"] != revision:
         raise RuntimeError("An existing draft targets a different commit")

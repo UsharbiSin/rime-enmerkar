@@ -72,6 +72,12 @@ for the same target commit, and existing tags are never moved. Drafts are
 looked up in the authenticated, paginated release list so an interrupted
 publication resumes the existing draft rather than creating a duplicate.
 
+Existing lightweight and annotated tags are checked against their final
+commit target. Annotated references are resolved through the Git Tags API,
+following at most 16 tag objects. Cycles, malformed references, non-commit
+targets and commit mismatches stop publication without moving any tag.
+See the [Git Tags API](https://docs.github.com/en/rest/git/tags#get-a-tag).
+
 The publication job alone receives write access to repository contents.
 Pull-request jobs cannot publish. Action dependencies are pinned to commit
 IDs. The release-note template is `.github/release-template.md`.
