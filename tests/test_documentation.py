@@ -7,6 +7,10 @@ from tools.package_release import DOCUMENTS
 from tools.version import ROOT
 
 READMES = ("README.md", "README.en.md", "README.zh-CN.md")
+GUIDES = ("common", "linux", "macos", "windows", "android", "ios")
+LANGUAGES = (("README.md", ".akk.md"),
+             ("README.en.md", ".md"),
+             ("README.zh-CN.md", ".zh-CN.md"))
 
 
 class DocumentationTests(unittest.TestCase):
@@ -19,13 +23,55 @@ class DocumentationTests(unittest.TestCase):
                 self.assertIn(name, DOCUMENTS)
 
     def test_platform_guides_exist(self):
-        for name in READMES:
-            text = (ROOT / name).read_text(encoding="utf-8")
-            for platform in ("linux", "macos", "windows", "android", "ios"):
-                target = f"docs/install/{platform}.md"
-                with self.subTest(name=name, platform=platform):
+        for readme, suffix in LANGUAGES:
+            text = (ROOT / readme).read_text(encoding="utf-8")
+            linked_guides = set(re.findall(
+                r"\]\((docs/install/[^)#]+\.md)\)", text))
+            expected_guides = {
+                f"docs/install/{guide}{suffix}" for guide in GUIDES
+            }
+            with self.subTest(readme=readme):
+                self.assertEqual(linked_guides, expected_guides)
+            for guide in GUIDES:
+                target = f"docs/install/{guide}{suffix}"
+                with self.subTest(readme=readme, guide=guide):
                     self.assertIn(f"]({target})", text)
                     self.assertTrue((ROOT / target).is_file())
+
+    def test_every_guide_returns_to_matching_readme(self):
+        for readme, suffix in LANGUAGES:
+            for guide in GUIDES:
+                path = ROOT / "docs/install" / (guide + suffix)
+                text = path.read_text(encoding="utf-8")
+                with self.subTest(readme=readme, guide=guide):
+                    self.assertIn(f"](../../{readme})", text)
+                    if guide != "common":
+                        self.assertIn(f"](common{suffix})", text)
+                    for other in (".akk.md", ".md", ".zh-CN.md"):
+                        if other != suffix:
+                            self.assertIn(f"]({guide}{other})", text)
+
+    def test_guide_body_uses_matching_internal_language(self):
+        for readme, suffix in LANGUAGES:
+            for guide in GUIDES:
+                text = (ROOT / "docs/install" / (guide + suffix)).read_text(encoding="utf-8")
+                body = "\n".join(text.splitlines()[5:])
+                for reference in re.findall(r"\]\(([^)]+\.md)(?:#[^)]*)?\)", body):
+                    leaf = reference.rsplit("/", 1)[-1]
+                    if any(leaf.startswith(g + ".") for g in GUIDES):
+                        with self.subTest(readme=readme, guide=guide, reference=reference):
+                            self.assertTrue(leaf.endswith(suffix))
+
+    def test_translations_retain_guide_sections_and_code_fences(self):
+        for guide in GUIDES:
+            original = (ROOT / "docs/install" / f"{guide}.md").read_text(encoding="utf-8")
+            expected_sections = len(re.findall(r"(?m)^## ", original))
+            expected_fences = original.count("```")
+            for suffix in (".akk.md", ".zh-CN.md"):
+                text = (ROOT / "docs/install" / (guide + suffix)).read_text(encoding="utf-8")
+                with self.subTest(guide=guide, suffix=suffix):
+                    self.assertEqual(len(re.findall(r"(?m)^## ", text)), expected_sections)
+                    self.assertEqual(text.count("```"), expected_fences)
 
     def test_local_markdown_links(self):
         paths = [*(ROOT / name for name in READMES), *(ROOT / "docs").rglob("*.md")]
