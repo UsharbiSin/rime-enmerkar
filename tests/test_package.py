@@ -1,10 +1,11 @@
 # 𒁀𒀀𒊒𒌝
 import hashlib
 import json
-from pathlib import Path
+from pathlib import Path, PureWindowsPath
 import shutil
 import tempfile
 import unittest
+from unittest.mock import patch
 import zipfile
 
 from tools.package_release import DOCUMENTS, SCHEMAS, build, collect
@@ -13,7 +14,8 @@ from tools.version import ROOT, format_version, read_version
 
 class PackageTests(unittest.TestCase):
     def fixture(self, destination):
-        for name in (*DOCUMENTS, "VERSION.json", ".github/release-template.md"):
+        for name in (*DOCUMENTS, "VERSION.json", ".github/release-template.md",
+                     "docs/development/generator.md", "docs/development/releases.md"):
             target = destination / name
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(ROOT / name, target)
@@ -79,6 +81,21 @@ class PackageTests(unittest.TestCase):
             lock = json.loads((root / "data/ogsl.lock.json").read_text())
             version = format_version(read_version(root / "VERSION.json"))
             self.assertEqual(notes, f"{version}\n{changes}\n{lock['source_commit']}\n")
+
+    def test_development_document_paths_are_portable(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.fixture(root)
+            relative_to = Path.relative_to
+
+            def windows_relative(path, *args, **kwargs):
+                return PureWindowsPath(*relative_to(path, *args, **kwargs).parts)
+
+            with patch.object(Path, "relative_to", windows_relative):
+                files = collect(root)
+            self.assertIn("docs/development/generator.md", files.keys())
+            self.assertIn("docs/development/releases.md", files.keys())
+            self.assertFalse(any("\\" in name for name in files))
 
     def test_unknown_template_placeholder_fails_before_writing_assets(self):
         for template in ("{{unknown}}", "{{changes}}\n{{unknown}}", "{{unfinished"):

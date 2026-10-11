@@ -32,7 +32,7 @@ def collect(root: Path = ROOT) -> dict[str, bytes]:
     version = format_version(read_version(root / "VERSION.json"))
     sources = {name: root / "rime" / name for name in SCHEMAS}
     sources.update({name: root / name for name in DOCUMENTS})
-    sources.update({str(path.relative_to(root)): path
+    sources.update({path.relative_to(root).as_posix(): path
                     for path in sorted((root / "docs/development").glob("*.md"))})
     files = {}
     for name, path in sources.items():
