@@ -24,6 +24,8 @@ SUBSCRIPTS = str.maketrans("₀₁₂₃₄₅₆₇₈₉ₓ", "0123456789v")
 READING_KEYS = str.maketrans({"ḫ":"h", "ṣ":"c", "ṭ":"x", "š":"f",
                             "ŋ":"j", "ʾ":",", "ś":"o"})
 SAFE_CODE = re.compile(r"[a-z0-9,]+\Z")
+DIGIT_NAMES = ("zero", "one", "two", "three", "four", "five",
+               "six", "seven", "eight", "nine")
 
 
 @dataclass(frozen=True)
@@ -37,6 +39,13 @@ def clean_to_safe_ascii(value: str) -> str:
     value = value.translate(READING_KEYS).translate(SUBSCRIPTS)
     value = unicodedata.normalize("NFKD", value)
     return re.sub(r"[^a-z0-9,]", "", value)
+
+
+def numeric_reading_alias(value: str) -> str | None:
+    if not re.fullmatch(r"[0-9]+(?:/[0-9]+)?", value):
+        return None
+    return "n" + "".join("over" if char == "/" else DIGIT_NAMES[int(char)]
+                         for char in value)
 
 
 def valid_sign(text: str) -> bool:
@@ -77,6 +86,7 @@ def extract(xml: bytes) -> Extraction:
     if root.tag != NAMESPACE + "signlist":
         raise ValueError(f"𒁾: {root.tag}")
     entries: set[tuple[str, str]] = set()
+    aliases: set[tuple[str, str]] = set()
     stats: Counter[str] = Counter()
     for sign in root.iter(NAMESPACE + "sign"):
         stats["sign_records"] += 1
@@ -92,8 +102,14 @@ def extract(xml: bytes) -> Extraction:
                 stats["skipped_empty_readings"] += 1
                 continue
             entries.add((text, code))
+            alias = numeric_reading_alias(value)
+            if alias is not None:
+                aliases.add((text, alias))
     if not entries:
         raise ValueError("𒅆𒀉𒊒𒌝: 𒑱")
+    stats["source_reading_pairs"] = len(entries)
+    stats["project_numeric_aliases"] = len(aliases - entries)
+    entries.update(aliases)
     stats["entries"] = len(entries)
     stats["unique_sign_strings"] = len({text for text, _ in entries})
     stats["unique_codes"] = len({code for _, code in entries})

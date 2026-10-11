@@ -55,6 +55,10 @@ invalid code points, U+0000 and inconsistent `utf8`/`hex` values are rejected.
 Readings of nested `form` records are not inherited by the parent sign.
 NFC/NFKD normalization handles decomposed diacritics and vowel accents;
 ASCII keyboard mappings remain `h c x f j , o` for `ḫ ṣ ṭ š ŋ ʾ ś`.
+Pure integer and fraction readings also receive typeable project aliases:
+`n` plus each digit spelled in English, with `/` rendered as `over`. For
+example, `1/8` gets `noneovereight`. Original codes remain unchanged; alias
+counts are recorded separately from source reading pairs in the statistics.
 
 The output header imports `enmerkar_symbols`. `data/dictionary-stats.json`
 records the entry counts and hashes. `--check` compares exact generated

@@ -13,7 +13,7 @@ Sign and reading data comes from **OGSL (Oracc Global Sign List)**:
 OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogsl-sl.xml"
 ```
 
-The pinned export produces **9,023 sign–code pairs**, covering **1,848 distinct
+The pinned export produces **9,027 sign–code pairs**, covering **1,848 distinct
 cuneiform strings**. See the [source lock](data/ogsl.lock.json) and
 [build statistics](data/dictionary-stats.json). Personal text, learned
 frequencies and runtime user databases are not distributed.
@@ -68,6 +68,22 @@ Ordinary sign lookup omits reading indices. For example, type `du` and
 use candidate annotations to distinguish indexed readings. Vowel length,
 accents and other reading marks are normalized in the generated input
 codes: the codes do not preserve every scholarly transliteration contrast.
+
+### Numeric-only readings
+
+Numeric OGSL readings receive additional Latin-key aliases, prefixed by `n`.
+Digits are spelled individually in English and `/` becomes `over`:
+
+| OGSL reading | Input code | Sign |
+| --- | --- | --- |
+| `1/8` | `noneovereight` | 𒑟 |
+| `1/6` | `noneoversix` | 𒑡 |
+| `1/4` | `noneoverfour` | 𒑢 |
+
+These are project input aliases, not ancient readings added to OGSL.
+The original numeric codes are retained, but number keys continue to select
+candidates rather than compose ordinary sign codes. The current build has
+9,023 source reading pairs plus 4 project aliases.
 
 ### Literal scholarly characters
 

@@ -12,7 +12,7 @@
 OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogsl-sl.xml"
 ```
 
-当前锁定的数据生成 **9,023 条字形—输入码映射**，覆盖 **1,848 个不同的
+当前锁定的数据生成 **9,027 条字形—输入码映射**，覆盖 **1,848 个不同的
 楔文字符串**。来源版本及校验值见 [数据记录](data/ogsl.lock.json)，
 计数见 [生成统计](data/dictionary-stats.json)。不包含个人词频、用户词库或运行时数据库。
 
@@ -60,6 +60,20 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 普通楔文输入不必键入读音下标：例如 `du` 可以查找带不同下标的读音，
 再通过候选注释区分。长元音、重音及其他读音标记在生成输入码时规范化；
 这不是逐字保存所有学术转写区别的编码。
+
+### 只有数值的读音
+
+对于 OGSL 的纯数值或分数读音，增加以 `n` 开头的输入别名：逐位使用英文
+数字名，斜杠写成 `over`。它们是本项目的输入码，不是新增的古代读音。
+
+| OGSL 读音 | 输入码 | 字形 |
+| --- | --- | --- |
+| `1/8` | `noneovereight` | 𒑟 |
+| `1/6` | `noneoversix` | 𒑡 |
+| `1/4` | `noneoverfour` | 𒑢 |
+
+保留原来的数字码，但数字键仍用于选候选，不改变已有选字习惯。
+当前构建包含 9,023 条来源读音映射，以及 4 条项目输入别名。
 
 ### 直接输入拉丁学术符号
 
