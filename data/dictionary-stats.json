@@ -1,0 +1,11 @@
+{
+  "dictionary_sha256": "19492ec53debe574929521d0a11a4b244e9361b12d8f4c01ef3c3ec5fb5d719b",
+  "encoded_sign_records": 1913,
+  "entries": 9023,
+  "sign_records": 2389,
+  "skipped_empty_readings": 11,
+  "skipped_unencoded_or_invalid_signs": 476,
+  "source_sha256": "c37ef5fd9c9c3f7275e6c741d13bfc79f99f39703e716b0a97fef1859fc7a463",
+  "unique_codes": 8450,
+  "unique_sign_strings": 1848
+}

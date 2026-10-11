@@ -1,0 +1,13 @@
+{
+  "source_name": "OGSL (Oracc Global Sign List)",
+  "requested_url": "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogsl-sl.xml",
+  "source_commit": "b2ff4c6eea0dce1cd7d60b82907b05ed718ec7f8",
+  "source_file_commit_date": "2013-08-23T19:04:14Z",
+  "pinned_url": "https://raw.githubusercontent.com/oracc/coredata/b2ff4c6eea0dce1cd7d60b82907b05ed718ec7f8/sign/ogsl-sl.xml",
+  "sha256": "c37ef5fd9c9c3f7275e6c741d13bfc79f99f39703e716b0a97fef1859fc7a463",
+  "byte_count": 1170619,
+  "retrieved_on": "2026-10-11",
+  "license": "NOASSERTION",
+  "license_notice": "NOTICE.md",
+  "scope": "sign records and their direct v children; only assigned Unicode cuneiform strings"
+}
