@@ -37,6 +37,9 @@ class PackageTests(unittest.TestCase):
                 names = archive.namelist()
                 for name in SCHEMAS:
                     self.assertIn(name, names)
+                for guide in ("common", "linux", "macos", "windows", "android", "ios"):
+                    for suffix in (".md", ".akk.md", ".zh-CN.md"):
+                        self.assertIn(f"docs/install/{guide}{suffix}", names)
                 self.assertNotIn(".env", names)
                 self.assertFalse(any("userdb" in n or n.startswith("rime/") for n in names))
                 manifest = json.loads((first.parent / "manifest.json").read_text(encoding="utf-8"))

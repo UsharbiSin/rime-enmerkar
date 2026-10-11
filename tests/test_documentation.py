@@ -37,6 +37,7 @@ class DocumentationTests(unittest.TestCase):
                 with self.subTest(readme=readme, guide=guide):
                     self.assertIn(f"]({target})", text)
                     self.assertTrue((ROOT / target).is_file())
+                    self.assertIn(target, DOCUMENTS)
 
     def test_every_guide_returns_to_matching_readme(self):
         for readme, suffix in LANGUAGES:

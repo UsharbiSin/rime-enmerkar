@@ -21,6 +21,12 @@ DOCUMENTS = (
     "LICENSES/Enmerkar.txt", "data/ogsl.lock.json", "data/dictionary-stats.json",
     "docs/install/common.md", "docs/install/linux.md", "docs/install/macos.md",
     "docs/install/windows.md", "docs/install/android.md", "docs/install/ios.md",
+    "docs/install/common.akk.md", "docs/install/common.zh-CN.md",
+    "docs/install/linux.akk.md", "docs/install/linux.zh-CN.md",
+    "docs/install/macos.akk.md", "docs/install/macos.zh-CN.md",
+    "docs/install/windows.akk.md", "docs/install/windows.zh-CN.md",
+    "docs/install/android.akk.md", "docs/install/android.zh-CN.md",
+    "docs/install/ios.akk.md", "docs/install/ios.zh-CN.md",
 )
 
 
