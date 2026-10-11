@@ -1,0 +1,81 @@
+# Building and releasing
+
+[Home](../../README.en.md)
+
+## Version source
+
+`VERSION.json` contains `major`, `minor` and `patch` as nonnegative integers.
+The displayed tag uses cuneiform numerals separated by dots. The formatter
+uses absolute-value numeral groups rather than ambiguous positional padding:
+
+| Integer | Written form |
+| --- | --- |
+| 0 | 𒑱 |
+| 1 | 𒁹 |
+| 10 | 𒌋 |
+| 60 | 𒐕 |
+| 61 | 𒐕𒁹 |
+| 120 | 𒐖 |
+| 600 | 𒐞 |
+| 3600 | 𒊹 |
+
+Zero uses `𒑱`. Sixty is not written with a hyphen or a terminal zero.
+The current formatter accepts components from 0 through 215999 and rejects
+larger values rather than silently inventing a representation. These are
+cuneiform display tags, not ASCII SemVer strings. Comparisons use decoded
+integer tuples, never lexicographic Unicode ordering.
+
+```sh
+python3 -m tools.version show
+python3 -m tools.version encode 1.60.0
+python3 -m tools.version decode '𒁹.𒐕.𒑱'
+```
+
+After changing `VERSION.json`, synchronize the schema metadata and rebuild:
+
+```sh
+python3 -m tools.version sync
+python3 -m tools.build_dictionary
+python3 -m unittest discover -s tests -v
+python3 -m tools.build_dictionary --check
+python3 -m tools.package_release
+```
+
+## Installation archive
+
+`dist/rime-enmerkar.zip` contains the three portable RIME YAML files at its
+root, plus documentation and notices. It has no enclosing directory, so
+it can be used by frontends that expect flat ZIP imports. No fonts,
+credentials, learned frequencies, user databases or platform-specific
+compiled files are included.
+
+`dist/manifest.json` records the version, OGSL revision and hashes of every
+packaged file. `dist/SHA256SUMS` covers the ZIP and manifest. ZIP timestamps,
+file ordering and permissions are fixed to make repeated builds stable in
+the same compression environment. `dist/RELEASE.md` is generated from the
+release template and commit subjects since the preceding ancestor version.
+
+## GitHub Actions
+
+Checks run for changes targeting the development or stable branch. Python
+tests, source regeneration and packaging run on Linux, macOS and Windows.
+An additional Linux job installs librime and tests actual deployment and
+input sequences. These engine and Python checks do not constitute mobile
+or desktop frontend GUI certification.
+
+After a successful stable-branch push, the publication job creates the
+cuneiform-tagged release, uploads the ZIP, manifest and checksums, and marks
+it as the latest release. The same pipeline can be dispatched on the stable
+branch to retry publication. A published version is left unchanged; edit
+`VERSION.json` to publish a new version. Draft retries are permitted only
+for the same target commit, and existing tags are never moved.
+
+The publication job alone receives write access to repository contents.
+Pull-request jobs cannot publish. Action dependencies are pinned to commit
+IDs. The release-note template is `.github/release-template.md`.
+
+## References
+
+- [Unicode cuneiform numeric signs](https://www.unicode.org/charts/PDF/U12400.pdf)
+- [Oracc mathematical notation](https://oracc.museum.upenn.edu/doc/help/editinginatf/maths/)
+- [GitHub Actions events](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows)
