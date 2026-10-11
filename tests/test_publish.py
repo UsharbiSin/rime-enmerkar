@@ -143,6 +143,94 @@ class PublishTests(unittest.TestCase):
         with patch.object(release, "read_version", return_value=(1, 60, 0)):
             self.assert_publish_retry()
 
+    def test_annotated_tags_are_resolved_before_publishing(self):
+        for count in (1, 2, release.MAX_TAG_DEPTH):
+            with self.subTest(depth=count):
+                chain = [{"object": {"type": "tag", "sha": f"{i:040x}"}}
+                         for i in range(1, count + 1)]
+                chain.append({"object": {"type": "commit", "sha": SHA}})
+                with patch.dict(release.os.environ, ENVIRONMENT, clear=True), \
+                     patch.object(release.subprocess, "check_output", side_effect=[SHA, ""]), \
+                     patch.object(release, "find_release", return_value=None), \
+                     patch.object(release, "api", side_effect=chain) as api, \
+                     patch.object(release, "build", return_value=Path("dist/rime-enmerkar.zip")), \
+                     patch.object(release, "gh") as gh:
+                    self.assertTrue(release.publish())
+                self.assertEqual(api.call_count, count + 1)
+                for i, call in enumerate(api.call_args_list[1:], 1):
+                    self.assertEqual(call.args, (f"repos/example/project/git/tags/{i:040x}",))
+                self.assertEqual(gh.call_args_list[0].args[:2], ("release", "create"))
+
+    def test_annotated_tag_cannot_select_a_different_commit(self):
+        chain = [{"object": {"type": "tag", "sha": "1" * 40}},
+                 {"object": {"type": "commit", "sha": "b" * 40}}]
+        with patch.dict(release.os.environ, ENVIRONMENT, clear=True), \
+             patch.object(release.subprocess, "check_output", side_effect=[SHA, ""]), \
+             patch.object(release, "find_release", return_value=None), \
+             patch.object(release, "api", side_effect=chain) as api, \
+             patch.object(release, "build") as build, \
+             patch.object(release, "gh") as gh, self.assertRaises(RuntimeError):
+            release.publish()
+        self.assertEqual(api.call_count, 2)
+        build.assert_not_called()
+        gh.assert_not_called()
+
+    def test_invalid_tag_chains_do_not_publish(self):
+        cycle = {"object": {"type": "tag", "sha": "1" * 40}}
+        chains = [
+            [{"object": {"type": "tree", "sha": SHA}}],
+            [{"object": {"type": "blob", "sha": SHA}}],
+            [{"object": {"type": "tag", "sha": "../bad"}}],
+            [{"object": {"type": "tag", "sha": None}}],
+            [cycle, cycle], [cycle, None], [{}],
+        ]
+        for chain in chains:
+            with self.subTest(chain=chain), \
+                 patch.dict(release.os.environ, ENVIRONMENT, clear=True), \
+                 patch.object(release.subprocess, "check_output", side_effect=[SHA, ""]), \
+                 patch.object(release, "find_release", return_value=None), \
+                 patch.object(release, "api", side_effect=chain), \
+                 patch.object(release, "build") as build, \
+                 patch.object(release, "gh") as gh, self.assertRaises(RuntimeError):
+                release.publish()
+            build.assert_not_called()
+            gh.assert_not_called()
+
+    def test_tag_lookup_errors_abort_publishing(self):
+        chain = [{"object": {"type": "tag", "sha": "1" * 40}}, RuntimeError("HTTP 403")]
+        with patch.dict(release.os.environ, ENVIRONMENT, clear=True), \
+             patch.object(release.subprocess, "check_output", side_effect=[SHA, ""]), \
+             patch.object(release, "find_release", return_value=None), \
+             patch.object(release, "api", side_effect=chain), \
+             patch.object(release, "build") as build, \
+             self.assertRaisesRegex(RuntimeError, "HTTP 403"):
+            release.publish()
+        build.assert_not_called()
+
+    def test_tag_chain_depth_is_bounded(self):
+        chain = [{"object": {"type": "tag", "sha": f"{i:040x}"}}
+                 for i in range(1, 4)]
+        with patch.dict(release.os.environ, ENVIRONMENT, clear=True), \
+             patch.object(release.subprocess, "check_output", side_effect=[SHA, ""]), \
+             patch.object(release, "find_release", return_value=None), \
+             patch.object(release, "MAX_TAG_DEPTH", 2), \
+             patch.object(release, "api", side_effect=chain) as api, \
+             patch.object(release, "build") as build, self.assertRaises(RuntimeError):
+            release.publish()
+        self.assertEqual(api.call_count, 3)
+        build.assert_not_called()
+
+    def test_matching_lightweight_tag_is_accepted(self):
+        reference = {"object": {"type": "commit", "sha": SHA}}
+        with patch.dict(release.os.environ, ENVIRONMENT, clear=True), \
+             patch.object(release.subprocess, "check_output", side_effect=[SHA, ""]), \
+             patch.object(release, "find_release", return_value=None), \
+             patch.object(release, "api", return_value=reference) as api, \
+             patch.object(release, "build", return_value=Path("dist/rime-enmerkar.zip")), \
+             patch.object(release, "gh"):
+            self.assertTrue(release.publish())
+        self.assertEqual(api.call_count, 1)
+
     def test_draft_for_a_different_commit_is_rejected(self):
         draft = {"draft": True, "target_commitish": "b" * 40}
         with patch.dict(release.os.environ, ENVIRONMENT, clear=True), \
