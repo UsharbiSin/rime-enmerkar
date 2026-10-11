@@ -94,8 +94,7 @@ class PublishTests(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, "HTTP 403"):
                 release.find_release("example/project", "𒑱.𒁹.𒑱")
 
-    def test_publish_retry_resumes_after_draft_publication_failure(self):
-        tag = "𒑱.𒁹.𒑱"
+    def assert_publish_retry(self):
         state = {"draft": None, "edit_attempts": 0}
 
         def github(*args, **kwargs):
@@ -108,7 +107,8 @@ class PublishTests(unittest.TestCase):
             if args[:2] == ("release", "create"):
                 if state["draft"] is not None:
                     raise RuntimeError("Duplicate release")
-                state["draft"] = {"tag_name": tag, "draft": True, "target_commitish": SHA}
+                state["draft"] = {"tag_name": args[2], "draft": True,
+                                  "target_commitish": SHA}
             elif args[:2] == ("release", "edit"):
                 state["edit_attempts"] += 1
                 if state["edit_attempts"] == 1:
@@ -131,6 +131,17 @@ class PublishTests(unittest.TestCase):
         self.assertEqual(calls.count(("release", "create")), 1)
         self.assertEqual(calls.count(("release", "upload")), 1)
         self.assertEqual(calls.count(("release", "edit")), 2)
+        expected = release.format_version(release.read_version())
+        for call in gh.call_args_list:
+            if call.args[0] == "release":
+                self.assertEqual(call.args[2], expected)
+
+    def test_publish_retry_resumes_after_draft_publication_failure(self):
+        self.assert_publish_retry()
+
+    def test_publish_retry_uses_future_cuneiform_version(self):
+        with patch.object(release, "read_version", return_value=(1, 60, 0)):
+            self.assert_publish_retry()
 
     def test_draft_for_a_different_commit_is_rejected(self):
         draft = {"draft": True, "target_commitish": "b" * 40}
