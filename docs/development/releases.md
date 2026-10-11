@@ -68,7 +68,9 @@ cuneiform-tagged release, uploads the ZIP, manifest and checksums, and marks
 it as the latest release. The same pipeline can be dispatched on the stable
 branch to retry publication. A published version is left unchanged; edit
 `VERSION.json` to publish a new version. Draft retries are permitted only
-for the same target commit, and existing tags are never moved.
+for the same target commit, and existing tags are never moved. Drafts are
+looked up in the authenticated, paginated release list so an interrupted
+publication resumes the existing draft rather than creating a duplicate.
 
 The publication job alone receives write access to repository contents.
 Pull-request jobs cannot publish. Action dependencies are pinned to commit
