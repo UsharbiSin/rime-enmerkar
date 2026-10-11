@@ -8,7 +8,7 @@ import unittest
 import zipfile
 
 from tools.package_release import DOCUMENTS, SCHEMAS, build, collect
-from tools.version import ROOT
+from tools.version import ROOT, format_version, read_version
 
 
 class PackageTests(unittest.TestCase):
@@ -65,6 +65,44 @@ class PackageTests(unittest.TestCase):
                 output.write("𒀀\tincorrect\n")
             with self.assertRaisesRegex(ValueError, "SHA-256"):
                 collect(root)
+
+    def test_changelog_template_like_text_is_preserved(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.fixture(root)
+            template = root / ".github/release-template.md"
+            template.write_text("{{version}}\n{{changes}}\n{{source_commit}}\n",
+                                encoding="utf-8")
+            changes = "𒁾 {{version}} {{source_commit}} {{changes}} {{other}} {{"
+            archive = build(root, root / "output", change_text=changes)
+            notes = (archive.parent / "RELEASE.md").read_text(encoding="utf-8")
+            lock = json.loads((root / "data/ogsl.lock.json").read_text())
+            version = format_version(read_version(root / "VERSION.json"))
+            self.assertEqual(notes, f"{version}\n{changes}\n{lock['source_commit']}\n")
+
+    def test_unknown_template_placeholder_fails_before_writing_assets(self):
+        for template in ("{{unknown}}", "{{changes}}\n{{unknown}}", "{{unfinished"):
+            with self.subTest(template=template), tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                self.fixture(root)
+                (root / ".github/release-template.md").write_text(template,
+                                                                 encoding="utf-8")
+                output = root / "output"
+                with self.assertRaisesRegex(ValueError, "placeholder"):
+                    build(root, output, change_text="𒁾")
+                self.assertFalse(output.exists())
+
+    def test_repeated_template_tokens_are_replaced_once_each(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.fixture(root)
+            (root / ".github/release-template.md").write_text(
+                "{{changes}}\n{{version}}\n{{changes}}\n", encoding="utf-8")
+            changes = "𒁾 {{source_commit}}"
+            archive = build(root, root / "output", change_text=changes)
+            version = format_version(read_version(root / "VERSION.json"))
+            self.assertEqual((archive.parent / "RELEASE.md").read_text(encoding="utf-8"),
+                             f"{changes}\n{version}\n{changes}\n")
 
     def test_missing_file_fails(self):
         with tempfile.TemporaryDirectory() as tmp:
