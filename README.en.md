@@ -1,6 +1,6 @@
 # 𒂗𒈨𒅕𒃸 · RIME Enmerkar
 
-[中文](README.md) · **English** · [𒁾 · Akkadian](README.akk.md)
+[中文](README.zh-CN.md) · **English** · [𒁾 · Akkadian](README.md)
 
 A RIME input scheme for typing Sumero-Akkadian cuneiform with Latin keys.
 Its schema ID is `enmerkar`; its display name is **𒂗𒈨𒅕𒃸**.
@@ -91,7 +91,6 @@ see the mobile guides.
 with its executable logic preserved. It downloads the specified OGSL XML,
 extracts each sign's `utf8` value and direct `v` children, converts reading
 codes, deduplicates and sorts the pairs, and writes the dictionary.
-Its comments are written in cuneiform.
 
 Release builds use `tools/build_dictionary.py`. It pins the OGSL revision
 and SHA-256, rejects invalid or unencoded characters, normalizes input
