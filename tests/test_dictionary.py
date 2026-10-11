@@ -1,9 +1,11 @@
 # 𒁀𒀀𒊒𒌝.
 import hashlib
+import io
 import json
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
 import xml.etree.ElementTree as ET
 
 from tools.build_dictionary import (NAMESPACE, OGSL_XML_URL, clean_to_safe_ascii,
@@ -92,3 +94,73 @@ class DictionaryTests(unittest.TestCase):
         for filename in ("enmerkar.schema.yaml", "enmerkar_symbols.dict.yaml"):
             content = (ROOT / "rime" / filename).read_text(encoding="utf-8")
             self.assertIn(f'version: "{version}"', content)
+
+    def source_fixture(self, root):
+        xml = document(sign())
+        revision = "a" * 40
+        lock = {
+            "source_commit": revision,
+            "requested_url": OGSL_XML_URL,
+            "pinned_url": (
+                "https://raw.githubusercontent.com/oracc/coredata/"
+                f"{revision}/sign/ogsl-sl.xml"
+            ),
+            "sha256": hashlib.sha256(xml).hexdigest(),
+        }
+        path = root / "lock.json"
+        path.write_text(json.dumps(lock), encoding="utf-8")
+        return xml, path, root / "cache.xml"
+
+    def test_valid_cache_does_not_access_network(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            xml, lock, cache = self.source_fixture(Path(tmp))
+            cache.write_bytes(xml)
+            with patch("tools.build_dictionary.urlopen") as request:
+                self.assertEqual(load_locked_xml(lock, cache_path=cache)[0], xml)
+            request.assert_not_called()
+
+    def test_stale_or_oversized_cache_is_refreshed(self):
+        for old in (b"old revision", b"x" * 1025):
+            with self.subTest(old_size=len(old)), tempfile.TemporaryDirectory() as tmp:
+                xml, lock, cache = self.source_fixture(Path(tmp))
+                cache.write_bytes(old)
+                with patch("tools.build_dictionary.MAX_XML_BYTES", 1024), \
+                     patch("tools.build_dictionary.urlopen", return_value=io.BytesIO(xml)) as request:
+                    self.assertEqual(load_locked_xml(lock, cache_path=cache)[0], xml)
+                self.assertEqual(cache.read_bytes(), xml)
+                self.assertEqual(request.call_count, 1)
+                self.assertIn("a" * 40, request.call_args.args[0].full_url)
+
+    def test_bad_explicit_input_is_never_replaced_by_download(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            xml, lock, cache = self.source_fixture(root)
+            cache.write_bytes(xml)
+            explicit = root / "input.xml"
+            explicit.write_bytes(b"wrong input")
+            with patch("tools.build_dictionary.urlopen") as request, \
+                 self.assertRaises(ValueError):
+                load_locked_xml(lock, input_path=explicit, cache_path=cache)
+            request.assert_not_called()
+            self.assertEqual(explicit.read_bytes(), b"wrong input")
+            self.assertEqual(cache.read_bytes(), xml)
+
+    def test_invalid_download_does_not_replace_stale_cache(self):
+        for downloaded in (b"wrong download", b"x" * 1025):
+            with self.subTest(size=len(downloaded)), tempfile.TemporaryDirectory() as tmp:
+                _, lock, cache = self.source_fixture(Path(tmp))
+                cache.write_bytes(b"old revision")
+                with patch("tools.build_dictionary.MAX_XML_BYTES", 1024), \
+                     patch("tools.build_dictionary.urlopen", return_value=io.BytesIO(downloaded)), \
+                     self.assertRaises(ValueError):
+                    load_locked_xml(lock, cache_path=cache)
+                self.assertEqual(cache.read_bytes(), b"old revision")
+
+    def test_failed_download_does_not_replace_stale_cache(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            _, lock, cache = self.source_fixture(Path(tmp))
+            cache.write_bytes(b"old revision")
+            with patch("tools.build_dictionary.urlopen", side_effect=TimeoutError), \
+                 self.assertRaises(TimeoutError):
+                load_locked_xml(lock, cache_path=cache)
+            self.assertEqual(cache.read_bytes(), b"old revision")

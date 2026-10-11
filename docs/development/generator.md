@@ -44,9 +44,11 @@ python3 -m tools.build_dictionary --check
 ```
 
 This entry point reads `data/ogsl.lock.json`, downloads the immutable source
-URL when needed, verifies SHA-256 and caches it under `.cache/`. Network
-errors and checksum mismatches fail the build instead of silently replacing
-the dictionary. An existing source file can be supplied with `--input`.
+URL when needed, verifies SHA-256 and caches it under `.cache/`. An obsolete
+or corrupt cache is replaced only after the pinned download is verified.
+Network errors and downloaded checksum mismatches fail the build without
+replacing existing files. An explicit `--input` file must match the lock;
+a mismatch is an error and never triggers a network fallback.
 
 Only direct `v` readings of encoded `sign` records are used. Empty readings,
 invalid code points, U+0000 and inconsistent `utf8`/`hex` values are rejected.
