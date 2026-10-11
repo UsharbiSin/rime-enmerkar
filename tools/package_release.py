@@ -17,7 +17,7 @@ SCHEMAS = (
     "enmerkar_symbols.dict.yaml",
 )
 DOCUMENTS = (
-    "README.md", "README.en.md", "README.akk.md", "NOTICE.md", "LICENSE",
+    "README.md", "README.en.md", "README.zh-CN.md", "NOTICE.md", "LICENSE",
     "LICENSES/Enmerkar.txt", "data/ogsl.lock.json", "data/dictionary-stats.json",
     "docs/install/common.md", "docs/install/linux.md", "docs/install/macos.md",
     "docs/install/windows.md", "docs/install/android.md", "docs/install/ios.md",

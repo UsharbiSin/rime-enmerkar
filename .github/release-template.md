@@ -12,7 +12,7 @@
 
 ## 𒋼𒅕𒌈
 
-`README.md` · `README.en.md` · `README.akk.md`
+`README.md` · `README.en.md` · `README.zh-CN.md`
 
 `docs/install/`
 
