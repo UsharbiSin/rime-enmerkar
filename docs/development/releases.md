@@ -78,6 +78,12 @@ following at most 16 tag objects. Cycles, malformed references, non-commit
 targets and commit mismatches stop publication without moving any tag.
 See the [Git Tags API](https://docs.github.com/en/rest/git/tags#get-a-tag).
 
+Workflow concurrency uses `queue: max` without canceling active runs, so
+additional pending releases do not replace earlier pending runs. GitHub
+allows up to 100 pending runs in this queue; arrivals beyond that limit are
+canceled. FIFO follows the order runs start waiting, not dispatch order.
+See [workflow concurrency](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/control-workflow-concurrency).
+
 The publication job alone receives write access to repository contents.
 Pull-request jobs cannot publish. Action dependencies are pinned to commit
 IDs. The release-note template is `.github/release-template.md`. Its English
