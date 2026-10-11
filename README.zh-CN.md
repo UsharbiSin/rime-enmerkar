@@ -23,15 +23,15 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 
 | 系统 | RIME 客户端 | 安装教程 |
 | --- | --- | --- |
-| Linux | Fcitx5 Rime / IBus Rime | [Linux](docs/install/linux.md) |
-| macOS | 鼠须管 Squirrel | [macOS](docs/install/macos.md) |
-| Windows | 小狼毫 Weasel | [Windows](docs/install/windows.md) |
-| Android | 同文 Trime | [Android](docs/install/android.md) |
-| iOS | 仓 Hamster | [iOS](docs/install/ios.md) |
+| Linux | Fcitx5 Rime / IBus Rime | [Linux](docs/install/linux.zh-CN.md) |
+| macOS | 鼠须管 Squirrel | [macOS](docs/install/macos.zh-CN.md) |
+| Windows | 小狼毫 Weasel | [Windows](docs/install/windows.zh-CN.md) |
+| Android | 同文 Trime | [Android](docs/install/android.zh-CN.md) |
+| iOS | 仓 Hamster | [iOS](docs/install/ios.zh-CN.md) |
 
 通用流程是：安装客户端 → 复制三个文件到 RIME 用户目录 → 启用 `enmerkar`
 方案 → 重新部署 → 选择 **𒂗𒈨𒅕𒃸**。编辑现有配置前先备份，保留其他方案。
-详见 [通用配置](docs/install/common.md)。这些平台教程使用英文维护。
+详见 [通用配置](docs/install/common.zh-CN.md)。平台教程及通用配置均提供中文、英文和阿卡德语版本。
 
 ## 输入文字
 

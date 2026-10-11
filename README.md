@@ -26,15 +26,15 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 
 | 𒈦𒅗𒉡𒌝 | 𒅆𒅁𒊒𒌝𒊭𒄿𒈾𒉺𒀭 `RIME` 𒄑𒍝𒊍𒍪 | 𒋼𒅕𒌈 |
 | --- | --- | --- |
-| `Linux` | `Fcitx5 Rime / IBus Rime` | [`Linux`](docs/install/linux.md) |
-| `macOS` | `Squirrel` | [`macOS`](docs/install/macos.md) |
-| `Windows` | `Weasel` | [`Windows`](docs/install/windows.md) |
-| `Android` | `Trime` | [`Android`](docs/install/android.md) |
-| `iOS` | `Hamster` | [`iOS`](docs/install/ios.md) |
+| `Linux` | `Fcitx5 Rime / IBus Rime` | [`Linux`](docs/install/linux.akk.md) |
+| `macOS` | `Squirrel` | [`macOS`](docs/install/macos.akk.md) |
+| `Windows` | `Weasel` | [`Windows`](docs/install/windows.akk.md) |
+| `Android` | `Trime` | [`Android`](docs/install/android.akk.md) |
+| `iOS` | `Hamster` | [`iOS`](docs/install/ios.akk.md) |
 
 𒅆𒅁𒊏𒄠𒊭𒄿𒈾𒉺𒀭`RIME`𒄑𒍝𒊍𒍪𒋗𒆪𒌦𒈠𒊭𒆷𒊭𒀜𒁾𒀀𒈾𒁉𒀉𒀀𒉿𒅆𒊭`RIME`𒊭𒅆𒅁𒊑𒅎𒋗𒀀𒋾𒋗𒌅𒌨.`enmerkar`𒀀𒈾𒂊𒉿<br>
 𒅆𒅎𒋗𒆪𒌦.𒀀𒈾𒀀𒆷𒆠𒅎𒊭𒉌𒅖𒋗𒆪𒌦𒈠**𒂗𒈨𒅕𒃸**𒇷𒆠.𒋼𒅕𒌓𒊭𒅖𒌅𒉺𒉌𒁴𒋫𒋗𒌑𒀀𒈾𒈾𒍝𒊑𒅎𒊭𒉌𒅖𒋗𒌅𒌨𒈠𒋼𒊑𒋾𒅗𒊭𒈾𒁴𒌑𒀫.<br>
-[𒋼𒅕𒌓𒊭𒅗𒇷𒋗𒉡](docs/install/common.md)𒀀𒈬𒌨.
+[𒋼𒅕𒌓𒊭𒅗𒇷𒋗𒉡](docs/install/common.akk.md)𒀀𒈬𒌨.
 
 ## 𒊭𒁕𒊒𒌝
 

@@ -1,5 +1,7 @@
 # Android — Trime
 
+[𒁾 · Akkadian](android.akk.md) · **English** · [中文](android.zh-CN.md)
+
 [Home](../../README.en.md) · [Shared setup](common.md)
 
 Install **Trime** from its official distribution and enable it in Android's

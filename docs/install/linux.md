@@ -1,5 +1,7 @@
 # Linux
 
+[𒁾 · Akkadian](linux.akk.md) · **English** · [中文](linux.zh-CN.md)
+
 [Home](../../README.en.md) · [Shared setup](common.md)
 
 ## Fcitx5 Rime
