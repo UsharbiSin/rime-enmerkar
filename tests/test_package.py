@@ -1,6 +1,7 @@
 # 𒁀𒀀𒊒𒌝
 import hashlib
 import json
+import re
 from pathlib import Path, PureWindowsPath
 import shutil
 import tempfile
@@ -128,3 +129,11 @@ class PackageTests(unittest.TestCase):
             (root / "NOTICE.md").unlink()
             with self.assertRaisesRegex(ValueError, "Missing"):
                 collect(root)
+
+    def test_release_language_templates_have_matching_placeholders(self):
+        tokens = []
+        for name in ("release-template.md", "release-template.en.md"):
+            text = (ROOT / ".github" / name).read_text(encoding="utf-8")
+            tokens.append(re.findall(r"\{\{([^{}]+)\}\}", text))
+        expected = ["version", "changes", "source_commit"]
+        self.assertEqual(tokens, [expected, expected])

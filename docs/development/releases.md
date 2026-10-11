@@ -80,7 +80,13 @@ See the [Git Tags API](https://docs.github.com/en/rest/git/tags#get-a-tag).
 
 The publication job alone receives write access to repository contents.
 Pull-request jobs cannot publish. Action dependencies are pinned to commit
-IDs. The release-note template is `.github/release-template.md`.
+IDs. The release-note template is `.github/release-template.md`. Its English
+reference text is `.github/release-template.en.md`; both use the same three
+placeholders. The English text is retained as a source reference, not emitted
+as a release asset. GitHub release notes intentionally use only the
+Akkadian template. Published notes include installation, verification, source and
+license information in addition to the change list. When there is no earlier
+release in the current history, the list starts with the recorded history.
 
 ## References
 

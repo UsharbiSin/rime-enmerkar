@@ -1,0 +1,50 @@
+# 𒂗𒈨𒅕𒃸 {{version}}
+
+This release provides the portable Enmerkar RIME scheme for entering cuneiform
+with Latin keys. Install the YAML source files through a RIME frontend; the
+archive is not a standalone keyboard application and contains no fonts or
+personal user dictionaries.
+
+## Changes in this release
+
+The list below records changes since the preceding release reachable in
+the current history. When no preceding release is present, it includes the
+recorded history from its beginning:
+
+{{changes}}
+
+## Download and verify
+
+`rime-enmerkar.zip` contains the three scheme files at the archive root:
+`enmerkar.schema.yaml`, `enmerkar.dict.yaml` and
+`enmerkar_symbols.dict.yaml`. It also contains the introductions,
+installation guides and license notices.
+
+`manifest.json` records the version, source revision and SHA-256 of each
+packaged file. `SHA256SUMS` gives the hashes of the ZIP and manifest. Check
+these values before replacing an existing installation. These checks detect
+changed bytes; they are not a digital signature or a warranty.
+
+## Install or update
+
+Back up your existing configuration. Copy the three YAML files to your
+frontend's RIME user directory, enable `enmerkar`, redeploy, and select
+𒂗𒈨𒅕𒃸. Keep other schemes and personal data. Follow the relevant guide in
+`docs/install/` for Linux, macOS, Windows, Android or iOS. Ordinary
+installation needs neither Python nor a fresh download of OGSL.
+
+`README.md` is the Akkadian introduction; `README.en.md` and
+`README.zh-CN.md` provide English and Chinese versions. Engine tests do not
+replace checks on your particular mobile keyboard and its file-access rules.
+
+## Source and terms
+
+The dictionary is derived from OGSL (Oracc Global Sign List), at source
+revision `{{source_commit}}`. The lock and build statistics are included in
+`data/`. OGSL covers more than one period; the scheme is not an Old Babylonian
+grammar or orthography checker. A sign's appearance depends on the chosen font.
+
+Read `NOTICE.md`, `LICENSE` and `LICENSES/` for original-code and third-party
+terms. The project's MIT license does not replace the terms of OGSL data or
+upstream material. This is an independent project, not an official Oracc or
+RIME-frontend release.
