@@ -5,9 +5,8 @@
 A RIME input scheme for typing Sumero-Akkadian cuneiform with Latin keys.
 Its schema ID is `enmerkar`; its display name is **𒂗𒈨𒅕𒃸**.
 Use the US **QWERTŊ** layout from [Enmerkar](https://github.com/eggrobin/Enmerkar#layout)
-with a RIME frontend. Starting with this layout, `ca` gives 𒊭 (ša) and
-`,a` gives 𒍝 (ṣa). Replace the schema and the dictionary together
-when upgrading from 0.2.0.
+with a RIME frontend. Type a reading for cuneiform or hold `Shift` for
+transliteration.
 
 The primary table comes from Enmerkar release `𒀭𒄑𒉈𒂵𒈩`.
 The build also uses **OGSL (Oracc Global Sign List)** for additional readings.
@@ -39,6 +38,25 @@ Install a frontend, copy both files into its RIME user directory,
 enable `enmerkar`, redeploy and select **𒂗𒈨𒅕𒃸**.
 Back up existing configuration and retain your other schemes.
 See [shared configuration](docs/install/common.md).
+
+## Upgrading from 0.2.0 to 0.3.0 · `𒑱.𒐈.𒑱`
+
+Replace `enmerkar.schema.yaml` and `enmerkar.dict.yaml` together and
+redeploy. **The meaning of `ca` has changed.** It now gives 𒊭 (ša).
+Use `,a` for the previous sign 𒍝 (ṣa).
+
+| Reading | 0.2.0 | 0.3.0 | Sign |
+| --- | --- | --- | --- |
+| `ša` | `fa` | `ca` | 𒊭 |
+| `ṣa` | `ca` | `,a` | 𒍝 |
+| `ṭup` | `xup` | `.up` | 𒁾 |
+| `ŋal₂` | `jal2` | `yal2` | 𒅅 |
+| `ya` → `ja` | `ya` | `ja` | 𒉿 |
+| `ʾa` | `,a` | `'a` | 𒀪 |
+| `emeₓgir₂` | `emevgir2` | `emexgir2` | 𒅨 |
+
+Use `x` for the unknown index ₓ, even inside a reading. In `duxv1`,
+`v1` selects the first variant of duₓ.
 
 ## Typing
 
@@ -145,6 +163,10 @@ US keyboard. The character appears immediately.
 | `Shift+'` | ʾ | `Shift+X` | ₓ |
 | `Shift+2` | ₂ | `Shift+0` | ₀ |
 | `Shift+A` | a | `Shift+J` | j |
+
+Type `carrum` and press `Space` for 𒈗. Hold `Shift` throughout `carrum`
+to write `šarrum` directly. The same gesture with `ku3sig17` produces
+`ku₃sig₁₇`. Release `Shift` to resume cuneiform input.
 
 The old semicolon shortcuts are retired. The Shift layer provides lowercase
 letters and subscripts. Use a separate transliteration keyboard for long

@@ -6,7 +6,7 @@
 𒈬𒋼𒅕𒁴 `enmerkar`; 𒈬 **𒂗𒈨𒅕𒃸** 𒌑𒆗𒆷𒈬𒌑.
 𒋛𒀉𒊏𒄠𒊭𒌑𒉡𒌓𒆷𒉺𒁴𒊭<br>
 [`Enmerkar`](https://github.com/eggrobin/Enmerkar#layout)𒊭<br>
-`US QWERTŊ`𒇷𒆠.`ca`𒋗𒌅𒌨𒈠𒊭𒀀𒈬𒌨.`,a`𒋗𒌅𒌨𒈠𒍝𒀀𒈬𒌨.𒋳𒈠`0.2.0`𒌅𒊭𒀭𒈾,𒈫𒁾𒅖𒋼𒉌𒅖𒋗𒆪𒌦.
+`US QWERTŊ`𒇷𒆠.`Shift`𒍝𒁀𒀜𒈠𒀉𒋫𒁴𒊭`Latin`𒋗𒌅𒌨.
 𒋼𒅕𒌓𒀭𒉌𒌓𒄿𒈾𒀸𒊑𒅎𒊭𒉌𒅎𒊭𒅗𒉆𒋼𒇷𒂊. 𒋼𒅕𒌈𒅆𒄿𒅆𒅁𒊒𒌝𒊭𒆷𒉺𒁴𒊭𒄿𒈾𒊏𒈠𒉌𒋗𒅋𒆷𒆪𒌌𒅆𒄿.
 
 𒁾𒊭𒀉𒋫𒁴𒅇𒈬𒅆𒈾𒅖𒌅𒂗𒈨𒅕𒃸`𒀭𒄑𒉈𒂵𒈩`𒇷𒆠.𒈬𒊭𒉡𒌈𒅖𒌅`OGSL (Oracc Global Sign List)`𒇷𒄣𒌑.
@@ -37,6 +37,23 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 𒅆𒅁𒊏𒄠𒊭𒄿𒈾𒉺𒀭`RIME`𒄑𒍝𒊍𒍪𒋗𒆪𒌦𒈠𒈫𒁾𒀀𒈾𒁉𒀉𒀀𒉿𒅆𒊭`RIME`𒊭𒅆𒅁𒊑𒅎𒋗𒀀𒋾𒋗𒌅𒌨.`enmerkar`𒀀𒈾𒂊𒉿<br>
 𒅆𒅎𒋗𒆪𒌦.𒀀𒈾𒀀𒆷𒆠𒅎𒊭𒉌𒅖𒋗𒆪𒌦𒈠**𒂗𒈨𒅕𒃸**𒇷𒆠.𒋼𒅕𒌓𒊭𒅖𒌅𒉺𒉌𒁴𒋫𒋗𒌑𒀀𒈾𒈾𒍝𒊑𒅎𒊭𒉌𒅖𒋗𒌅𒌨𒈠𒋼𒊑𒋾𒅗𒊭𒈾𒁴𒌑𒀫.<br>
 [𒋼𒅕𒌓𒊭𒅗𒇷𒋗𒉡](docs/install/common.akk.md)𒀀𒈬𒌨.
+
+## 𒅖𒌅`0.2.0`𒀀𒈾`0.3.0` · `𒑱.𒐈.𒑱`
+
+`enmerkar.schema.yaml`𒅇`enmerkar.dict.yaml`𒅖𒋼𒉌𒅖𒋗𒆪𒌦𒈠`Redeploy`𒂊𒁍𒍑.𒄿𒈾𒋼<br>
+𒅕𒁴𒈠𒄴𒊑𒁴`ca`𒀀𒈾𒍝𒊭𒆠𒅔.𒄿𒈾𒋼𒅕𒁴𒌍𒊺𒁴`ca`𒀀𒈾𒊭,`,a`𒀀𒈾𒍝𒊭𒆠𒅔.
+
+| 𒈬𒊭𒋛𒅎 | 0.2.0 | 0.3.0 | 𒀉𒌈 |
+| --- | --- | --- | --- |
+| `ša` | `fa` | `ca` | 𒊭 |
+| `ṣa` | `ca` | `,a` | 𒍝 |
+| `ṭup` | `xup` | `.up` | 𒁾 |
+| `ŋal₂` | `jal2` | `yal2` | 𒅅 |
+| `ya` → `ja` | `ya` | `ja` | 𒉿 |
+| `ʾa` | `,a` | `'a` | 𒀪 |
+| `emeₓgir₂` | `emevgir2` | `emexgir2` | 𒅨 |
+
+𒄿𒈾`emexgir2`,`x`𒀀𒈾`ₓ`𒊭𒆠𒅔.𒄿𒈾`duxv1`,𒉿𒅈𒆠`v`𒈪𒈾𒀜𒍮𒊏𒁴𒋫𒊭𒀜𒁕𒅈.
 
 ## 𒊭𒁕𒊒𒌝
 
@@ -134,6 +151,9 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 | `Shift+'` | `ʾ` | `Shift+X` | `ₓ` |
 | `Shift+2` | `₂` | `Shift+0` | `₀` |
 | `Shift+A` | `a` | `Shift+J` | `j` |
+
+`carrum`𒋗𒌅𒌨𒈠`Space`𒇻𒁍𒌓.𒈗𒋼𒇷𒅅𒆠.`Shift`𒍝𒁀𒀜𒈠𒀀𒁲𒈬𒌅𒂵𒄠𒈠𒊒𒆷𒌅𒈠𒀸𒊬.`carrum`→<br>
+`šarrum`·`ku3sig17`→`ku₃sig₁₇`.`Space`𒌌𒋫𒄩𒀸𒊭𒄴.
 
 𒄿𒈾`;`𒀉𒋫𒁴𒊭`Latin`𒌌𒋫𒊭𒀜𒁕𒅈.𒀀𒈾𒊭𒁕𒅈`ā`,`â`𒅇`Š`𒌑𒉡𒌓𒆷𒉺𒁴𒊭𒉌𒌓𒇷𒆠.
 
