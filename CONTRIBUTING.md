@@ -10,9 +10,9 @@ python3 -m unittest discover -s tests -v
 python3 -m tools.build_dictionary --check
 ```
 
-The dictionary is generated from the source revision and SHA-256 recorded in
-`data/ogsl.lock.json`. Edit the generator rather than the generated entries.
-Keep keyboard mappings compatible with existing input codes. Add regression
+The dictionary is generated from the files pinned in `data/enmerkar.lock.json`
+and `data/ogsl.lock.json`. Edit the generator and regenerate the entries.
+Keep the primary codes aligned with the pinned US QWERTŊ layout. Add regression
 tests when changing extraction, normalization or version conversion.
 
 Do not include user dictionaries, learned frequencies, credentials or RIME
