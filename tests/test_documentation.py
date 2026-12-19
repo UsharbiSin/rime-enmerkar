@@ -133,3 +133,15 @@ class DocumentationTests(unittest.TestCase):
                     self.assertIn(f"| `{old}` | `{new}` | {first[new]} |", text)
                 for sample in ("carrum", "šarrum", "ku3sig17", "ku₃sig₁₇"):
                     self.assertIn(f"`{sample}`", text)
+
+    def test_caps_lock_examples_agree_across_languages(self):
+        for name, suffix in LANGUAGES:
+            guide = ROOT / "docs/install" / ("common" + suffix)
+            with self.subTest(name=name):
+                body = (ROOT / name).read_text(encoding="utf-8")
+                self.assertIn("`Caps Lock`", body)
+                for keys, lower, upper in (("c , . h y o", "š ṣ ṭ ḫ ŋ ś", "Š Ṣ Ṭ Ḫ Ŋ Ś"),
+                                           ("1 2 3 4 5", "ā ē ī ō ū", "Ā Ē Ī Ō Ū"),
+                                           ("6 7 8 9 0", "â ê î ô û", "Â Ê Î Ô Û")):
+                    self.assertIn(f"| `{keys}` | `{lower}` | `{upper}` |", body)
+                self.assertIn("`šŠāĀâÂ`", guide.read_text(encoding="utf-8"))

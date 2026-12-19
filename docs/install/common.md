@@ -43,7 +43,7 @@ switcher and select **𒂗𒈨𒅕𒃸**. Desktop RIME defaults commonly provide
 
 ## Check the result
 
-Type `en` to find **𒂗**. Use these checks after installation or upgrade.
+With `Caps Lock` off, type `en` to find **𒂗**. Use these checks after installation or upgrade.
 
 | Keys | Expected result |
 | --- | --- |
@@ -51,6 +51,10 @@ Type `en` to find **𒂗**. Use these checks after installation or upgrade.
 | `,a` or `s,a`, then `Space` | 𒍝 (ṣa) |
 | `du10`, then `Space` | Both digits stay in `du₁₀` until you commit 𒄭. |
 | Hold `Shift` throughout `carrum` | `šarrum` appears immediately. |
+
+On keyboards that report `Caps Lock`, turn it on and press `c`, `Shift+C`,
+`1`, `Shift+1`, `6` and `Shift+6`. The result should be `šŠāĀâÂ`. Turn it
+off again and confirm that `ca` followed by `Space` gives 𒊭.
 
 If `ca` still produces 𒍝, check that both YAML files came from the same
 new archive. Replace both even if the extracted files have earlier
