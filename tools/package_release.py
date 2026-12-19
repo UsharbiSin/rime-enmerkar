@@ -10,16 +10,17 @@ import re
 import subprocess
 import zipfile
 
+from tools.build_dictionary import LAYOUT, SIGN_LIST
 from tools.version import ROOT, format_version, parse_version, read_version
 
 SCHEMAS = (
     "enmerkar.schema.yaml",
     "enmerkar.dict.yaml",
-    "enmerkar_symbols.dict.yaml",
 )
 DOCUMENTS = (
     "README.md", "README.en.md", "README.zh-CN.md", "NOTICE.md", "LICENSE",
-    "LICENSES/Enmerkar.txt", "data/ogsl.lock.json", "data/dictionary-stats.json",
+    "LICENSES/Enmerkar.txt", "data/ogsl.lock.json", "data/enmerkar.lock.json",
+    "data/dictionary-stats.json",
     "docs/install/common.md", "docs/install/linux.md", "docs/install/macos.md",
     "docs/install/windows.md", "docs/install/android.md", "docs/install/ios.md",
     "docs/install/common.akk.md", "docs/install/common.zh-CN.md",
@@ -67,6 +68,10 @@ def collect(root: Path = ROOT) -> dict[str, bytes]:
         raise ValueError("Dictionary does not match the recorded SHA-256")
     if stats["source_sha256"] != lock["sha256"]:
         raise ValueError("Dictionary statistics and OGSL source lock disagree")
+    upstream = json.loads(files["data/enmerkar.lock.json"])
+    if (stats["enmerkar_sha256"] != upstream["files"][SIGN_LIST]
+            or stats["layout_sha256"] != upstream["files"][LAYOUT]):
+        raise ValueError("Dictionary statistics and Enmerkar source lock disagree")
     return dict(sorted(files.items()))
 
 
@@ -125,6 +130,7 @@ def build(root: Path = ROOT, destination: Path | None = None,
         "version": version,
         "components": dict(zip(("major", "minor", "patch"), components)),
         "ogsl_source_commit": lock["source_commit"],
+        "enmerkar_source_commit": json.loads(files["data/enmerkar.lock.json"])["source_commit"],
         "files": {name: digest(data) for name, data in files.items()},
     }
     (destination / "manifest.json").write_text(

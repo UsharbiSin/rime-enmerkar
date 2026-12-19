@@ -35,14 +35,16 @@ class PackageTests(unittest.TestCase):
             self.assertEqual(first.read_bytes(), second.read_bytes())
             with zipfile.ZipFile(first) as archive:
                 names = archive.namelist()
-                for name in SCHEMAS:
-                    self.assertIn(name, names)
+                self.assertEqual({n for n in names if n.endswith(".yaml")},
+                                 {"enmerkar.schema.yaml", "enmerkar.dict.yaml"})
                 for guide in ("common", "linux", "macos", "windows", "android", "ios"):
                     for suffix in (".md", ".akk.md", ".zh-CN.md"):
                         self.assertIn(f"docs/install/{guide}{suffix}", names)
                 self.assertNotIn(".env", names)
                 self.assertFalse(any("userdb" in n or n.startswith("rime/") for n in names))
                 manifest = json.loads((first.parent / "manifest.json").read_text(encoding="utf-8"))
+                upstream = json.loads(archive.read("data/enmerkar.lock.json"))
+                self.assertEqual(manifest["enmerkar_source_commit"], upstream["source_commit"])
                 self.assertEqual(set(manifest["files"]), set(names))
                 for name in names:
                     self.assertEqual(hashlib.sha256(archive.read(name)).hexdigest(),
@@ -84,6 +86,19 @@ class PackageTests(unittest.TestCase):
             self.assertEqual([key for key in first if first[key] != changed[key]], [name])
             source.write_bytes(original)
             self.assertEqual(timestamps(), first)
+
+    def test_enmerkar_lock_mismatch_fails(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.fixture(root)
+            path = root / "data/enmerkar.lock.json"
+            lock = json.loads(path.read_text(encoding="utf-8"))
+            for filename in lock["files"]:
+                modified = json.loads(json.dumps(lock))
+                modified["files"][filename] = "0" * 64
+                path.write_text(json.dumps(modified), encoding="utf-8")
+                with self.subTest(filename=filename), self.assertRaisesRegex(ValueError, "Enmerkar"):
+                    collect(root)
 
     def test_dictionary_tampering_fails(self):
         with tempfile.TemporaryDirectory() as tmp:
