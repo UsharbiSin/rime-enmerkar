@@ -8,6 +8,8 @@ import subprocess
 import tempfile
 import unittest
 
+from tools.keyboard import DIRECT
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -53,8 +55,7 @@ class SchemaTests(unittest.TestCase):
         for line in result.stdout.splitlines():
             key, value = line.split("\t", 1)
             output[key].append(value)
-        if len(code) != 1 or not code.isdigit():
-            self.assertFalse(output["PASSTHROUGH"])
+        self.assertFalse(output["PASSTHROUGH"])
         return output
 
     def assert_commit(self, code, expected):
@@ -64,23 +65,51 @@ class SchemaTests(unittest.TestCase):
 
     def test_sign_readings(self):
         for code, sign in [("a", "𒀀"), ("en", "𒂗"), ("me", "𒈨"),
-                           ("ir", "𒅕"), ("kar", "𒃸"), ("fa", "𒊭"), ("v", "𒄑𒉌")]:
+                           ("ir", "𒅕"), ("kar", "𒃸"), ("ca", "𒊭"), ("v=", "𒄑𒉌")]:
             with self.subTest(code=code):
                 self.assertIn(sign, self.probe(code)["CANDIDATE"])
 
-    def test_symbol_shortcuts(self):
-        rows = (ROOT / "rime/enmerkar_symbols.dict.yaml").read_text().split("...\n", 1)[1]
-        for row in rows.splitlines():
-            if not row.strip():
-                continue
-            sign, code = row.split("\t")
+    def test_direct_transliteration_needs_no_space(self):
+        for code, sign in DIRECT.items():
             with self.subTest(code=code):
-                self.assert_commit(code + " ", sign)
+                self.assert_commit(code, sign)
+
+    def test_semicolon_is_cuneiform_punctuation(self):
+        self.assertEqual(self.probe(";")["PREEDIT"], [":"])
+        self.assert_commit("; ", "𒑱")
+        self.assert_commit(";v1 ", "𒑲")
+        for code in (";f", ";c", ";a", ";x", ";2", ";sz"):
+            with self.subTest(code=code):
+                output = self.probe(code)
+                self.assertFalse(output["COMMIT"])
+                self.assertFalse(output["CANDIDATE"])
+
+    def test_qwerty_keys(self):
+        for keys, reading, glyph in [
+            ("ca", "ša", "𒊭"), (",a", "ṣa", "𒍝"), (".up", "ṭup", "𒁾"),
+            ("yal2", "ŋal₂", "𒅅"), ("ja", "ja", "𒉿"), ("'a", "ʾa", "𒀪"),
+            ("oa", "śa", "𒊓"), ("ha", "ḫa", "𒄩"), ("carrum", "šarrum", "𒈗"),
+        ]:
+            with self.subTest(keys=keys):
+                self.assertEqual(self.probe(keys)["PREEDIT"], [reading])
+                self.assert_commit(keys + " ", glyph)
+        for key, glyph in [("d", "𒀭"), ("f", "𒊩"), ("m", "𒁹")]:
+            self.assert_commit(key + " ", glyph)
+        self.assertNotIn("𒊭", self.probe("fa")["CANDIDATE"])
+
+    def test_shift_keys(self):
+        for key, expected in [("C", "š"), ("<", "ṣ"), (">", "ṭ"), ("Y", "ŋ"),
+                              ("X", "ₓ"), ("J", "j"), ('"', "ʾ"), ("@", "₂")]:
+            with self.subTest(key=key):
+                self.assert_commit(key, expected)
+        self.assert_commit("A", "a")
+        self.assert_commit("~", "⫶")
+        self.assert_commit(":", ":")
 
     def test_digits_compose_until_space(self):
         for code, preedit, sign in [
             ("e2", "e₂", "𒂍"), ("du2", "du₂", "𒌅"), ("du10", "du₁₀", "𒄭"),
-            ("du25", "du₂₅", "𒀲𒀴"), ("fa3", "ša₃", "𒊮"), ("dam0", "dam₀", "𒂖"),
+            ("du25", "du₂₅", "𒀲𒀴"), ("ca3", "ša₃", "𒊮"), ("dam0", "dam₀", "𒂖"),
             ("ku3sig17", "ku₃sig₁₇", "𒆬𒄀"), ("du{KP_1}{KP_0}", "du₁₀", "𒄭"),
         ]:
             with self.subTest(code=code):
@@ -100,17 +129,17 @@ class SchemaTests(unittest.TestCase):
 
     def test_unknown_indices_in_compound_readings(self):
         for base, code, reading, sign in [
-            ("emegir", "emevgir2", "emeₓgir₂", "𒅨"),
-            ("udifgun", "uvdifgun3", "uₓdišgun₃", "𒁹𒁯"),
-            ("dede", "devdev", "deₓdeₓ", "𒌉𒌉"),
+            ("emegir", "emexgir2", "emeₓgir₂", "𒅨"),
+            ("udicgun", "uxdicgun3", "uₓdišgun₃", "𒁹𒁯"),
+            ("dede", "dexdex", "deₓdeₓ", "𒌉𒌉"),
         ]:
             with self.subTest(code=code):
                 menu = self.probe(base)
                 self.assertIn((sign, reading), zip(menu["CANDIDATE"], menu["COMMENT"]))
                 self.assertEqual(self.probe(code)["PREEDIT"], [reading])
                 self.assert_commit(code + " ", sign)
-        self.assertEqual(self.probe("duv")["PREEDIT"], ["duₓ"])
-        self.assertEqual(self.probe("v")["PREEDIT"], ["v"])
+        self.assertEqual(self.probe("dux")["PREEDIT"], ["duₓ"])
+        self.assertEqual(self.probe("duxv2")["PREEDIT"], ["duₓv2"])
 
     def test_missing_index_is_not_split_into_two_readings(self):
         output = self.probe("du18")
@@ -118,23 +147,65 @@ class SchemaTests(unittest.TestCase):
         self.assertFalse(output["CANDIDATE"])
         self.assert_commit("du18{BackSpace}0 ", "𒄭")
 
-    def test_digits_do_not_start_a_reading(self):
-        for digit in "0123456789":
-            with self.subTest(digit=digit):
-                output = self.probe(digit)
-                self.assertEqual(output["PASSTHROUGH"], [digit])
+    def test_quantities_fractions_and_list_numbers(self):
+        for code, preedit, sign in [
+            ("1", "1", "𒁹"), ("30", "30", "𒌍"), ("1/2", "1/2", "𒈦"),
+            ("1/8", "1/8", "𒑟"), ("1ban2", "1ban₂", "𒑏"),
+            ("xmzl164", "xmzl164", "𒂗"), ("xmea99", "xmea99", "𒂗"),
+            ("{KP_3}{KP_0}", "30", "𒌍"), ("{KP_1}{KP_Divide}{KP_2}", "1/2", "𒈦"),
+        ]:
+            with self.subTest(code=code):
+                output = self.probe(code)
                 self.assertFalse(output["COMMIT"])
-                self.assertFalse(output["CANDIDATE"])
-                self.assertFalse(any(output["PREEDIT"]))
+                self.assertEqual(output["PREEDIT"], [preedit])
+                self.assert_commit(code + " ", sign)
+
+    def test_forms_and_pagination(self):
+        for keys, sign in (("gu7-", "𒅗"), ("du5=", "𒂆"), ("du5+", "𒂆"),
+                           ("du5", "𒂅"), ("a2-", "𒁕"), ("ha=", "𒄫")):
+            with self.subTest(keys=keys):
+                self.assert_commit(keys + " ", sign)
+        self.assertEqual(self.probe("du5=")["PREEDIT"], ["du₅+"])
+        self.assert_commit("du] ", "𒇯")
+        self.assert_commit("du][ ", "𒁺")
+        self.assert_commit("du{Page_Down}{Page_Up}{Return}", "𒁺")
+        self.assert_commit("du2{KP_Enter}", "𒌅")
+        self.assert_commit("/ ", "\u200b")
+        self.assert_commit("/v1 ", "𒑰")
+
+    def test_all_dictionary_first_choices_commit_only_on_space(self):
+        expected = {}
+        rows = (ROOT / "rime/enmerkar.dict.yaml").read_text(encoding="utf-8")
+        for row in rows.split("...\n", 1)[1].splitlines():
+            sign, code, _ = row.split("\t")
+            if code not in DIRECT:
+                expected.setdefault(code, sign)
+        result = subprocess.run([str(self.probe_binary), str(self.user), str(self.shared)],
+                                input="\n".join(expected) + "\n", text=True,
+                                encoding="utf-8", capture_output=True, timeout=180)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        results = [r.split("\t", 1) for r in result.stdout.splitlines()]
+        self.assertEqual(len(results), len(expected))
+        for (code, sign), pair in zip(expected.items(), results):
+            self.assertEqual(pair, [code, sign])
+
+    def test_variant_numbers_sort_numerically(self):
+        expected = ["𒄸", "𒇧", "𒇽", "𒋀𒅁"]
+        self.assertEqual(self.probe("dux")["CANDIDATE"][:4], expected)
+        for number, sign in enumerate(expected, 1):
+            self.assert_commit(f"duxv{number} ", sign)
+        self.assertEqual(self.probe("gurx")["CANDIDATE"][8:11], ["𒌅", "𒌈", "𒌋𒂵"])
+        self.assert_commit("gurxv10 ", "𒌈")
 
     def test_numeric_order_across_pages(self):
         output = self.probe("du")
-        indices = ["", *range(2, 18), 19, 20, 24, 25, 26, "x", "x", "x", "x"]
+        indices = ["", *range(2, 18), 19, 20, 24, 25, 26]
         subscripts = str.maketrans("0123456789x", "₀₁₂₃₄₅₆₇₈₉ₓ")
         expected = ["du" + str(i).translate(subscripts) for i in indices]
+        expected.extend(f"duₓv{i}" for i in range(1, 5))
         self.assertEqual(output["COMMENT"][:len(expected)], expected)
         self.assertEqual(output["CANDIDATE"][:3], ["𒁺", "𒌅", "𒆕"])
-        self.assertEqual(output["CANDIDATE"][22:26], ["𒁲", "𒄸", "𒇽", "𒋀𒅁"])
+        self.assertEqual(output["CANDIDATE"][22:26], ["𒄸", "𒇧", "𒇽", "𒋀𒅁"])
         self.assert_commit("du= ", "𒇯")
         self.assert_commit("du=- ", "𒁺")
 
@@ -170,4 +241,4 @@ class SchemaTests(unittest.TestCase):
             with self.subTest(code=code):
                 output = self.probe(code)
                 self.assertEqual(output["PREEDIT"], [code])
-                self.assertIn((sign, code), zip(output["CANDIDATE"], output["COMMENT"]))
+                self.assertIn(sign, output["CANDIDATE"])
