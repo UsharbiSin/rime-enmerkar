@@ -62,6 +62,20 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 | `y` | ŋ | `'` | ʾ |
 | `o` | ś | `x` | ₓ |
 
+还可以用 [Oracc 字表检索栏](https://oracc.museum.upenn.edu/osl/signlist/) 的四组替代拼法。
+两种写法对应同一个读音，该读音的候选和下标顺序相同。
+
+| 读音 | Enmerkar 键位 | Oracc 兼容写法 | 字形 |
+| --- | --- | --- | --- |
+| ša | `ca` | `sza` | 𒊭 |
+| ṣa | `,a` | `s,a` | 𒍝 |
+| ṭup | `.up` | `t,up` | 𒁾 |
+| śa | `oa` | `ssa` | 𒊓 |
+
+同一读音里也可以混用。例如 gišmaš 写成 `gicmac`、`giszmac`、`gicmasz` 或
+`giszmasz` 都能输入 𒀣。`lamassu` 中的两个 s 会照常保留。
+完整读音的候选之后，RIME 还可能列出根据开头几个按键匹配的短读音，具体取决于实际拼法。
+
 `j` 保留 j 的读法。单独输入 `d`、`m`、`f` 并确认，依次得到限定符 𒀭、𒁹、𒊩。
 单引号用于输入 ʾ。
 

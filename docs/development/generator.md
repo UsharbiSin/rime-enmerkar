@@ -62,6 +62,21 @@ each composition into its physical keys. The table parser rejects duplicate
 compositions, unknown keys and invalid outputs. The only non-cuneiform
 output in the composition table is the zero-width space on `/`.
 
+### Oracc lookup spellings
+
+The [Oracc sign list](https://oracc.museum.upenn.edu/osl/signlist/)
+accepts simplified transliteration. This scheme adds `sz` for š, `s,` for ṣ,
+`t,` for ṭ and `ss` for ś. The primary US key is the first choice for each
+letter. `spellings` takes the product of the choices, so a value with two
+such letters has four spellings. Each primary assignment is checked for
+collisions before supplemental readings are added.
+
+The pinned tables use ś initially or at the end of a reading before its
+index or variant. The display rules restrict `ss` to these positions so
+that `lamassu` and `dussa2` retain both s characters. Recheck the rules
+when refreshing either source. Enmerkar keeps `f` as a determinative,
+`v` for variants, `j` for j and `y` for ŋ.
+
 ### Reading sources
 
 Enmerkar has priority. Only direct `v` children of encoded OGSL `sign`

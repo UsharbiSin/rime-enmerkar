@@ -70,6 +70,22 @@ menu open, `-` and `=` otherwise go back and forward one page.
 | `y` | ŋ | `'` | ʾ |
 | `o` | ś | `x` | ₓ |
 
+Four additional spellings come from the
+[Oracc sign list lookup](https://oracc.museum.upenn.edu/osl/signlist/).
+Both spellings give the same signs in the same order for a complete reading.
+
+| Reading | Enmerkar | Oracc alternative | Sign |
+| --- | --- | --- | --- |
+| ša | `ca` | `sza` | 𒊭 |
+| ṣa | `,a` | `s,a` | 𒍝 |
+| ṭup | `.up` | `t,up` | 𒁾 |
+| śa | `oa` | `ssa` | 𒊓 |
+
+You can mix spellings. For gišmaš, `gicmac`, `giszmac`, `gicmasz` and
+`giszmasz` all give 𒀣. The double s in `lamassu` stays intact.
+After the complete reading, RIME may show additional matches for shorter
+prefixes. These depend on which keys you typed.
+
 The physical `j` key keeps the letter j. Type `d`, `m` or `f` and confirm
 to enter the determinatives 𒀭, 𒁹 or 𒊩. An apostrophe enters ʾ.
 

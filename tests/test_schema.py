@@ -106,6 +106,29 @@ class SchemaTests(unittest.TestCase):
         self.assert_commit("~", "⫶")
         self.assert_commit(":", ":")
 
+    def test_oracc_readings_keep_their_indices(self):
+        for keys, alias, expected in [
+            ("ca", "sza", "ša"), (",a", "s,a", "ṣa"), (".up", "t,up", "ṭup"),
+            ("oa", "ssa", "śa"), ("ca3", "sza3", "ša₃"), ("ao", "ass", "aś"),
+            ("caman=", "szaman=", "šaman+"), ("ance-", "ansze-", "anše-"),
+        ]:
+            with self.subTest(keys=keys, alias=alias):
+                first, other = self.probe(keys), self.probe(alias)
+                self.assertEqual(other["PREEDIT"], [expected])
+                self.assertEqual(other["PREEDIT"], first["PREEDIT"])
+                self.assertEqual(other["CANDIDATE"], first["CANDIDATE"])
+                self.assertEqual(other["COMMENT"], first["COMMENT"])
+                self.assert_commit(alias + " ", first["CANDIDATE"][0])
+        self.assert_commit("sza{Down} " * 3 + "sza ", "𒃻𒃻𒃻𒊭")
+
+    def test_mixed_spellings_and_literal_double_s(self):
+        for code in ("gicmac", "giszmac", "gicmasz", "giszmasz"):
+            with self.subTest(code=code):
+                self.assertEqual(self.probe(code)["PREEDIT"], ["gišmaš"])
+                self.assert_commit(code + " ", "𒀣")
+        for code, display in (("lamassu", "lamassu"), ("dussa2", "dussa₂")):
+            self.assertEqual(self.probe(code)["PREEDIT"], [display])
+
     def test_digits_compose_until_space(self):
         for code, preedit, sign in [
             ("e2", "e₂", "𒂍"), ("du2", "du₂", "𒌅"), ("du10", "du₁₀", "𒄭"),

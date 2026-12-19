@@ -66,6 +66,20 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 | `y` | `ŋ` | `'` | `ʾ` |
 | `o` | `ś` | `x` | `ₓ` |
 
+𒄿𒈾[`Oracc`](https://oracc.museum.upenn.edu/osl/signlist/)`4`𒈬𒊭𒉡𒌈𒊭𒊭𒁕𒊑<br>
+𒅎𒄿𒁀𒀸𒋗𒌑.𒄿𒈾𒅆𒅁𒊑𒅎𒀭𒉌𒅎𒈬𒊭𒋛𒅎𒆠𒀀𒄠𒇻𒌑𒆠𒀀𒄠𒋫𒊭𒀜𒁕𒅈.𒄿𒀉𒌈𒅇𒋛𒀉𒊒𒌝𒊭𒀉𒋫𒁴𒊭𒈬𒋗𒀀𒋾𒆠𒈠𒉺𒈾.
+
+| 𒈬𒊭𒋛𒅎 | 𒂗𒈨𒅕𒃸 | `Oracc` | 𒀉𒌈 |
+| --- | --- | --- | --- |
+| `ša` | `ca` | `sza` | 𒊭 |
+| `ṣa` | `,a` | `s,a` | 𒍝 |
+| `ṭup` | `.up` | `t,up` | 𒁾 |
+| `śa` | `oa` | `ssa` | 𒊓 |
+
+𒄿𒈾`gišmaš`,𒀀𒈾𒆗`š`,`c`𒇻𒌑`sz`𒇻𒁍𒌓.`gicmac`,`giszmac`,`gicmasz`,<br>
+`giszmasz`→𒀣.𒄿𒈾`lamassu`,`ss`𒆠𒈠𒉺𒈾.𒉿𒅈𒆠𒀉𒋫𒁴𒊭𒈬𒂵𒄠𒊑𒅎`RIME`𒀉𒋫𒁴𒊭𒊑𒌍𒈬𒌑𒆗𒇴.𒋳𒈠𒊭𒁕𒊏<br>
+𒄠𒌅𒊭𒀭𒈾,𒀉𒋫𒌈𒀭𒉌𒀀𒌈𒊭𒈾𒀀.
+
 `j`𒆠𒈠𒉺𒈾.`d`,`m`𒇻𒌑`f`𒋗𒌅𒌨𒈠`Space`𒇻𒁍𒌓.`d`→ 𒀭,`m`→ 𒁹,`f`→ 𒊩.
 
 `du`𒋗𒌅𒌨𒈠𒀉𒋫𒁴𒀀𒈬𒌨.𒋳𒈠𒈪𒈾𒁴𒋫𒊭𒀜𒁕𒅈,𒅆𒅁𒊒𒌝𒀉𒋫𒁴𒊭𒈪𒈾𒁴𒅆𒈾𒋾𒄿𒊭𒀀𒌑𒆗𒆷𒄠.𒉿𒅈𒆠𒄿𒀉𒁴𒈠𒄴𒊑𒁴𒊭𒈪𒉡𒁴𒊭𒉌𒌓𒊭𒁕𒊏<br>
