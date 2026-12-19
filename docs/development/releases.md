@@ -12,9 +12,8 @@ and check their consistency. They do not choose which number to increment.
 In `X.Y.Z`, `X` is the major component, `Y` the minor component and `Z` the
 patch component. The project is in initial development, so `X` remains zero.
 A new input mode advances the minor component and resets the patch to zero.
-A compatible correction can advance just the patch component. For example,
-a correction alone after `0.3.0` could be `0.3.1` (`𒑱.𒐈.𒁹`). Adding
-continuous transliteration in `0.4.0` (`𒑱.𒐉.𒑱`) changes the middle number.
+A compatible fix alone advances the patch component. For example, a fix
+to `0.4.0` (`𒑱.𒐉.𒑱`) would give `0.4.1` (`𒑱.𒐉.𒁹`).
 
 ### Cuneiform version tags
 

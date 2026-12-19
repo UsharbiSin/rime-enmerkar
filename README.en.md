@@ -39,11 +39,10 @@ enable `enmerkar`, redeploy and select **𒂗𒈨𒅕𒃸**.
 Back up existing configuration and retain your other schemes.
 See [shared configuration](docs/install/common.md).
 
-## Upgrading from 0.3.0 to 0.4.0 · `𒑱.𒐉.𒑱`
+## Keyboard quick reference
 
-Replace `enmerkar.schema.yaml` and `enmerkar.dict.yaml` from the same
-archive, then redeploy. Keep the existing `enmerkar` entry. Select
-**𒂗𒈨𒅕𒃸** and leave RIME's ASCII mode off.
+Use `enmerkar.schema.yaml` and `enmerkar.dict.yaml` from the same archive.
+After redeployment, select **𒂗𒈨𒅕𒃸** and leave RIME's ASCII mode off.
 
 | Keys | Caps Lock off | Caps Lock on |
 | --- | --- | --- |
@@ -55,25 +54,7 @@ archive, then redeploy. Keep the existing `enmerkar` entry. Select
 Turn on `Caps Lock` for continuous transliteration. For a lowercase vowel,
 release `Shift` after the mark. For a capital, keep holding it through the
 vowel. Type `_a_A^a^A16` to check for `āĀâÂ₁₆`. Turn `Caps Lock` off again
-for cuneiform. The readings and their candidate order are unchanged.
-
-### Earlier key changes from 0.2.0 to 0.3.0 · `𒑱.𒐈.𒑱`
-
-If you last used 0.2.0, note the change to `ca`. Since 0.3.0 it gives
-𒊭 (ša). Use `,a` for the previous sign 𒍝 (ṣa).
-
-| Reading | 0.2.0 | 0.3.0 | Sign |
-| --- | --- | --- | --- |
-| `ša` | `fa` | `ca` | 𒊭 |
-| `ṣa` | `ca` | `,a` | 𒍝 |
-| `ṭup` | `xup` | `.up` | 𒁾 |
-| `ŋal₂` | `jal2` | `yal2` | 𒅅 |
-| `ya` → `ja` | `ya` | `ja` | 𒉿 |
-| `ʾa` | `,a` | `'a` | 𒀪 |
-| `emeₓgir₂` | `emevgir2` | `emexgir2` | 𒅨 |
-
-Use `x` for the unknown index ₓ, even inside a reading. In `duxv1`,
-`v1` selects the first variant of duₓ.
+for cuneiform.
 
 ## Typing
 
@@ -139,6 +120,8 @@ commits with `Space`.
 | `.up` | ṭup | 𒁾 |
 | `yal2` | ŋal₂ | 𒅅 |
 | `'a` | ʾa | 𒀪 |
+| `ja` | ja | 𒉿 |
+| `emexgir2` | emeₓgir₂ | 𒅨 |
 | `duxv1` | duₓv1 | 𒄸 |
 
 The unindexed reading comes first, followed by numeric indices, then
@@ -262,7 +245,7 @@ script's behavior and the distinction between the two entry points.
 ## Versions and layout
 
 Versions contain three integers, displayed as cuneiform tags: for example,
-`𒑱.𒁹.𒑱` represents `0.1.0`. Sixty is `𒐕`, without a hyphen or trailing
+`𒑱.𒐉.𒑱` represents `0.4.0`. Sixty is `𒐕`, without a hyphen or trailing
 zero; zero itself is `𒑱`. Integer components are stored in `VERSION.json`,
 so version order does not depend on Unicode lexical sorting.
 See [building and releasing](docs/development/releases.md).
