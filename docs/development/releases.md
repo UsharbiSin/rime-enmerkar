@@ -50,10 +50,18 @@ credentials, learned frequencies, user databases or platform-specific
 compiled files are included.
 
 `dist/manifest.json` records the version, OGSL revision and hashes of every
-packaged file. `dist/SHA256SUMS` covers the ZIP and manifest. ZIP timestamps,
-file ordering and permissions are fixed to make repeated builds stable in
-the same compression environment. `dist/RELEASE.md` is generated from the
-release template and commit subjects since the preceding ancestor version.
+packaged file. `dist/SHA256SUMS` covers the ZIP and manifest. File order,
+permissions and ZIP timestamps are reproducible in the same compression
+environment. `dist/RELEASE.md` is generated from the release template and
+commit subjects since the preceding ancestor version.
+
+RIME compares the schema's modification time with its cached build record.
+If an extractor preserves a constant ZIP timestamp across upgrades, RIME
+can keep the old key bindings even after redeployment. The packager derives
+the schema timestamp from the first 28 bits of its SHA-256, in two-second
+ZIP ticks. It reserves the ZIP epoch for the other files. This timestamp
+is a cache hint and can move backwards. Replace all three YAML files on
+upgrade, including files that appear older, then redeploy.
 
 ## GitHub Actions
 
