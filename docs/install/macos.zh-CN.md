@@ -13,12 +13,12 @@
 ~/Library/Rime/
 ```
 
-将正式发布压缩包中的 `enmerkar.schema.yaml`、`enmerkar.dict.yaml` 和
-`enmerkar_symbols.dict.yaml` 复制到此目录，**不要放进 Squirrel 应用程序包内部**。
+将正式发布压缩包中的 `enmerkar.schema.yaml` 和 `enmerkar.dict.yaml`
+复制到此目录，**不要放进 Squirrel 应用程序包内部**。
 
 根据[通用配置](common.zh-CN.md#启用方案)启用 `enmerkar`。
 在 Squirrel 输入法菜单选择 **Deploy（部署）**，然后在方案选择菜单中选择
-**𒂗𒈨𒅕𒃸**。输入 `en` 检查 **𒂗**，输入 `;f` 检查 **š**。
+**𒂗𒈨𒅕𒃸**。输入 `en` 检查 **𒂗**，按 `Shift+C` 检查 **š**。
 
 在目标应用中使用支持楔形文字的字体。设置候选窗口字体，不代表每个目标应用也
 安装或启用了相同的字体。**本项目尚未在 macOS 实机上验证 Squirrel GUI**；

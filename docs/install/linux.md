@@ -25,10 +25,10 @@ From a source checkout, copy the files without replacing global settings:
 ```sh
 rime_dir="${XDG_DATA_HOME:-$HOME/.local/share}/fcitx5/rime"
 mkdir -p "$rime_dir"
-cp -i rime/enmerkar.schema.yaml rime/enmerkar.dict.yaml   rime/enmerkar_symbols.dict.yaml "$rime_dir/"
+cp -i rime/enmerkar.schema.yaml rime/enmerkar.dict.yaml "$rime_dir/"
 ```
 
-For a release ZIP, copy its three root-level YAML files instead. Follow
+For a release ZIP, copy its two root-level YAML files instead. Follow
 [Shared setup](common.md#enable-the-scheme), activate Rime and choose
 **Deploy** from its menu. Select **𒂗𒈨𒅕𒃸** after deployment.
 
@@ -39,7 +39,7 @@ methods. Its default user directory is `~/.config/ibus/rime/`:
 
 ```sh
 mkdir -p "$HOME/.config/ibus/rime"
-cp -i rime/enmerkar.schema.yaml rime/enmerkar.dict.yaml   rime/enmerkar_symbols.dict.yaml "$HOME/.config/ibus/rime/"
+cp -i rime/enmerkar.schema.yaml rime/enmerkar.dict.yaml "$HOME/.config/ibus/rime/"
 ```
 
 Enable `enmerkar` as in the shared guide, then use IBus Rime's deployment

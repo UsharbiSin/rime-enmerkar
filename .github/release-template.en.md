@@ -15,9 +15,8 @@ recorded history from its beginning:
 
 ## Download and verify
 
-`rime-enmerkar.zip` contains the three scheme files at the archive root:
-`enmerkar.schema.yaml`, `enmerkar.dict.yaml` and
-`enmerkar_symbols.dict.yaml`. It also contains the introductions,
+`rime-enmerkar.zip` contains `enmerkar.schema.yaml` and `enmerkar.dict.yaml`
+at the archive root. It also contains the introductions,
 installation guides and license notices.
 
 `manifest.json` records the version, source revision and SHA-256 of each
@@ -27,7 +26,7 @@ changed bytes; they are not a digital signature or a warranty.
 
 ## Install or update
 
-Back up your existing configuration. Copy the three YAML files to your
+Back up your existing configuration. Copy both YAML files to your
 frontend's RIME user directory, enable `enmerkar`, redeploy, and select
 𒂗𒈨𒅕𒃸. Keep other schemes and personal data. Follow the relevant guide in
 `docs/install/` for Linux, macOS, Windows, Android or iOS. Ordinary
@@ -39,10 +38,12 @@ replace checks on your particular mobile keyboard and its file-access rules.
 
 ## Source and terms
 
-The dictionary is derived from OGSL (Oracc Global Sign List), at source
-revision `{{source_commit}}`. The lock and build statistics are included in
-`data/`. OGSL covers more than one period; the scheme is not an Old Babylonian
-grammar or orthography checker. A sign's appearance depends on the chosen font.
+The primary table and layout come from Enmerkar. The source revision is
+recorded in `data/enmerkar.lock.json`. Supplementary readings come from
+OGSL (Oracc Global Sign List) at revision `{{source_commit}}`.
+The source locks and build statistics are included in `data/`.
+OGSL covers multiple periods. The scheme does not check Old Babylonian
+grammar or orthography. A sign's appearance depends on the chosen font.
 
 Read `NOTICE.md`, `LICENSE` and `LICENSES/` for original-code and third-party
 terms. The project's MIT license does not replace the terms of OGSL data or
