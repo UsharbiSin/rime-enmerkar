@@ -35,14 +35,26 @@ append `- schema: enmerkar` to your existing list instead. Preserve other
 schemes and unrelated settings. A frontend's scheme-selection screen is
 also suitable when it offers the installed scheme.
 
+If `enmerkar` is already enabled, keep just its existing entry.
+
 Use the frontend's **Deploy / Redeploy** command, then open its scheme
 switcher and select **𒂗𒈨𒅕𒃸**. Desktop RIME defaults commonly provide
 `Ctrl+grave` or `F4`; frontend or user settings can change those keys.
 
 ## Check the result
 
-Type `en` and find **𒂗** among the candidates. Type `ca` and find **𒊭**.
-Type `Shift+C` for the literal character **š**, and `Shift+0` for **₀**.
+Type `en` to find **𒂗**. Use these checks after installation or upgrade.
+
+| Keys | Expected result |
+| --- | --- |
+| `ca` or `sza`, then `Space` | 𒊭 (ša) |
+| `,a` or `s,a`, then `Space` | 𒍝 (ṣa) |
+| `du10`, then `Space` | Both digits stay in `du₁₀` until you commit 𒄭. |
+| Hold `Shift` throughout `carrum` | `šarrum` appears immediately. |
+
+If `ca` still produces 𒍝, check that both YAML files came from the same
+new archive. Replace both even if the extracted files have earlier
+timestamps. Redeploy and select **𒂗𒈨𒅕𒃸** again.
 
 If the scheme is absent, confirm the two filenames, the enabled schema
 ID `enmerkar`, valid YAML indentation and a successful deployment. If signs

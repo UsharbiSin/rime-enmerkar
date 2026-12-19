@@ -32,6 +32,13 @@ frontend's RIME user directory, enable `enmerkar`, redeploy, and select
 `docs/install/` for Linux, macOS, Windows, Android or iOS. Ordinary
 installation needs neither Python nor a fresh download of OGSL.
 
+Replace both files even if the extracted copies have earlier timestamps.
+After redeployment, `ca` should give 𒊭 and `,a` should give 𒍝.
+
+Type `du10` to see `du₁₀`, then press `Space` to commit 𒄭. Hold `Shift`
+throughout `carrum` to write `šarrum` directly. Once these checks pass,
+you can archive the old `enmerkar_symbols.dict.yaml` from 0.2.0.
+
 `README.md` is the Akkadian introduction; `README.en.md` and
 `README.zh-CN.md` provide English and Chinese versions. Engine tests do not
 replace checks on your particular mobile keyboard and its file-access rules.
