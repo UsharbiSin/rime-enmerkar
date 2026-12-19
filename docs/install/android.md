@@ -19,10 +19,12 @@ Enable `enmerkar` following [Shared setup](common.md#enable-the-scheme),
 then run **Deploy** in Trime. Open its input-scheme selector and choose
 **𒂗𒈨𒅕𒃸**. Use an alphabetic keyboard layout, type `en`, and select **𒂗**.
 
-To type š, the keyboard must send `Shift+C` to RIME. If its symbol panel
-inserts text directly, use an alphabetic layout or a hardware keyboard.
-Candidate taps can select
-signs without a desktop number row.
+With `Caps Lock` off, `Shift+C` gives š if the keyboard sends the shifted
+key to RIME. Continuous transliteration also requires the `Caps Lock`
+state. With it on, try `_a` → ā and `^a` → â. If the keyboard inserts
+symbols directly or lacks a lock key, try a hardware keyboard. You can
+still type cuneiform with `Caps Lock` off.
+Tap a candidate to select it.
 
 A missing glyph is usually a font-coverage question, not evidence that the
 scheme failed to deploy. No fonts are included. Android deployment and

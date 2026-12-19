@@ -44,6 +44,10 @@ cp -i rime/enmerkar.schema.yaml rime/enmerkar.dict.yaml "$HOME/.config/ibus/rime
 按照[通用配置](common.zh-CN.md#启用方案)启用 `enmerkar`，执行 IBus Rime 的部署操作，
 然后选用方案。**不要将这些用户方案文件复制进 `/usr/share`。**
 
+关闭 `Caps Lock` 时按 `Shift+C` 得到 š。打开 `Caps Lock` 后，试打
+`Shift+C` → Š、`_a` → ā、`^a` → â 和 `16` → ₁₆。关闭后恢复楔文输入。
+详见[安装检查](common.zh-CN.md#检查安装结果)。
+
 ## 测试范围
 
 项目的集成测试会在隔离的用户目录中编译并部署方案，通过 librime 执行输入序列。

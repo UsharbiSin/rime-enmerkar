@@ -38,6 +38,12 @@ After redeployment, `ca` should give 𒊭 and `,a` should give 𒍝.
 With `Caps Lock` off, type `du10` to see `du₁₀`, then press `Space` to
 commit 𒄭. Hold `Shift` throughout `carrum` to write `šarrum` directly.
 
+For continuous transliteration, leave ASCII mode off and press `Caps Lock`.
+Hold `Shift` for capitals. Use `Shift+-` for `_` or `Shift+6` for `^`,
+then type the vowel. The pair commits one letter. Try `_a` → ā, `_A` → Ā,
+`^a` → â and `^A` → Â. The number row and keypad with `Num Lock` on
+produce subscript digits.
+
 With `Caps Lock` on, type `_a_A^a^A16` for `āĀâÂ₁₆`. Turn `Caps Lock` off
 to resume cuneiform. After checking the new files, you can archive
 `enmerkar_symbols.dict.yaml` from 0.2.0.
@@ -48,7 +54,7 @@ replace checks on your particular mobile keyboard and its file-access rules.
 
 ## Source and terms
 
-The primary table and layout come from Enmerkar. The source revision is
+The primary table and key layout come from Enmerkar. The source revision is
 recorded in `data/enmerkar.lock.json`. Supplementary readings come from
 OGSL (Oracc Global Sign List) at revision `{{source_commit}}`.
 The source locks and build statistics are included in `data/`.
