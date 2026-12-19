@@ -14,15 +14,15 @@
 ~/Library/Rime/
 ```
 
-𒅖𒌅𒊑𒅅𒋛𒅎𒊭𒊭𒉺𒊑𒅎`enmerkar.schema.yaml`,`enmerkar.dict.yaml`𒅇<br>
-`enmerkar_symbols.dict.yaml`𒇷𒆠𒈠𒀀𒈾𒁉𒁴𒋗𒀀𒋾𒊭𒉌𒅖𒋗𒌅𒌨.𒀀𒈾𒇷𒅁𒁉𒅆𒅁𒊑𒅎𒊭`Squirrel`𒊭𒀀𒈾<br>
+𒅖𒌅𒊑𒅅𒋛𒅎𒊭𒊭𒉺𒊑𒅎`enmerkar.schema.yaml`𒅇`enmerkar.dict.yaml`<br>
+𒇷𒆠𒈠𒀀𒈾𒁉𒁴𒋗𒀀𒋾𒊭𒉌𒅖𒋗𒌅𒌨.𒀀𒈾𒇷𒅁𒁉𒅆𒅁𒊑𒅎𒊭`Squirrel`𒊭𒀀𒈾<br>
 𒊭𒅗𒉏𒊭𒆠𒅔𒆷𒋫𒊭𒀝𒅗𒀭.
 
-𒆠𒈠[𒋼𒅕𒁴𒊭𒆗𒈠𒀸𒅗𒉌](common.akk.md),`enmerkar`𒋗𒆪𒌦.𒄿𒈾`Squirrel``Deploy`𒂊𒁍𒍑𒈠*<br>
-*𒂗𒈨𒅕𒃸**𒇷𒆠.`en`𒋗𒌅𒌨𒈠𒂗𒀀𒈬𒌨;`;f`𒋗𒌅𒌨𒈠`š`𒀀𒈬𒌨.
+𒆠𒈠[𒋼𒅕𒁴𒊭𒆗𒈠𒀸𒅗𒉌](common.akk.md),`enmerkar`𒋗𒆪𒌦.𒄿𒈾`Squirrel`·`Deploy`𒂊𒁍𒍑𒈠<br>
+**𒂗𒈨𒅕𒃸**𒇷𒆠.`en`𒋗𒌅𒌨𒈠𒂗𒀀𒈬𒌨;`Shift+C`𒋗𒌅𒌨𒈠`š`𒀀𒈬𒌨.
 
 𒄿𒈾𒅆𒅁𒊑𒅎𒊭𒀉𒋾𒋗𒋫𒊭𒀜𒁕𒊒`font`𒊭𒀉𒋫𒁴𒊭𒁾𒆷𒁉𒊒𒁴𒌑𒅗𒀠𒆷𒈬𒇷𒆠.`font`𒊭𒄿𒈾𒉺𒀭𒀉𒋫𒁴𒊭𒆠𒅔𒀀𒈾𒆗𒅆𒅁𒊑𒅎𒌌𒅔𒈾𒀜𒁲<br>
-𒅔.𒋼𒅕𒌈𒀭𒉌𒌈𒀀𒆷𒀝𒌓𒊭𒊭𒅗𒉏𒌑𒅗𒀠𒇴;𒁀𒊏𒄠𒊭`Squirrel``GUI`𒄿𒈾`macOS`𒄿𒈾𒈠𒀸𒅗𒉏𒆠𒉏𒌌𒌑𒅗𒀭.
+𒅔.𒋼𒅕𒌈𒀭𒉌𒌈𒀀𒆷𒀝𒌓𒊭𒊭𒅗𒉏𒌑𒅗𒀠𒇴;𒁀𒊏𒄠𒊭`Squirrel` · `GUI`𒄿𒈾`macOS`𒄿𒈾𒈠𒀸𒅗𒉏𒆠𒉏𒌌𒌑𒅗𒀭.
 
 ## 𒁾𒊭𒆷𒈠𒁲𒅎
 

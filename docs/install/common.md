@@ -7,13 +7,12 @@
 
 ## Files
 
-Install these three UTF-8 files together in the frontend's **user data
+Install these two UTF-8 files together in the frontend's **user data
 directory**, not its installation directory or compiled `build/` directory:
 
 ```text
 enmerkar.schema.yaml
 enmerkar.dict.yaml
-enmerkar_symbols.dict.yaml
 ```
 
 The release ZIP contains these files at its root. A source-code download
@@ -36,16 +35,28 @@ append `- schema: enmerkar` to your existing list instead. Preserve other
 schemes and unrelated settings. A frontend's scheme-selection screen is
 also suitable when it offers the installed scheme.
 
+If `enmerkar` is already enabled, keep just its existing entry.
+
 Use the frontend's **Deploy / Redeploy** command, then open its scheme
 switcher and select **𒂗𒈨𒅕𒃸**. Desktop RIME defaults commonly provide
 `Ctrl+grave` or `F4`; frontend or user settings can change those keys.
 
 ## Check the result
 
-Type `en` and find **𒂗** among the candidates. Type `fa` and find **𒊭**.
-Type `;f` for the literal character **š**, and `;0` for **₀**.
+Type `en` to find **𒂗**. Use these checks after installation or upgrade.
 
-If the scheme is absent, confirm the three filenames, the enabled schema
+| Keys | Expected result |
+| --- | --- |
+| `ca` or `sza`, then `Space` | 𒊭 (ša) |
+| `,a` or `s,a`, then `Space` | 𒍝 (ṣa) |
+| `du10`, then `Space` | Both digits stay in `du₁₀` until you commit 𒄭. |
+| Hold `Shift` throughout `carrum` | `šarrum` appears immediately. |
+
+If `ca` still produces 𒍝, check that both YAML files came from the same
+new archive. Replace both even if the extracted files have earlier
+timestamps. Redeploy and select **𒂗𒈨𒅕𒃸** again.
+
+If the scheme is absent, confirm the two filenames, the enabled schema
 ID `enmerkar`, valid YAML indentation and a successful deployment. If signs
 appear as boxes, test font coverage in both the candidate window and the
 target application. Installing a font is separate from installing a RIME
@@ -53,8 +64,9 @@ scheme; no font files are included here.
 
 ## Update or remove
 
-Back up the existing three files and relevant custom configuration before
-replacing them with another release, then redeploy. To remove the scheme,
+Back up the old files and your settings. Replace the schema and dictionary
+together and redeploy. You can archive the old `enmerkar_symbols.dict.yaml`
+from 0.2.0 once the new scheme is working. To remove the scheme,
 remove its entry from your enabled schema list and redeploy; do not delete
 your entire RIME user directory. Keep user-generated data unless you have
 separately decided to remove it.

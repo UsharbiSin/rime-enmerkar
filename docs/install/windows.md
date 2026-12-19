@@ -12,18 +12,17 @@ command from the Start menu or input-method menu. The usual default is:
 ```
 
 Use the folder opened by Weasel when your installation has a custom path.
-Copy the release archive's three files into it:
+Copy the release archive's two files into it:
 
 ```text
 enmerkar.schema.yaml
 enmerkar.dict.yaml
-enmerkar_symbols.dict.yaml
 ```
 
 Enable `enmerkar` using [Shared setup](common.md#enable-the-scheme), or
 select it in Weasel's scheme settings once available. Choose **Redeploy**
 from Weasel's menu, then select **𒂗𒈨𒅕𒃸** in the scheme switcher.
-Test `en` for **𒂗** and `;f` for **š**.
+Test `en` for **𒂗** and `Shift+C` for **š**.
 
 When editing YAML, retain UTF-8 and actual `.yaml` extensions. Windows
 Explorer may hide extensions, making an accidental `.yaml.txt` difficult

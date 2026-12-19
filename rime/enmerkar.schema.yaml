@@ -2,7 +2,7 @@
 schema:
   schema_id: enmerkar
   name: "𒂗𒈨𒅕𒃸"
-  version: "𒑱.𒈫.𒑱"
+  version: "𒑱.𒐈.𒑱"
   author:
     - "Ported from eggrobin/Enmerkar"
   description: |
@@ -12,30 +12,25 @@ schema:
 switches:
   - name: ascii_mode
     reset: 0
-  - name: full_shape
-    reset: 0
-  - name: ascii_punct
-    reset: 1
 
 engine:
   processors:
     - ascii_composer
-    - key_binder
     - speller
-    - punctuator
+    - recognizer
+    - key_binder
     - selector
     - navigator
     - express_editor
   segmentors:
     - ascii_segmentor
     - matcher
-    - punct_segmentor
     - fallback_segmentor
   translators:
-    - punct_translator
     - script_translator
     - table_translator@indexed
-
+    - table_translator@number
+    - table_translator@symbols
   filters:
     - uniquifier
 
@@ -44,17 +39,29 @@ menu:
 
 recognizer:
   patterns:
-    abc: "^([A-Za-z,;']+|;[0-9]|[a-z,0-9]+'[a-z,0-9']*)$"
-    indexed: "^[a-z,]+[0-9][a-z,0-9]*$"
+    abc: "^[a-uwyz,.']+$"
+    # 𒄿𒀉𒌓𒊭𒀀𒈾𒈬𒊭𒀝𒈾𒀜𒆷𒌅𒊭𒀭𒈾.
+    indexed: >-
+      (?x)^(?:
+        [a-uwyz,.']+[0-9xv][a-z0-9,.']*
+        | (?:a2|alim|ance|ansze|asila|az|barim|ce26|cembi|cilam|cur2|dil2|gaz|
+           gibil|gir|gir5|giri16|gu7|huc|husz|im2|kac4|kasz4|kir|kuc2|kusz2|
+           lu7|maru|pec|pesz|su3|sud|suhuc|suhusz|sumur|sur2|sze26|szembi|
+           szilam|szur2|te8|tum3|ug|ulu3|unu|unug|uru17|zulumhi)-
+        | (?:caman|camanur|du5|dun3|ha|piriy|samun|szaman|szamanur|tu11|tun3|
+           v)=
+      )$
+    number: "^[x0-9/`][a-z0-9,/.']*$"
+    symbols: "^;(?:v1?)?$|^[A-Z<>\"!@#$%^&*()~_{}|:?]$"
 
 speller:
-  initials: "abcdefghijklmnopqrstuvwxyz,;AIUEHCXFJO"
-  alphabet: "abcdefghijklmnopqrstuvwxyz,;AIUEHCXFJO0123456789"
-  delimiter: " '"
+  alphabet: "abcdefghijklmnopqrstuvwxyz0123456789,.';`/ABCDEFGHIJKLMNOPQRSTUVWXYZ<>\"!@#$%^&*()~_{}|:?"
+  delimiter: " "
   algebra:
-    - derive/(?<!;)[0-9v]//
+    - "derive/^([a-uwyz,.']+)(?:[0-9]+|x)?(?:v[0-9]+)?$/$1/"
+    - "derive/^([a-uwyz,.']+)[0-9x]+([a-uwyz,.']+)[0-9x]*([a-uwyz,.']*)[0-9x]*$/$1$2$3/"
   auto_select: true
-  auto_select_pattern: "^;[A-Za-z0-9,v]$"
+  auto_select_pattern: "^[A-Z<>\"!@#$%^&*()~_{}|:?]$"
 
 translator:
   dictionary: enmerkar
@@ -64,13 +71,27 @@ translator:
   enable_sentence: false
   spelling_hints: 99
   always_show_comments: true
-
   preedit_format: &reading
     # 𒀉𒋫𒀜𒈬𒊭𒍣𒀉𒋫𒁴𒆠𒈠𒊭𒀜𒊏𒌑𒀫.
-    - 'xform/\b(non?|noneo?|noneove?|noneover[a-z]*)\b/\U$1/'
-    - xform/(?<=[a-z,;0-9])v/ₓ/
-    - xlit/hcxfj,o0123456789/ḫṣṭšŋʾś₀₁₂₃₄₅₆₇₈₉/
-    - 'xform/\b(NO[A-Z]*)\b/\L$1/'
+    - 'xform/^(non?|noneo?|noneove?|noneover[a-z]*)$/\U$1/'
+    - xform/sz/š/
+    - xform/s,/ṣ/
+    - xform/t,/ṭ/
+    - xform/^ss/ś/
+    - xform/ss(?=[0-9xv]*$)/ś/
+    - xlit/hc.y',ox=/ḫšṭŋʾṣśₓ+/
+    - 'xform/^(NO[A-Z]*)$/\L$1/'
+    # 𒉿𒅈𒆠`v`𒈪𒉡𒌈𒊭𒍮𒊏𒁴.
+    - xform/(?<!v)(?<!v[0-9])0/₀/
+    - xform/(?<!v)(?<!v[0-9])1/₁/
+    - xform/(?<!v)(?<!v[0-9])2/₂/
+    - xform/(?<!v)(?<!v[0-9])3/₃/
+    - xform/(?<!v)(?<!v[0-9])4/₄/
+    - xform/(?<!v)(?<!v[0-9])5/₅/
+    - xform/(?<!v)(?<!v[0-9])6/₆/
+    - xform/(?<!v)(?<!v[0-9])7/₇/
+    - xform/(?<!v)(?<!v[0-9])8/₈/
+    - xform/(?<!v)(?<!v[0-9])9/₉/
   comment_format: *reading
 
 # 𒈬𒂵𒄠𒊏𒄠𒀉𒋾𒈪𒈾𒋾𒋗𒄿𒈾𒁾𒀀𒈬𒌨.
@@ -78,20 +99,49 @@ indexed:
   __include: translator
   tag: indexed
 
-punctuator:
-  import_preset: default
+number:
+  __include: translator
+  tag: number
+  preedit_format: &quantity
+    - xform/^xx$/xₓ/
+    - xform/^([0-9]+[a-uwyz]+)2/$1₂/
+    - xform/^([0-9]+[a-uwyz]+)3/$1₃/
+    - xform/sz/š/
+    - xform/s,/ṣ/
+    - xform/t,/ṭ/
+    - xform/^ss/ś/
+    - xform/ss(?=[0-9xv]*$)/ś/
+    - xlit/hc.y',o=/ḫšṭŋʾṣś+/
+  comment_format: *quantity
+
+symbols:
+  __include: translator
+  tag: symbols
+  enable_completion: false
+  preedit_format:
+    - xform/^;/:/
+  comment_format: []
 
 key_binder:
   bindings:
-    - { when: composing, accept: KP_0, send: "0" }
-    - { when: composing, accept: KP_1, send: "1" }
-    - { when: composing, accept: KP_2, send: "2" }
-    - { when: composing, accept: KP_3, send: "3" }
-    - { when: composing, accept: KP_4, send: "4" }
-    - { when: composing, accept: KP_5, send: "5" }
-    - { when: composing, accept: KP_6, send: "6" }
-    - { when: composing, accept: KP_7, send: "7" }
-    - { when: composing, accept: KP_8, send: "8" }
-    - { when: composing, accept: KP_9, send: "9" }
+    - { when: always, accept: KP_0, send: "0" }
+    - { when: always, accept: KP_1, send: "1" }
+    - { when: always, accept: KP_2, send: "2" }
+    - { when: always, accept: KP_3, send: "3" }
+    - { when: always, accept: KP_4, send: "4" }
+    - { when: always, accept: KP_5, send: "5" }
+    - { when: always, accept: KP_6, send: "6" }
+    - { when: always, accept: KP_7, send: "7" }
+    - { when: always, accept: KP_8, send: "8" }
+    - { when: always, accept: KP_9, send: "9" }
+    - { when: always, accept: KP_Divide, send: slash }
+    - { when: composing, accept: plus, send: equal }
+    - { when: composing, accept: KP_Add, send: equal }
+    - { when: composing, accept: KP_Subtract, send: minus }
+    - { when: has_menu, accept: Return, send: space }
+    - { when: has_menu, accept: KP_Enter, send: space }
+    # 𒄿𒈾`[`𒅇`]`𒅖𒌅𒉺𒉏𒀀𒈾𒉺𒉏𒀀𒌨.
     - { when: has_menu, accept: minus, send: Page_Up }
     - { when: has_menu, accept: equal, send: Page_Down }
+    - { when: has_menu, accept: bracketleft, send: Page_Up }
+    - { when: has_menu, accept: bracketright, send: Page_Down }

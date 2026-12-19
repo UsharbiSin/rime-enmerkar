@@ -43,15 +43,15 @@ python3 -m tools.package_release
 
 ## Installation archive
 
-`dist/rime-enmerkar.zip` contains the three portable RIME YAML files at its
+`dist/rime-enmerkar.zip` contains the two portable RIME YAML files at its
 root, plus documentation and notices. It has no enclosing directory, so
 it can be used by frontends that expect flat ZIP imports. No fonts,
 credentials, learned frequencies, user databases or platform-specific
 compiled files are included.
 
-`dist/manifest.json` records the version, OGSL revision and hashes of every
-packaged file. `dist/SHA256SUMS` covers the ZIP and manifest. File order,
-permissions and ZIP timestamps are reproducible in the same compression
+`dist/manifest.json` records the version, Enmerkar and OGSL revisions, and
+hashes of every packaged file. `dist/SHA256SUMS` covers the ZIP and manifest.
+File order, permissions and ZIP timestamps are reproducible in the same compression
 environment. `dist/RELEASE.md` is generated from the release template and
 commit subjects since the preceding ancestor version.
 
@@ -60,7 +60,7 @@ If an extractor preserves a constant ZIP timestamp across upgrades, RIME
 can keep the old key bindings even after redeployment. The packager derives
 the schema timestamp from the first 28 bits of its SHA-256, in two-second
 ZIP ticks. It reserves the ZIP epoch for the other files. This timestamp
-is a cache hint and can move backwards. Replace all three YAML files on
+is a cache hint and can move backwards. Replace both YAML files on
 upgrade, including files that appear older, then redeploy.
 
 ## GitHub Actions

@@ -3,7 +3,9 @@
 [Home](../../README.en.md)
 
 Python 3.10 or newer is sufficient. Neither entry point needs third-party
-Python packages. The source is **OGSL (Oracc Global Sign List)**:
+Python packages. The historical source is **OGSL (Oracc Global Sign List)**.
+The current builder also uses the original Enmerkar release table and
+US keyboard layout.
 
 ```python
 OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogsl-sl.xml"
@@ -14,7 +16,7 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 `tools/build_rime_dict.py` preserves the original program's executable
 logic. Only comments have been replaced. It downloads the moving XML URL,
 reads the `hex` attribute of each sign's `utf8` child, takes direct `v`
-readings, translates the existing ASCII keyboard mappings and subscripts,
+readings, uses the historical ASCII key mappings for letters and indices,
 removes characters outside `[a-z0-9,]`, deduplicates, sorts and writes
 `enmerkar.dict.yaml` in the **current working directory**.
 
@@ -29,10 +31,9 @@ python3 ../../tools/build_rime_dict.py
 
 The original program retains its historical `4.0 (Crash-Free)` header and
 console messages; that label is not a claim that any input engine can never
-crash. It does not pin a revision, reject every invalid character, add the
-symbol dictionary import, or signal every download failure with a nonzero
-exit status. It is included for provenance and the original workflow, not
-used to produce release assets directly.
+crash. It does not pin a revision, reject every invalid character or signal
+every download failure with a nonzero exit status. It is included for
+provenance and the original workflow.
 
 ## Reproducible release generator
 
@@ -43,46 +44,88 @@ python3 -m tools.build_dictionary
 python3 -m tools.build_dictionary --check
 ```
 
-This entry point reads `data/ogsl.lock.json`, downloads the immutable source
-URL when needed, verifies SHA-256 and caches it under `.cache/`. An obsolete
-or corrupt cache is replaced only after the pinned download is verified.
-Network errors and downloaded checksum mismatches fail the build without
-replacing existing files. An explicit `--input` file must match the lock;
-a mismatch is an error and never triggers a network fallback.
+### Source files and validation
 
-Only direct `v` readings of encoded `sign` records are used. Empty readings,
-invalid code points, U+0000 and inconsistent `utf8`/`hex` values are rejected.
-Readings of nested `form` records are not inherited by the parent sign.
-NFC/NFKD normalization handles decomposed diacritics and vowel accents;
-ASCII keyboard mappings remain `h c x f j , o` for `ḫ ṣ ṭ š ŋ ʾ ś`.
-Pure integer and fraction readings also receive typeable project aliases:
-`n` plus each digit spelled in English, with `/` rendered as `over`. For
-example, `1/8` gets `noneovereight`. Original codes remain unchanged; alias
-counts are recorded separately from source reading pairs in the statistics.
+The [Enmerkar lock](../../data/enmerkar.lock.json) pins the release commit,
+paths and SHA-256 hashes for the original
+[composition table](https://github.com/eggrobin/Enmerkar/blob/90f3c505325328fba76f142a38033e93f6e7cb71/Samples/IME/cpp/SampleIME/Dictionary/sign_list.utf-8.txt)
+and the [US QWERTŊ layout](https://github.com/eggrobin/Enmerkar#layout).
+The [OGSL lock](../../data/ogsl.lock.json) pins the supplementary XML.
+The builder downloads missing inputs from those commits into `.cache/`.
+It checks the bytes before replacing a stale cache. An explicit
+`--input` overrides only the XML path and must match its lock.
 
-The output header imports `enmerkar_symbols`. `data/dictionary-stats.json`
-records the entry counts and hashes. `--check` compares exact generated
-bytes with the checked-in files and does not rewrite them. Regeneration
-preserves existing destination permissions; new artifacts use mode `0644`
-on systems with POSIX permissions.
+The first 47 characters of the layout, ignoring whitespace and the byte
+order mark, correspond to the unshifted keys of a US keyboard in row order.
+The build verifies this layout against `tools/keyboard.py` before translating
+each composition into its physical keys. The table parser rejects duplicate
+compositions, unknown keys and invalid outputs. The only non-cuneiform
+output in the composition table is the zero-width space on `/`.
+
+### Oracc lookup spellings
+
+The [Oracc sign list](https://oracc.museum.upenn.edu/osl/signlist/)
+accepts simplified transliteration. This scheme adds `sz` for š, `s,` for ṣ,
+`t,` for ṭ and `ss` for ś. The primary US key is the first choice for each
+letter. `spellings` takes the product of the choices, so a value with two
+such letters has four spellings. Each primary assignment is checked for
+collisions before supplemental readings are added.
+
+The pinned tables use ś initially or at the end of a reading before its
+index or variant. The display rules restrict `ss` to these positions so
+that `lamassu` and `dussa2` retain both s characters. Recheck the rules
+when refreshing either source. Enmerkar keeps `f` as a determinative,
+`v` for variants, `j` for j and `y` for ŋ.
+
+### Reading sources
+
+Enmerkar has priority. Only direct `v` children of encoded OGSL `sign`
+records supply additional readings. The builder rejects missing or invalid
+signs and disagreements between the `utf8` body and its hex attribute.
+Nested `form` readings remain separate. A sign omitted from this XML pass
+can still have an independent entry in Enmerkar.
+
+The builder normalizes case and combining marks. It folds vowel length
+and accents, maps `h` to ḫ and `y` to j, and retains the slash in fractions.
+For lookup it omits punctuation such as the hyphens separating components.
+Readings containing `@` or `~` modifiers are excluded from this pass.
+The keyboard uses `x` for ₓ. Pure integer and fraction readings can also
+use a project alias with an initial `n`, an English name for each digit
+and `over` for a slash. For example, `1/8` also has `noneovereight`.
+
+An OGSL reading can fill an unused code. When an otherwise unreachable
+sign string has only occupied readings, the builder uses its first
+normalized reading in sorted order and assigns an available `vN` suffix.
+These extra variant numbers are project lookup keys. They do not change
+an upstream code or assert a new reading. The build report records them
+separately and excludes the zero-width space from the sign count.
+
+The same dictionary contains the Shift layer. With no pending input, the
+US shifted key produces the corresponding QWERTŊ character immediately,
+with digits and `x` converted to subscripts. The plus key passes through
+when idle. The report counts these direct characters separately from
+composition codes. The semicolon selects cuneiform punctuation.
+
+`--check` compares the exact bytes
+of the dictionary and statistics without rewriting them. Regeneration
+preserves existing file permissions. Newly generated files use mode
+`0644` on POSIX systems.
 
 ## Candidate order
 
-The release dictionary has three tab-separated columns. The first two
-contain the sign and its original input code. The third gives the code a
-fixed priority within its unindexed reading. The generator groups codes
-by removing digits and `v`, matching the schema's spelling rule. It compares
-each run of digits as a number, from left to right in compound readings.
-The unmarked reading comes first, then numeric indices (including `0`),
-then `v` (ₓ). Codes starting with a quantity, such as `2u`, follow the
-ordinary readings so that `u₂` stays next to `u`.
+The three columns are the output string, key sequence and fixed priority.
+Within a reading the unindexed form comes first. Digit runs are compared
+numerically from left to right, with `x` (ₓ) after numeric indices. The
+variant suffix `vN` is compared separately as an integer. Leading quantities
+and `x`-prefixed catalogue codes have their own lookup path.
 
-RIME gives higher weights priority when it merges different spellings.
-The generator assigns consecutive weights in reverse order within each
-group. Signs sharing an identical code have the same weight, and
-`sort: original` keeps their file order. Both lookups disable the user
-dictionary, so selections do not change the order. The original generator
-retains its historical two-column format.
+RIME merges spellings by descending weight. The generator assigns
+consecutive weights in reverse order within each group. `sort: original`
+retains file order for equal codes. All translators disable the user
+dictionary. A complete form ending in `-` or `=` is recognized before
+the page bindings. Keep the two lists under `recognizer/patterns/indexed`
+in sync with those codes. The integration test types every dictionary
+code and checks its first selection.
 
 ## Refreshing OGSL
 

@@ -19,16 +19,15 @@ Fcitx5。在输入法配置中添加 **Rime**；如果搜索不到，可能需�
 如果设置了其他 XDG 数据目录，应使用 `$XDG_DATA_HOME/fcitx5/rime/`。
 对于自定义目录的安装，优先使用客户端提供的“打开用户目录”功能。
 
-从本项目源码目录运行以下命令，把三个文件复制到用户目录；`cp -i` 可避免未经确认的覆盖：
+从本项目源码目录运行以下命令，把两个文件复制到用户目录；`cp -i` 可避免未经确认的覆盖：
 
 ```sh
 rime_dir="${XDG_DATA_HOME:-$HOME/.local/share}/fcitx5/rime"
 mkdir -p "$rime_dir"
-cp -i rime/enmerkar.schema.yaml rime/enmerkar.dict.yaml \
-  rime/enmerkar_symbols.dict.yaml "$rime_dir/"
+cp -i rime/enmerkar.schema.yaml rime/enmerkar.dict.yaml "$rime_dir/"
 ```
 
-如果使用正式发布 ZIP，则复制解压后根目录的三个 YAML 文件即可。
+如果使用正式发布 ZIP，则复制解压后根目录的两个 YAML 文件即可。
 按照[通用配置](common.zh-CN.md#启用方案)启用 `enmerkar`，在 Rime 菜单选择
 **Deploy（部署）**，部署完毕后切换到 **𒂗𒈨𒅕𒃸**。
 
@@ -39,8 +38,7 @@ cp -i rime/enmerkar.schema.yaml rime/enmerkar.dict.yaml \
 
 ```sh
 mkdir -p "$HOME/.config/ibus/rime"
-cp -i rime/enmerkar.schema.yaml rime/enmerkar.dict.yaml \
-  rime/enmerkar_symbols.dict.yaml "$HOME/.config/ibus/rime/"
+cp -i rime/enmerkar.schema.yaml rime/enmerkar.dict.yaml "$HOME/.config/ibus/rime/"
 ```
 
 按照[通用配置](common.zh-CN.md#启用方案)启用 `enmerkar`，执行 IBus Rime 的部署操作，

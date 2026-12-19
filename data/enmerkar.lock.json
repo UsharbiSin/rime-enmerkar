@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/eggrobin/Enmerkar",
+  "release": "𒀭𒄑𒉈𒂵𒈩",
+  "source_commit": "90f3c505325328fba76f142a38033e93f6e7cb71",
+  "files": {
+    "Samples/IME/cpp/SampleIME/Dictionary/sign_list.utf-8.txt": "22eef2f24d517a6ce7587bb7f78320fcb9aa4d6d133f5d6e0cfa6f060fd48c26",
+    "Samples/IME/cpp/SampleIME/𒂗𒈨𒅕𒃸/layout_qwertŋ.txt": "ea67cf232ab125ad36db0bae9deaf1a4695320ecd14045ffb3717657792234ab"
+  }
+}

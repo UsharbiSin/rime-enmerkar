@@ -84,11 +84,52 @@ class DocumentationTests(unittest.TestCase):
                 with self.subTest(path=path.relative_to(ROOT), target=target):
                     self.assertTrue((path.parent / target.split("#")[0]).exists())
 
-    def test_symbol_shortcut_alternatives_remain_separate(self):
-        pattern = re.compile(r";[A-Za-z0-9,](?: ;[A-Za-z0-9,])*")
+    def test_documented_semicolon_codes_are_punctuation_only(self):
         for name in READMES:
             text = (ROOT / name).read_text(encoding="utf-8")
-            for code in re.findall(r"`([^`\n]+)`", text):
-                if code.startswith(";") and code != ";":
-                    with self.subTest(name=name, code=code):
-                        self.assertIsNotNone(pattern.fullmatch(code))
+            codes = set(re.findall(r"`(;[^`\n]*)`", text))
+            with self.subTest(name=name):
+                self.assertEqual(codes, {";", ";v1"})
+                for key in ("Shift+C", "Shift+,", "Shift+.", "Shift+2", "Shift+X"):
+                    self.assertIn(key, text)
+
+    def test_guide_files_and_examples(self):
+        for _, suffix in LANGUAGES:
+            for name in GUIDES:
+                path = ROOT / "docs/install" / (name + suffix)
+                body = path.read_text(encoding="utf-8")
+                with self.subTest(path=path.name):
+                    self.assertNotRegex(body, r"`;[A-Za-z0-9]")
+                    if name != "common":
+                        self.assertNotIn("enmerkar_symbols", body)
+                    if name in ("common", "linux", "macos", "windows"):
+                        self.assertIn("enmerkar.schema.yaml", body)
+                        self.assertIn("enmerkar.dict.yaml", body)
+                    for fence in re.findall(r"```[^\n]*\n(.*?)```", body, re.S):
+                        self.assertNotIn("enmerkar_symbols", fence)
+
+    def test_readmes_share_the_four_lookup_examples(self):
+        for name in READMES:
+            text = (ROOT / name).read_text(encoding="utf-8")
+            for key, alias, sign in (("ca", "sza", "𒊭"), (",a", "s,a", "𒍝"),
+                                     (".up", "t,up", "𒁾"), ("oa", "ssa", "𒊓")):
+                with self.subTest(name=name, key=key):
+                    self.assertIn(f"| `{key}` | `{alias}` | {sign} |", text)
+
+    def test_upgrade_examples_match_the_installed_dictionary(self):
+        rows = (ROOT / "rime/enmerkar.dict.yaml").read_text(encoding="utf-8")
+        first = {}
+        for row in rows.split("...\n", 1)[1].splitlines():
+            glyph, code, _ = row.split("\t")
+            first.setdefault(code, glyph)
+        for name in READMES:
+            text = (ROOT / name).read_text(encoding="utf-8")
+            with self.subTest(name=name):
+                self.assertIn("`𒑱.𒐈.𒑱`", text)
+                self.assertIn("| 0.2.0 | 0.3.0 |", text)
+                for old, new in (("fa", "ca"), ("ca", ",a"), ("xup", ".up"),
+                                 ("jal2", "yal2"), ("ya", "ja"), (",a", "'a"),
+                                 ("emevgir2", "emexgir2")):
+                    self.assertIn(f"| `{old}` | `{new}` | {first[new]} |", text)
+                for sample in ("carrum", "šarrum", "ku3sig17", "ku₃sig₁₇"):
+                    self.assertIn(f"`{sample}`", text)

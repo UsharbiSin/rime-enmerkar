@@ -12,18 +12,17 @@
 ```
 
 如安装位置经过自定义，应以 Weasel 实际打开的目录为准。
-把正式发布包的三个方案文件复制到其中：
+把正式发布包的两个方案文件复制到其中：
 
 ```text
 enmerkar.schema.yaml
 enmerkar.dict.yaml
-enmerkar_symbols.dict.yaml
 ```
 
 根据[通用配置](common.zh-CN.md#启用方案)启用 `enmerkar`；
 如果 Weasel 的方案设置中已列出它，也可直接勾选。
 在 Weasel 菜单选择 **Redeploy（重新部署）**，然后选择 **𒂗𒈨𒅕𒃸**。
-输入 `en` 检查 **𒂗**，输入 `;f` 检查 **š**。
+输入 `en` 检查 **𒂗**，按 `Shift+C` 检查 **š**。
 
 编辑 YAML 文件时，保持 UTF-8 编码和真正的 `.yaml` 扩展名。
 Windows 文件资源管理器可能隐藏扩展名，导致文件意外成为 `.yaml.txt`。
