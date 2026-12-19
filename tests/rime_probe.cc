@@ -3,8 +3,34 @@
 #include <iostream>
 #include <string>
 
+static bool check_codes(RimeApi* api, RimeSessionId session) {
+  std::string code;
+  while (std::getline(std::cin, code)) {
+    api->clear_composition(session);
+    for (unsigned char key : code) {
+      if (!api->process_key(session, key, 0)) {
+        std::cerr << "KEY\t" << code << '\t' << key << '\n';
+        return false;
+      }
+    }
+    RIME_STRUCT(RimeCommit, commit);
+    if (api->get_commit(session, &commit)) {
+      api->free_commit(&commit);
+      std::cerr << "EARLY\t" << code << '\n';
+      return false;
+    }
+    if (!api->process_key(session, ' ', 0) || !api->get_commit(session, &commit)) {
+      std::cerr << "SPACE\t" << code << '\n';
+      return false;
+    }
+    std::cout << code << '\t' << commit.text << '\n';
+    api->free_commit(&commit);
+  }
+  return true;
+}
+
 int main(int argc, char** argv) {
-  if (argc != 4) return 2;
+  if (argc != 3 && argc != 4) return 2;
   RimeApi* api = rime_get_api();
   RIME_STRUCT(RimeTraits, traits);
   traits.user_data_dir = argv[1];
@@ -19,6 +45,12 @@ int main(int argc, char** argv) {
     return 3;
   }
   api->set_option(session, "ascii_mode", False);
+  if (argc == 3) {
+    bool ok = check_codes(api, session);
+    api->destroy_session(session);
+    api->finalize();
+    return ok ? 0 : 4;
+  }
   const std::string keys(argv[3]);
   bool accepted = keys.size() == 1
                       ? api->process_key(session, keys.front(), 0)
