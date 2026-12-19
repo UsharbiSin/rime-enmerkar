@@ -43,6 +43,12 @@ class PackageTests(unittest.TestCase):
                 self.assertNotIn(".env", names)
                 self.assertFalse(any("userdb" in n or n.startswith("rime/") for n in names))
                 manifest = json.loads((first.parent / "manifest.json").read_text(encoding="utf-8"))
+                expected = format_version(read_version(root / "VERSION.json"))
+                self.assertEqual(manifest["version"], expected)
+                for filename in SCHEMAS:
+                    header = archive.read(filename).decode("utf-8").split("...\n", 1)[0]
+                    self.assertEqual(re.findall(r'^ *version: "([^"]+)"$', header, re.M),
+                                     [expected])
                 upstream = json.loads(archive.read("data/enmerkar.lock.json"))
                 self.assertEqual(manifest["enmerkar_source_commit"], upstream["source_commit"])
                 self.assertEqual(set(manifest["files"]), set(names))
