@@ -3,6 +3,7 @@ from pathlib import Path
 import re
 import unittest
 
+from tools.keyboard import VOWELS
 from tools.package_release import DOCUMENTS
 from tools.version import ROOT
 
@@ -140,8 +141,11 @@ class DocumentationTests(unittest.TestCase):
             with self.subTest(name=name):
                 body = (ROOT / name).read_text(encoding="utf-8")
                 self.assertIn("`Caps Lock`", body)
-                for keys, lower, upper in (("c , . h y o", "š ṣ ṭ ḫ ŋ ś", "Š Ṣ Ṭ Ḫ Ŋ Ś"),
-                                           ("1 2 3 4 5", "ā ē ī ō ū", "Ā Ē Ī Ō Ū"),
-                                           ("6 7 8 9 0", "â ê î ô û", "Â Ê Î Ô Û")):
-                    self.assertIn(f"| `{keys}` | `{lower}` | `{upper}` |", body)
-                self.assertIn("`šŠāĀâÂ`", guide.read_text(encoding="utf-8"))
+                self.assertIn("| `c , . h y o` | `š ṣ ṭ ḫ ŋ ś` | `Š Ṣ Ṭ Ḫ Ŋ Ś` |", body)
+                for code, glyph in VOWELS.items():
+                    self.assertIn(f"`{code}` → {glyph}", body)
+                for sample in ("Shift+-", "Shift+6", "₁₂₃₄₅₆₇₈₉₀", "b_itum", "c^u"):
+                    self.assertIn(f"`{sample}`", body)
+                check = guide.read_text(encoding="utf-8")
+                self.assertIn("`_a_A^a^A16`", check)
+                self.assertIn("`āĀâÂ₁₆`", check)

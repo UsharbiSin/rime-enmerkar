@@ -103,24 +103,29 @@ separately and excludes the zero-width space from the sign count.
 ### Direct transliteration
 
 `SHIFT_DIRECT` pairs the shifted US keys with their QWERTŊ characters.
-Digits and `x` become subscripts. The plus key passes through when idle.
-`CAPS_DIRECT` adds the capital letters and the two cases of the long and
-circumflex vowels. The build report counts these direct characters
-separately from composition codes.
+`CAPS_DIRECT` supplies the capital letters. `VOWELS` maps each mark
+(`_` or `^`) and one of `aeiouAEIOU` to a single precomposed character.
+The report counts all direct outputs separately from composition codes.
 
-With Caps Lock on, `key_binder` translates the frontend's `Lock` modifier
-before `speller` processes the character. Some frontends send the base key
-and others the shifted symbol. Both paths use the same output. The
-synthetic `{space}` confirms any pending selection. An internal `[` prefix
-distinguishes the additional outputs from the ordinary Shift layer.
+With Caps Lock on, `key_binder` handles the `Lock` modifier before
+`speller`. A mark alone has no candidate. The next vowel supplies its
+case, and `auto_select_pattern` commits the completed pair. The
+`has_menu` bindings take priority over `composing` so that a highlighted
+cuneiform sign is confirmed before a new letter starts.
+
+The number row and keypad produce subscripts. An internal `[` prefix
+separates the capitals and the literal Shift mappings for `_` and `^`
+from the vowel prefixes. Both `Shift+6` with Caps Lock off and plain
+`6` with Caps Lock on reach the same subscript ₆ entry.
+
 Pressing the physical `[` key pages back when a menu is open and produces
 a literal bracket when idle. `selector` handles `-` and `=` after the
 recognizer has had a chance to match a form suffix.
 
 ### Checking the generated files
 
-`--check` compares the exact bytes
-of the dictionary and statistics without rewriting them. Regeneration
+`--check` compares the exact bytes of the dictionary and statistics without
+rewriting them. Regeneration
 preserves existing file permissions. Newly generated files use mode
 `0644` on POSIX systems.
 
