@@ -39,6 +39,9 @@ engine:
   filters:
     - uniquifier
 
+menu:
+  alternative_select_labels: ["", "", "", "", "", "", "", "", "", ""]
+
 recognizer:
   patterns:
     abc: "^([A-Za-z,;']+|;[0-9]|[a-z,0-9]+'[a-z,0-9']*)$"
@@ -60,6 +63,7 @@ translator:
   enable_encoder: false
   enable_sentence: false
   spelling_hints: 99
+  always_show_comments: true
 
   preedit_format: &reading
     - xform/([a-z,;0-9])v$/$1ₓ/

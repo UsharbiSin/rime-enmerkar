@@ -31,7 +31,8 @@ class SchemaTests(unittest.TestCase):
         for path in (ROOT / "rime").glob("*.yaml"):
             shutil.copy2(path, cls.user / path.name)
         (cls.user / "default.custom.yaml").write_text(
-            "patch:\n  schema_list:\n    - schema: enmerkar\n", encoding="utf-8")
+            'patch:\n  schema_list:\n    - schema: enmerkar\n  "menu/page_size": 5\n',
+            encoding="utf-8")
         subprocess.run(["rime_deployer", "--build", str(cls.user), str(cls.shared),
                         str(cls.user / "build")], check=True, capture_output=True,
                        text=True, timeout=120)
@@ -111,6 +112,37 @@ class SchemaTests(unittest.TestCase):
                 self.assertFalse(output["COMMIT"])
                 self.assertFalse(output["CANDIDATE"])
                 self.assertFalse(any(output["PREEDIT"]))
+
+    def test_numeric_order_across_pages(self):
+        output = self.probe("du")
+        indices = ["", *range(2, 18), 19, 20, 24, 25, 26, "x", "x", "x", "x"]
+        subscripts = str.maketrans("0123456789x", "₀₁₂₃₄₅₆₇₈₉ₓ")
+        expected = ["du" + str(i).translate(subscripts) for i in indices]
+        self.assertEqual(output["COMMENT"][:len(expected)], expected)
+        self.assertEqual(output["CANDIDATE"][:3], ["𒁺", "𒌅", "𒆕"])
+        self.assertEqual(output["CANDIDATE"][22:26], ["𒁲", "𒄸", "𒇽", "𒋀𒅁"])
+        self.assert_commit("du= ", "𒇯")
+        self.assert_commit("du=- ", "𒁺")
+
+    def test_index_prefix_keeps_numeric_order(self):
+        self.assertEqual(self.probe("du1")["CANDIDATE"][:3], ["𒄭", "𒅗", "𒌇"])
+        self.assertEqual(self.probe("du2")["CANDIDATE"][:5],
+                         ["𒌅", "𒁕", "𒂄", "𒀲𒀴", "𒋛𒀀"])
+
+    def test_zero_ties_and_leading_quantities(self):
+        self.assertEqual(self.probe("dam")["COMMENT"][:4],
+                         ["dam", "dam₀", "dam₂", "dam₃"])
+        self.assertEqual(self.probe("e")["CANDIDATE"][:3], ["𒂊", "𒃬", "𒂍"])
+        self.assertEqual(self.probe("u")["COMMENT"][:4], ["u", "u₂", "u₃", "u₄"])
+
+    def test_commits_do_not_change_the_menu(self):
+        before = self.probe("du")
+        after = self.probe("du{Down} " * 3 + "du10 " * 3 + "du")
+        self.assertEqual(after["COMMIT"], ["𒌅𒌅𒌅𒄭𒄭𒄭"])
+        reopened = self.probe("du")
+        for key in ("CANDIDATE", "COMMENT"):
+            self.assertEqual(after[key], before[key])
+            self.assertEqual(reopened[key], before[key])
 
     def test_space_commit(self):
         self.assert_commit("a ", "𒀀")
