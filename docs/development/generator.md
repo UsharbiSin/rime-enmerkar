@@ -66,6 +66,24 @@ bytes with the checked-in files and does not rewrite them. Regeneration
 preserves existing destination permissions; new artifacts use mode `0644`
 on systems with POSIX permissions.
 
+## Candidate order
+
+The release dictionary has three tab-separated columns. The first two
+contain the sign and its original input code. The third gives the code a
+fixed priority within its unindexed reading. The generator groups codes
+by removing digits and `v`, matching the schema's spelling rule. It compares
+each run of digits as a number, from left to right in compound readings.
+The unmarked reading comes first, then numeric indices (including `0`),
+then `v` (ₓ). Codes starting with a quantity, such as `2u`, follow the
+ordinary readings so that `u₂` stays next to `u`.
+
+RIME gives higher weights priority when it merges different spellings.
+The generator assigns consecutive weights in reverse order within each
+group. Signs sharing an identical code have the same weight, and
+`sort: original` keeps their file order. Both lookups disable the user
+dictionary, so selections do not change the order. The original generator
+retains its historical two-column format.
+
 ## Refreshing OGSL
 
 Identify the desired upstream commit affecting `sign/ogsl-sl.xml`. Update

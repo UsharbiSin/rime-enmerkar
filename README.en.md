@@ -76,6 +76,11 @@ commits with `Space`.
 | `du10` | du₁₀ | 𒄭 |
 | `fa3` | ša₃ | 𒊮 |
 
+For each reading the unindexed form comes first, followed by numeric
+indices in ascending order, then `ₓ` (typed `v`). For example, `du₉` precedes
+`du₁₀`. Signs with the same index keep their dictionary order. Choosing a
+sign repeatedly leaves the order unchanged.
+
 Input codes normalize vowel length, accents and other reading marks.
 Some distinctions in scholarly transliteration share a code.
 
