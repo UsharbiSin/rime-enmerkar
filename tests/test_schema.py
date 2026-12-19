@@ -1,4 +1,5 @@
 # 𒁀𒀀𒊒𒌝.
+from collections import defaultdict
 import os
 from pathlib import Path
 import shlex
@@ -41,20 +42,30 @@ class SchemaTests(unittest.TestCase):
                         "-o", str(cls.probe_binary), *shlex.split(flags)], check=True,
                        capture_output=True, text=True, timeout=90)
 
-    def probe(self, code, expected, committed=False):
+    def probe(self, code):
         result = subprocess.run([str(self.probe_binary), str(self.user), str(self.shared),
-                                 code, expected], capture_output=True, text=True,
-                                timeout=30)
-        self.assertEqual(result.returncode, 0, (code, expected, result.stdout, result.stderr))
+                                 code], capture_output=True, text=True, timeout=30)
+        self.assertEqual(result.returncode, 0, (code, result.stdout, result.stderr))
         self.assertNotIn("Error loading table", result.stderr)
         self.assertNotIn("Error opening table file", result.stderr)
-        if committed:
-            self.assertIn(f"COMMIT\t{expected}", result.stdout.splitlines())
+        output = defaultdict(list)
+        for line in result.stdout.splitlines():
+            key, value = line.split("\t", 1)
+            output[key].append(value)
+        if len(code) != 1 or not code.isdigit():
+            self.assertFalse(output["PASSTHROUGH"])
+        return output
+
+    def assert_commit(self, code, expected):
+        output = self.probe(code)
+        self.assertEqual(output["COMMIT"], [expected])
+        self.assertFalse(output["CANDIDATE"])
 
     def test_sign_readings(self):
         for code, sign in [("a", "𒀀"), ("en", "𒂗"), ("me", "𒈨"),
                            ("ir", "𒅕"), ("kar", "𒃸"), ("fa", "𒊭"), ("v", "𒄑𒉌")]:
-            with self.subTest(code=code): self.probe(code, sign)
+            with self.subTest(code=code):
+                self.assertIn(sign, self.probe(code)["CANDIDATE"])
 
     def test_symbol_shortcuts(self):
         rows = (ROOT / "rime/enmerkar_symbols.dict.yaml").read_text().split("...\n", 1)[1]
@@ -63,16 +74,49 @@ class SchemaTests(unittest.TestCase):
                 continue
             sign, code = row.split("\t")
             with self.subTest(code=code):
-                self.probe(code, sign)
+                self.assert_commit(code + " ", sign)
 
-    def test_indexed_reading(self):
-        self.probe("du2 ", "𒌅", committed=True)
+    def test_digits_compose_until_space(self):
+        for code, preedit, sign in [
+            ("e2", "e₂", "𒂍"), ("du2", "du₂", "𒌅"), ("du10", "du₁₀", "𒄭"),
+            ("du25", "du₂₅", "𒀲𒀴"), ("fa3", "ša₃", "𒊮"), ("dam0", "dam₀", "𒂖"),
+            ("ku3sig17", "ku₃sig₁₇", "𒆬𒄀"), ("du{KP_1}{KP_0}", "du₁₀", "𒄭"),
+        ]:
+            with self.subTest(code=code):
+                output = self.probe(code)
+                self.assertFalse(output["COMMIT"])
+                self.assertEqual(output["PREEDIT"], [preedit])
+                self.assertEqual(output["CANDIDATE"][0], sign)
+                self.assert_commit(code + " ", sign)
+
+    def test_partial_index_and_backspace(self):
+        output = self.probe("a1")
+        self.assertFalse(output["COMMIT"])
+        self.assertEqual(output["PREEDIT"], ["a₁"])
+        self.assertIn("𒊷", output["CANDIDATE"])
+        self.assert_commit("du2{BackSpace}3 ", "𒆕")
+        self.assert_commit("du10{BackSpace}1 ", "𒅗")
+
+    def test_missing_index_is_not_split_into_two_readings(self):
+        output = self.probe("du18")
+        self.assertFalse(output["COMMIT"])
+        self.assertFalse(output["CANDIDATE"])
+        self.assert_commit("du18{BackSpace}0 ", "𒄭")
+
+    def test_digits_do_not_start_a_reading(self):
+        for digit in "0123456789":
+            with self.subTest(digit=digit):
+                output = self.probe(digit)
+                self.assertEqual(output["PASSTHROUGH"], [digit])
+                self.assertFalse(output["COMMIT"])
+                self.assertFalse(output["CANDIDATE"])
+                self.assertFalse(any(output["PREEDIT"]))
 
     def test_space_commit(self):
-        self.probe("a ", "𒀀", committed=True)
+        self.assert_commit("a ", "𒀀")
 
     def test_numeric_only_signs_are_reachable(self):
         for code, sign in (("noneovereight", "𒑟"),
                            ("noneoversix", "𒑡"), ("noneoverfour", "𒑢")):
             with self.subTest(code=code):
-                self.probe(code, sign)
+                self.assertIn(sign, self.probe(code)["CANDIDATE"])
