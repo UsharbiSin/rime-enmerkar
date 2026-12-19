@@ -27,8 +27,13 @@ apply to that data. Consult Oracc for any source-specific licensing questions.
 
 ## Enmerkar
 
-The keyboard layout is adapted from
-[Enmerkar by eggrobin](https://github.com/eggrobin/Enmerkar).
+The primary composition table and US QWERTŊ keyboard layout are adapted from
+[Enmerkar by eggrobin](https://github.com/eggrobin/Enmerkar/tree/90f3c505325328fba76f142a38033e93f6e7cb71).
+[The source lock](data/enmerkar.lock.json) identifies the exact files.
+Enmerkar credits the [OGSL project](https://github.com/oracc/osl)
+for its sign list under CC BY-SA 3.0, with upstream adjustments.
+This project converts its compositions to US keystrokes and supplements
+the table with the OGSL export described above.
 The upstream copyright and license notice is retained in
 `LICENSES/Enmerkar.txt`. No upstream fonts are included.
 
