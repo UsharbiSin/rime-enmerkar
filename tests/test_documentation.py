@@ -149,3 +149,31 @@ class DocumentationTests(unittest.TestCase):
                 check = guide.read_text(encoding="utf-8")
                 self.assertIn("`_a_A^a^A16`", check)
                 self.assertIn("`āĀâÂ₁₆`", check)
+
+    def test_continuous_transliteration_upgrade(self):
+        for name in READMES:
+            body = (ROOT / name).read_text(encoding="utf-8")
+            with self.subTest(name=name):
+                self.assertIn("0.4.0", body)
+                self.assertIn("`𒑱.𒐉.𒑱`", body)
+                self.assertIn("| `Shift+C` | `š` | `Š` |", body)
+                self.assertIn("| `Shift+6` | `₆` | `^`", body)
+                self.assertIn("| `Shift+-` | `-` | `_`", body)
+                self.assertIn("`_a_A^a^A16`", body)
+                self.assertIn("`āĀâÂ₁₆`", body)
+
+    def test_installation_guides_and_release_notes(self):
+        for _, suffix in LANGUAGES:
+            for guide in GUIDES:
+                path = ROOT / "docs/install" / (guide + suffix)
+                with self.subTest(path=path.name):
+                    text = path.read_text(encoding="utf-8")
+                    self.assertIn("`Caps Lock`", text)
+                    self.assertIn("_a", text)
+                    self.assertIn("^a", text)
+        for name in ("release-template.md", "release-template.en.md"):
+            text = (ROOT / ".github" / name).read_text(encoding="utf-8")
+            with self.subTest(name=name):
+                for code in ("Shift+-", "Shift+6", "_a", "_A", "^a", "^A",
+                             "_a_A^a^A16", "āĀâÂ₁₆"):
+                    self.assertIn(f"`{code}`", text)
