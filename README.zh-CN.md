@@ -5,7 +5,7 @@
 使用拉丁键位输入苏美尔语、阿卡德语楔形文字的 RIME 输入方案。
 方案标识为 `enmerkar`，方案菜单显示名称为 **𒂗𒈨𒅕𒃸**。
 本方案采用 [Enmerkar 原版](https://github.com/eggrobin/Enmerkar#layout) 的美式 **QWERTŊ** 布局。
-从 0.2.0 升级时请一起替换方案和词库。新版按 `ca` 输入 𒊭（ša），按 `,a` 输入 𒍝（ṣa）。
+直接输入读音可以查找楔文，按住 `Shift` 可以连续输入学术转写。
 
 主词表来自 Enmerkar 正式版 `𒀭𒄑𒉈𒂵𒈩`，补充读音来自 **OGSL (Oracc Global Sign List)**。
 
@@ -33,6 +33,23 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 安装客户端后，将两个文件复制到 RIME 用户目录，启用 `enmerkar`
 方案，重新部署并选择 **𒂗𒈨𒅕𒃸**。编辑现有配置前先备份，保留其他方案。
 详见 [通用配置](docs/install/common.zh-CN.md)。平台教程及通用配置均提供中文、英文和阿卡德语版本。
+
+## 从 0.2.0 升级到 0.3.0（`𒑱.𒐈.𒑱`）
+
+一起替换 `enmerkar.schema.yaml` 和 `enmerkar.dict.yaml`，然后重新部署。
+**`ca` 的对应字形变了。** 现在输入 `ca` 得到 𒊭（ša），原先的 𒍝（ṣa）改用 `,a`。
+
+| 读音 | 0.2.0 | 0.3.0 | 字形 |
+| --- | --- | --- | --- |
+| `ša` | `fa` | `ca` | 𒊭 |
+| `ṣa` | `ca` | `,a` | 𒍝 |
+| `ṭup` | `xup` | `.up` | 𒁾 |
+| `ŋal₂` | `jal2` | `yal2` | 𒅅 |
+| `ya` → `ja` | `ya` | `ja` | 𒉿 |
+| `ʾa` | `,a` | `'a` | 𒀪 |
+| `emeₓgir₂` | `emevgir2` | `emexgir2` | 𒅨 |
+
+读音中间和末尾的未知下标 ₓ 都用 `x` 输入。`duxv1` 中的 `v1` 指定 duₓ 的第一个异体。
 
 ## 输入文字
 
@@ -129,6 +146,9 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 | `Shift+'` | ʾ | `Shift+X` | ₓ |
 | `Shift+2` | ₂ | `Shift+0` | ₀ |
 | `Shift+A` | a | `Shift+J` | j |
+
+输入 `carrum` 后按空格，得到 𒈗。按住 `Shift` 连续输入 `carrum`，直接得到 `šarrum`。
+同样，按住 `Shift` 输入 `ku3sig17` 得到 `ku₃sig₁₇`。松开 `Shift` 就能继续输入楔文。
 
 旧版分号转写快捷码已取消。`Shift` 层提供小写字母和下标。
 长元音、带抑扬符的元音和大写转写字母可通过其他转写键盘输入。
