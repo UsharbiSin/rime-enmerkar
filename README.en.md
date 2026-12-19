@@ -152,8 +152,8 @@ zero-width space, or `/v1` for 𒑰. Type `;` for 𒑱 and `;v1` for 𒑲.
 
 ### Literal scholarly characters
 
-With no composition in progress, hold `Shift` and press one key on the
-US keyboard. The character appears immediately.
+With `Caps Lock` off and no composition in progress, hold `Shift` and press a
+US keyboard key to write the corresponding character immediately.
 
 | Keys | Output | Keys | Output |
 | --- | --- | --- | --- |
@@ -168,10 +168,32 @@ Type `carrum` and press `Space` for 𒈗. Hold `Shift` throughout `carrum`
 to write `šarrum` directly. The same gesture with `ku3sig17` produces
 `ku₃sig₁₇`. Release `Shift` to resume cuneiform input.
 
-The old semicolon shortcuts are retired. The Shift layer provides lowercase
-letters and subscripts. Use a separate transliteration keyboard for long
-vowels, circumflexes and uppercase transliteration. On mobile, the keyboard
-must send shifted keys through RIME.
+The semicolon is reserved for cuneiform punctuation. Mobile keyboards
+must pass shifted keys through to RIME.
+
+### Continuous transliteration with Caps Lock
+
+In **𒂗𒈨𒅕𒃸**, leave ASCII mode off and press `Caps Lock`. Each key now
+writes a character immediately. Hold `Shift` for capitals. Press `Caps Lock`
+again to resume cuneiform input.
+
+| US keys | Caps Lock on | With Shift |
+| --- | --- | --- |
+| `c , . h y o` | `š ṣ ṭ ḫ ŋ ś` | `Š Ṣ Ṭ Ḫ Ŋ Ś` |
+| `1 2 3 4 5` | `ā ē ī ō ū` | `Ā Ē Ī Ō Ū` |
+| `6 7 8 9 0` | `â ê î ô û` | `Â Ê Î Ô Û` |
+
+Type `carrum` for `šarrum`. Hold `Shift` on the first key for `Šarrum` or
+throughout the word for `ŠARRUM`. The top-row vowel keys are an extension
+of this RIME port. With `Num Lock` on, keypad digits write subscripts.
+
+If a candidate is highlighted, the first letter or vowel key confirms it
+as `Space` would, then writes the new character. To discard a pending
+reading, press `Esc` before typing.
+
+This layer requires a frontend that reports the Caps Lock state to RIME.
+The 0.3.0 archive predates it. Install both files from the same newer
+revision and redeploy.
 
 ## Data and generation
 
