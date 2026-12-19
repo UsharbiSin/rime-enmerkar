@@ -57,6 +57,13 @@ Turn `Caps Lock` on and type `_a_A^a^A16`. Expect `āĀâÂ₁₆`. Use
 vowel to capitalize it. Turn `Caps Lock` off, type `ca` and press
 `Space` to confirm 𒊭.
 
+If `_a` appears literally or gives the wrong character, keep **𒂗𒈨𒅕𒃸**
+selected, turn off RIME's ASCII mode and check both file headers for
+`version: "𒑱.𒐉.𒑱"`. In a newer release, the two headers should show its
+own version. If pressing `Caps Lock` changes the input source, check the
+system and frontend key settings. RIME needs the lock state as well as
+the key itself.
+
 If `ca` still produces 𒍝, check that both YAML files came from the same
 new archive. Replace both even if the extracted files have earlier
 timestamps. Redeploy and select **𒂗𒈨𒅕𒃸** again.

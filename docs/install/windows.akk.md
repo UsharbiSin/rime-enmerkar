@@ -19,7 +19,10 @@ enmerkar.dict.yaml
 ```
 
 𒆠𒈠[𒋼𒅕𒁴𒊭𒆗𒈠𒀸𒅗𒉌](common.akk.md),`enmerkar`𒋗𒆪𒌦,𒇻𒌑𒄿𒈾𒋼𒅕𒋾𒄿𒊭`Weasel`𒇷𒆠.𒄿𒈾𒋛𒀉𒊑<br>
-𒅎𒊭`Weasel` · `Redeploy`𒂊𒁍𒍑𒈠**𒂗𒈨𒅕𒃸**𒇷𒆠.`en`𒋗𒌅𒌨𒈠𒂗𒀀𒈬𒌨;`Shift+C`𒋗𒌅𒌨𒈠`š`𒀀𒈬𒌨.
+𒅎𒊭`Weasel` · `Redeploy`𒂊𒁍𒍑𒈠**𒂗𒈨𒅕𒃸**𒇷𒆠.`en`𒋗𒌅𒌨𒈠𒂗𒀀𒈬𒌨.
+
+𒋳𒈠`Caps Lock`𒆷𒊭𒆠𒅔,`Shift+C`𒇻𒁍𒌓𒈠`š`𒀀𒈬𒌨.`Caps Lock`𒇻𒁍𒌓.`Shift+C`→`Š`·<br>
+`_a`→`ā`·`^a`→`â`·`16`→`₁₆`.`Caps Lock`𒊭𒉌𒅖𒇻𒁍𒌓.
 
 𒂊𒉡𒈠𒁾`YAML`𒌅𒊭𒀭𒉡𒌑,`UTF-8`𒅇𒆥𒀉𒈬`.yaml`𒌑𒀫.𒄿𒈾`Windows`𒈬𒊭𒆥𒀉𒁾𒆷𒅔𒈾𒄠𒈠𒅈;𒋳𒈠<br>
 `.yaml.txt`𒅖𒊭𒀝𒅗𒀭,𒈬𒋗𒌑𒆷𒆠𒉏.𒀀𒈾𒁉𒀉𒊭𒌑𒉡𒌓𒅆𒅁𒊑𒅎𒊭`Weasel`𒊭𒅗𒇷𒋗𒉡𒀀𒈾𒅆𒅁𒊑𒅎𒈾𒀜𒉡𒁾𒀭𒉡𒋾𒊭𒉌𒅖𒆷𒋫<br>

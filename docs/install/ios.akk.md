@@ -26,10 +26,16 @@
 ## 𒁀𒊒𒌝𒊭𒆷𒉺𒁴
 
 𒋛𒀉𒊏𒄠𒊭𒀉𒋫𒀜`Latin`𒇷𒆠.`en`𒋗𒌅𒌨𒈠𒂗𒇷𒆠.
+`Caps Lock`𒆷𒊭𒆠𒅔.
+
 𒄿𒈾𒆷𒉺𒀜`Shift+C`,𒅆𒅁𒊒𒌝𒊭𒆷𒉺𒁴𒄿𒀉𒌓𒀀𒈾`RIME`𒇷𒅖𒁓.𒋳𒈠`š`𒆷𒅔𒈾𒄠𒈠𒅈,𒋛𒀉𒊏𒄠𒊭𒆷𒉺𒁴𒊭𒉌𒄠𒇻𒌑𒌑𒉡𒌓𒆷𒉺<br>
 𒁴𒊭𒉌𒌓𒇷𒆠.
 𒋼𒅕𒌈𒊭𒂊𒊑𒁉𒅎𒊭𒅆𒅁𒊒𒌝<br>
 `synchronization`𒇻𒌑`custom keyboard`𒄿𒄩𒀸𒊭𒄷𒊭𒉌𒌈;𒋼𒅕𒌈𒊭𒁾𒊭𒅆𒅁𒊑𒅎𒀭𒉌𒅎𒊭𒉌𒌈.
+
+𒀀𒈾𒊭𒁕𒅈`ā`𒅇`â`𒅆𒅁𒊒𒌝𒊭𒆷𒉺𒁴𒋼𒅎`Caps Lock`𒀀𒈾`RIME`𒇷𒅖𒁓.𒋳𒈠`Caps Lock`𒆷𒄿𒁀𒀸𒅆,𒌑𒉡𒌓𒆷<br>
+𒉺𒁴𒊭𒉌𒌓𒇷𒆠.𒋳𒈠`Caps Lock`𒆷𒊭𒆠𒅔,`Shift`𒍝𒁀𒀜𒈠`carrum`𒋗𒌅𒌨.`šarrum`𒋫𒈠𒅈.
+`_a`→`ā` · `^a`→`â`
 
 𒅆𒅁𒊒𒌝𒌍𒋗𒌝𒊭`Hamster`<br>
 [𒋼𒅕𒌓𒊭 `YuanShu`](https://ihsiao.com/apps/hamster/v3/docs/)𒄿𒋗𒌋.𒋼𒅕𒌓𒊭𒄿𒈾<br>

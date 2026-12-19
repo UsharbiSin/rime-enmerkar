@@ -22,7 +22,11 @@ enmerkar.dict.yaml
 根据[通用配置](common.zh-CN.md#启用方案)启用 `enmerkar`；
 如果 Weasel 的方案设置中已列出它，也可直接勾选。
 在 Weasel 菜单选择 **Redeploy（重新部署）**，然后选择 **𒂗𒈨𒅕𒃸**。
-输入 `en` 检查 **𒂗**，按 `Shift+C` 检查 **š**。
+输入 `en` 检查 **𒂗**。
+
+关闭 `Caps Lock` 时按 `Shift+C` 得到 š。打开 `Caps Lock` 后，试打
+`Shift+C` → Š、`_a` → ā、`^a` → â 和 `16` → ₁₆。关闭后恢复楔文输入。
+详见[安装检查](common.zh-CN.md#检查安装结果)。
 
 编辑 YAML 文件时，保持 UTF-8 编码和真正的 `.yaml` 扩展名。
 Windows 文件资源管理器可能隐藏扩展名，导致文件意外成为 `.yaml.txt`。
