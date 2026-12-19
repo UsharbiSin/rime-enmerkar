@@ -34,11 +34,10 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 方案，重新部署并选择 **𒂗𒈨𒅕𒃸**。编辑现有配置前先备份，保留其他方案。
 详见 [通用配置](docs/install/common.zh-CN.md)。平台教程及通用配置均提供中文、英文和阿卡德语版本。
 
-## 从 0.3.0 升级到 0.4.0（`𒑱.𒐉.𒑱`）
+## 输入速查
 
-从同一安装包中取出 `enmerkar.schema.yaml` 和 `enmerkar.dict.yaml`，
-一起替换后重新部署。已启用的 `enmerkar` 无需重复添加。选择 **𒂗𒈨𒅕𒃸**，
-保持 RIME 西文模式关闭。
+使用同一安装包中的 `enmerkar.schema.yaml` 和 `enmerkar.dict.yaml`。
+重新部署后选择 **𒂗𒈨𒅕𒃸**，保持 RIME 西文模式关闭。
 
 | 按键 | 关闭 Caps Lock | 打开 Caps Lock |
 | --- | --- | --- |
@@ -49,24 +48,7 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 
 打开 `Caps Lock` 即可连续转写。输入小写元音时，按完前缀就松开 `Shift`。
 输入大写元音时，按住 `Shift` 直到按完元音。试打 `_a_A^a^A16`，应直接得到
-`āĀâÂ₁₆`。关闭 `Caps Lock` 即可继续输入楔文。原有读音和候选顺序不变。
-
-### 旧版键位变化（0.2.0 至 0.3.0 · `𒑱.𒐈.𒑱`）
-
-如果上次使用的是 0.2.0，请留意 `ca` 的变化。从 0.3.0 起，输入 `ca` 得到
-𒊭（ša），原先的 𒍝（ṣa）改用 `,a`。
-
-| 读音 | 0.2.0 | 0.3.0 | 字形 |
-| --- | --- | --- | --- |
-| `ša` | `fa` | `ca` | 𒊭 |
-| `ṣa` | `ca` | `,a` | 𒍝 |
-| `ṭup` | `xup` | `.up` | 𒁾 |
-| `ŋal₂` | `jal2` | `yal2` | 𒅅 |
-| `ya` → `ja` | `ya` | `ja` | 𒉿 |
-| `ʾa` | `,a` | `'a` | 𒀪 |
-| `emeₓgir₂` | `emevgir2` | `emexgir2` | 𒅨 |
-
-读音中间和末尾的未知下标 ₓ 都用 `x` 输入。`duxv1` 中的 `v1` 指定 duₓ 的第一个异体。
+`āĀâÂ₁₆`。关闭 `Caps Lock` 即可继续输入楔文。
 
 ## 输入文字
 
@@ -126,6 +108,8 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 | `.up` | ṭup | 𒁾 |
 | `yal2` | ŋal₂ | 𒅅 |
 | `'a` | ʾa | 𒀪 |
+| `ja` | ja | 𒉿 |
+| `emexgir2` | emeₓgir₂ | 𒅨 |
 | `duxv1` | duₓv1 | 𒄸 |
 
 同一读音先列无下标的字形，再按下标数值升序排列，最后列未知下标 `ₓ`（键入 `x`）。
@@ -235,7 +219,7 @@ python3 -m unittest discover -s tests -v
 
 ## 版本与文件
 
-版本按三个整数递增，对外使用楔文标签，例如 `𒑱.𒁹.𒑱` 对应 `0.1.0`。
+版本按三个整数递增，对外使用楔文标签，例如 `𒑱.𒐉.𒑱` 对应 `0.4.0`。
 `60` 写作 `𒐕`，不添加连字符或尾部零；数值零使用 `𒑱`。
 内部以 `VERSION.json` 保存整数，避免按 Unicode 字符顺序比较版本。
 详见 [构建与发布](docs/development/releases.md)。

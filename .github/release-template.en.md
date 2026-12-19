@@ -45,8 +45,7 @@ then type the vowel. The pair commits one letter. Try `_a` → ā, `_A` → Ā,
 produce subscript digits.
 
 With `Caps Lock` on, type `_a_A^a^A16` for `āĀâÂ₁₆`. Turn `Caps Lock` off
-to resume cuneiform. After checking the new files, you can archive
-`enmerkar_symbols.dict.yaml` from 0.2.0.
+to resume cuneiform.
 
 `README.md` is the Akkadian introduction; `README.en.md` and
 `README.zh-CN.md` provide English and Chinese versions. Engine tests do not

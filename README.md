@@ -38,9 +38,9 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 𒅆𒅎𒋗𒆪𒌦.𒀀𒈾𒀀𒆷𒆠𒅎𒊭𒉌𒅖𒋗𒆪𒌦𒈠**𒂗𒈨𒅕𒃸**𒇷𒆠.𒋼𒅕𒌓𒊭𒅖𒌅𒉺𒉌𒁴𒋫𒋗𒌑𒀀𒈾𒈾𒍝𒊑𒅎𒊭𒉌𒅖𒋗𒌅𒌨𒈠𒋼𒊑𒋾𒅗𒊭𒈾𒁴𒌑𒀫.<br>
 [𒋼𒅕𒌓𒊭𒅗𒇷𒋗𒉡](docs/install/common.akk.md)𒀀𒈬𒌨.
 
-## 𒅖𒌅`0.3.0`𒀀𒈾`0.4.0` · `𒑱.𒐉.𒑱`
+## 𒆷𒉺𒌈
 
-𒄿𒈾`𒑱.𒐉.𒑱`,𒄿𒈾𒋼𒅕𒁴𒊭𒂗𒈨𒅕𒃸𒀉𒋫𒀜`Latin`𒅖𒋼𒉌𒅖𒋫𒊭𒀜𒁕𒅈.`enmerkar.schema.yaml`𒅇<br>
+𒄿𒈾𒋼𒅕𒁴𒊭𒂗𒈨𒅕𒃸𒀉𒋫𒀜`Latin`𒅖𒋼𒉌𒅖𒋫𒊭𒀜𒁕𒅈.`enmerkar.schema.yaml`𒅇<br>
 `enmerkar.dict.yaml`𒅖𒌅𒊑𒅅𒋛𒅎𒅖𒋼𒂗𒇷𒆠.𒆠𒆷𒇷𒋗𒉡𒋗𒆪𒌦𒈠`Redeploy`𒂊𒁍𒍑.𒋳𒈠`enmerkar`𒄿<br>
 𒈾𒋛𒀉𒊑𒅎𒊭𒆠𒅔,𒊭𒉌𒅖𒆷𒋫𒊭𒀝𒅗𒀭.`ASCII`𒆷𒋫𒊭𒀝𒅗𒀭.
 
@@ -52,23 +52,7 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 | `Shift+-` | `-` | `_` 𒅇 `a` → `ā` |
 
 `Caps Lock`𒇻𒁍𒌓.`_a_A^a^A16`𒋗𒌅𒌨𒈠`āĀâÂ₁₆`𒀀𒈬𒌨.`Caps Lock`𒊭𒉌𒅖𒇻𒁍𒌓𒈠𒀀𒈾𒊭𒁕𒅈𒀉𒋫<br>
-𒁴𒊭𒁾𒌅𒌨.𒈬𒊭𒋛𒅎𒊭`𒑱.𒐈.𒑱`𒆠𒈠𒉺𒈾.
-
-### 𒅖𒌅`0.2.0`𒀀𒈾`0.3.0` · `𒑱.𒐈.𒑱`
-
-𒄿𒈾𒋼𒅕𒁴𒈠𒄴𒊑𒁴`ca`𒀀𒈾𒍝𒊭𒆠𒅔.𒄿𒈾𒋼𒅕𒁴𒌍𒊺𒁴`ca`𒀀𒈾𒊭,`,a`𒀀𒈾𒍝𒊭𒆠𒅔.
-
-| 𒈬𒊭𒋛𒅎 | 0.2.0 | 0.3.0 | 𒀉𒌈 |
-| --- | --- | --- | --- |
-| `ša` | `fa` | `ca` | 𒊭 |
-| `ṣa` | `ca` | `,a` | 𒍝 |
-| `ṭup` | `xup` | `.up` | 𒁾 |
-| `ŋal₂` | `jal2` | `yal2` | 𒅅 |
-| `ya` → `ja` | `ya` | `ja` | 𒉿 |
-| `ʾa` | `,a` | `'a` | 𒀪 |
-| `emeₓgir₂` | `emevgir2` | `emexgir2` | 𒅨 |
-
-𒄿𒈾`emexgir2`,`x`𒀀𒈾`ₓ`𒊭𒆠𒅔.𒄿𒈾`duxv1`,𒉿𒅈𒆠`v`𒈪𒈾𒀜𒍮𒊏𒁴𒋫𒊭𒀜𒁕𒅈.
+𒁴𒊭𒁾𒌅𒌨.
 
 ## 𒊭𒁕𒊒𒌝
 
@@ -128,6 +112,8 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 | `.up` | `ṭup` | `𒁾` |
 | `yal2` | `ŋal₂` | `𒅅` |
 | `'a` | `ʾa` | `𒀪` |
+| `ja` | `ja` | `𒉿` |
+| `emexgir2` | `emeₓgir₂` | `𒅨` |
 | `duxv1` | `duₓv1` | `𒄸` |
 
 𒈬𒊭𒈪𒈾𒁴𒆷𒄿𒋗𒌑𒄿𒈾𒊑𒌍𒋛𒀉𒊑𒅎𒊭𒆠𒅔.𒉿𒅈𒆠𒋗𒈪𒈾𒌈𒅖𒌅𒍢𒄭𒅕𒁴𒀀𒁲𒊏𒁉𒁴𒊓𒀜𒊏.𒄿𒈾𒉿𒅈𒅗𒁴`ₓ`𒊭𒆠𒅔.𒀀𒈾`ₓ`,`x`𒇻𒁍𒌓<br>
@@ -239,8 +225,8 @@ python3 -m unittest discover -s tests -v
 
 ## 𒉌𒄑𒄷𒅇𒋛𒀉𒊒𒌝
 
-𒄿𒈾𒈬𒆰𒆷𒀜𒉌𒄑𒄭𒅎𒊭𒆷𒀸𒈪𒈾𒌈𒂵𒄠𒊏𒌈𒄿𒁀𒀸𒊭𒀀.𒄿𒈾𒀉𒋫𒁴𒊭𒁾𒆷𒁉𒊒𒁴𒈬𒉌𒄑𒄭𒌑𒆗𒆷𒈬𒌑.𒀀𒈾𒆰𒇻𒊩,`𒑱.𒁹.𒑱`𒀀𒈾<br>
-`0.1.0`𒊭𒆠𒅔.𒋗𒋗𒌝`𒐕`,𒁀𒈝`-`𒅇𒁀𒈝`0`𒊭𒉿𒅈𒆠𒋗;`0`𒊏𒈠𒀭𒋗`𒑱`.𒈪𒈾𒌈𒂵𒄠𒊏𒌈𒊭𒈬𒄿𒈾<br>
+𒄿𒈾𒈬𒆰𒆷𒀜𒉌𒄑𒄭𒅎𒊭𒆷𒀸𒈪𒈾𒌈𒂵𒄠𒊏𒌈𒄿𒁀𒀸𒊭𒀀.𒄿𒈾𒀉𒋫𒁴𒊭𒁾𒆷𒁉𒊒𒁴𒈬𒉌𒄑𒄭𒌑𒆗𒆷𒈬𒌑.𒀀𒈾𒆰𒇻𒊩,`𒑱.𒐉.𒑱`𒀀𒈾<br>
+`0.4.0`𒊭𒆠𒅔.𒋗𒋗𒌝`𒐕`,𒁀𒈝`-`𒅇𒁀𒈝`0`𒊭𒉿𒅈𒆠𒋗;`0`𒊏𒈠𒀭𒋗`𒑱`.𒈪𒈾𒌈𒂵𒄠𒊏𒌈𒊭𒈬𒄿𒈾<br>
 `VERSION.json`𒊭𒀜𒊏.𒀸𒋳𒀭𒉌𒁴𒋛𒀉𒊒𒌝𒊭𒉌𒄑𒄭𒄿𒈾𒊓𒁕𒅈𒈬𒊭`Unicode`𒌌𒅖𒊭𒀝𒅗𒀭.<br>
 [𒂊𒉿𒊭𒄠𒅇𒊭𒉺𒊏𒄠](docs/development/releases.md)𒀀𒈬𒌨.
 
