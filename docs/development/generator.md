@@ -100,14 +100,32 @@ These extra variant numbers are project lookup keys. They do not change
 an upstream code or assert a new reading. The build report records them
 separately and excludes the zero-width space from the sign count.
 
-The same dictionary contains the Shift layer. With no pending input, the
-US shifted key produces the corresponding QWERTŊ character immediately,
-with digits and `x` converted to subscripts. The plus key passes through
-when idle. The report counts these direct characters separately from
-composition codes. The semicolon selects cuneiform punctuation.
+### Direct transliteration
 
-`--check` compares the exact bytes
-of the dictionary and statistics without rewriting them. Regeneration
+`SHIFT_DIRECT` pairs the shifted US keys with their QWERTŊ characters.
+`CAPS_DIRECT` supplies the capital letters. `VOWELS` maps each mark
+(`_` or `^`) and one of `aeiouAEIOU` to a single precomposed character.
+The report counts all direct outputs separately from composition codes.
+
+With Caps Lock on, `key_binder` handles the `Lock` modifier before
+`speller`. A mark alone has no candidate. The next vowel supplies its
+case, and `auto_select_pattern` commits the completed pair. The
+`has_menu` bindings take priority over `composing` so that a highlighted
+cuneiform sign is confirmed before a new letter starts.
+
+The number row and keypad produce subscripts. An internal `[` prefix
+separates the capitals and the literal Shift mappings for `_` and `^`
+from the vowel prefixes. Both `Shift+6` with Caps Lock off and plain
+`6` with Caps Lock on reach the same subscript ₆ entry.
+
+Pressing the physical `[` key pages back when a menu is open and produces
+a literal bracket when idle. `selector` handles `-` and `=` after the
+recognizer has had a chance to match a form suffix.
+
+### Checking the generated files
+
+`--check` compares the exact bytes of the dictionary and statistics without
+rewriting them. Regeneration
 preserves existing file permissions. Newly generated files use mode
 `0644` on POSIX systems.
 
@@ -124,8 +142,8 @@ consecutive weights in reverse order within each group. `sort: original`
 retains file order for equal codes. All translators disable the user
 dictionary. A complete form ending in `-` or `=` is recognized before
 the page bindings. Keep the two lists under `recognizer/patterns/indexed`
-in sync with those codes. The integration test types every dictionary
-code and checks its first selection.
+in sync with those codes. The integration tests check the first choice of every
+composition code and exercise direct characters through their key events.
 
 ## Refreshing OGSL
 

@@ -44,6 +44,9 @@ cp -i rime/enmerkar.schema.yaml rime/enmerkar.dict.yaml "$HOME/.config/ibus/rime
 𒆠𒈠[𒋼𒅕𒁴𒊭𒆗𒈠𒀸𒅗𒉌](common.akk.md),`enmerkar`𒋗𒆪𒌦.𒄿𒈾`IBus Rime`·`Deploy`𒂊𒁍𒍑<br>
 𒈠𒋼𒅕𒌓𒇷𒆠.𒁾𒀭𒉡𒋾𒀀𒈾`/usr/share`𒊭𒉌𒅖𒆷𒋫𒊭𒀜𒁕𒅈.
 
+𒋳𒈠`Caps Lock`𒆷𒊭𒆠𒅔,`Shift+C`𒇻𒁍𒌓𒈠`š`𒀀𒈬𒌨.`Caps Lock`𒇻𒁍𒌓.`Shift+C`→`Š`·<br>
+`_a`→`ā`·`^a`→`â`·`16`→`₁₆`.`Caps Lock`𒊭𒉌𒅖𒇻𒁍𒌓.
+
 ## 𒈪𒍢𒅕𒅆𒅁𒊑𒅎𒊭𒁀𒊑𒅎
 
 𒅆𒅁𒊒𒊭𒁀𒊑𒅎𒋼𒅕𒌓𒄿𒈾𒁉𒀉𒀀𒉿𒇷𒅎𒊭𒉌𒅎𒊭𒀝𒉡𒌑𒈠𒄿𒈾`librime`𒀉𒋫𒁴𒊭𒀀𒉿𒈝𒄿𒆷𒀊𒉺𒌅𒄿𒁀𒅈𒊒𒌑.𒊭𒅗𒀭𒅆𒅁𒊑𒅎𒄿𒈾𒀸𒊑𒅎𒊭<br>

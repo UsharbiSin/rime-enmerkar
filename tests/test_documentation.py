@@ -3,6 +3,7 @@ from pathlib import Path
 import re
 import unittest
 
+from tools.keyboard import VOWELS
 from tools.package_release import DOCUMENTS
 from tools.version import ROOT
 
@@ -100,8 +101,7 @@ class DocumentationTests(unittest.TestCase):
                 body = path.read_text(encoding="utf-8")
                 with self.subTest(path=path.name):
                     self.assertNotRegex(body, r"`;[A-Za-z0-9]")
-                    if name != "common":
-                        self.assertNotIn("enmerkar_symbols", body)
+                    self.assertNotIn("enmerkar_symbols", body)
                     if name in ("common", "linux", "macos", "windows"):
                         self.assertIn("enmerkar.schema.yaml", body)
                         self.assertIn("enmerkar.dict.yaml", body)
@@ -116,7 +116,7 @@ class DocumentationTests(unittest.TestCase):
                 with self.subTest(name=name, key=key):
                     self.assertIn(f"| `{key}` | `{alias}` | {sign} |", text)
 
-    def test_upgrade_examples_match_the_installed_dictionary(self):
+    def test_reading_examples_match_the_installed_dictionary(self):
         rows = (ROOT / "rime/enmerkar.dict.yaml").read_text(encoding="utf-8")
         first = {}
         for row in rows.split("...\n", 1)[1].splitlines():
@@ -125,11 +125,53 @@ class DocumentationTests(unittest.TestCase):
         for name in READMES:
             text = (ROOT / name).read_text(encoding="utf-8")
             with self.subTest(name=name):
-                self.assertIn("`𒑱.𒐈.𒑱`", text)
-                self.assertIn("| 0.2.0 | 0.3.0 |", text)
-                for old, new in (("fa", "ca"), ("ca", ",a"), ("xup", ".up"),
-                                 ("jal2", "yal2"), ("ya", "ja"), (",a", "'a"),
-                                 ("emevgir2", "emexgir2")):
-                    self.assertIn(f"| `{old}` | `{new}` | {first[new]} |", text)
+                for code in ("ca3", ",a", ".up", "yal2", "ja", "'a", "emexgir2", "duxv1"):
+                    row = next(line for line in text.splitlines()
+                               if line.startswith(f"| `{code}` |"))
+                    self.assertEqual(row.strip("| ").split("|")[-1].strip(" `"), first[code])
                 for sample in ("carrum", "šarrum", "ku3sig17", "ku₃sig₁₇"):
                     self.assertIn(f"`{sample}`", text)
+
+    def test_caps_lock_examples_agree_across_languages(self):
+        for name, suffix in LANGUAGES:
+            guide = ROOT / "docs/install" / ("common" + suffix)
+            with self.subTest(name=name):
+                body = (ROOT / name).read_text(encoding="utf-8")
+                self.assertIn("`Caps Lock`", body)
+                self.assertIn("| `c , . h y o` | `š ṣ ṭ ḫ ŋ ś` | `Š Ṣ Ṭ Ḫ Ŋ Ś` |", body)
+                for code, glyph in VOWELS.items():
+                    self.assertIn(f"`{code}` → {glyph}", body)
+                for sample in ("Shift+-", "Shift+6", "₁₂₃₄₅₆₇₈₉₀", "b_itum", "c^u"):
+                    self.assertIn(f"`{sample}`", body)
+                check = guide.read_text(encoding="utf-8")
+                self.assertIn("`_a_A^a^A16`", check)
+                self.assertIn("`āĀâÂ₁₆`", check)
+                self.assertIn("`manifest.json`", check)
+                self.assertIn("`version`", check)
+
+    def test_continuous_transliteration_mode_table(self):
+        for name in READMES:
+            body = (ROOT / name).read_text(encoding="utf-8")
+            with self.subTest(name=name):
+                self.assertIn("| `du10` | `du₁₀` → `Space` → 𒄭 | `du₁₀` |", body)
+                self.assertIn("| `Shift+C` | `š` | `Š` |", body)
+                self.assertIn("| `Shift+6` | `₆` | `^`", body)
+                self.assertIn("| `Shift+-` | `-` | `_`", body)
+                self.assertIn("`_a_A^a^A16`", body)
+                self.assertIn("`āĀâÂ₁₆`", body)
+
+    def test_installation_guides_and_release_notes(self):
+        for _, suffix in LANGUAGES:
+            for guide in GUIDES:
+                path = ROOT / "docs/install" / (guide + suffix)
+                with self.subTest(path=path.name):
+                    text = path.read_text(encoding="utf-8")
+                    self.assertIn("`Caps Lock`", text)
+                    self.assertIn("_a", text)
+                    self.assertIn("^a", text)
+        for name in ("release-template.md", "release-template.en.md"):
+            text = (ROOT / ".github" / name).read_text(encoding="utf-8")
+            with self.subTest(name=name):
+                for code in ("Shift+-", "Shift+6", "_a", "_A", "^a", "^A",
+                             "_a_A^a^A16", "āĀâÂ₁₆"):
+                    self.assertIn(f"`{code}`", text)

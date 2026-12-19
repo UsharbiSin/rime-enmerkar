@@ -29,8 +29,11 @@ Run **RIME → Redeploy**, then select **𒂗𒈨𒅕𒃸**.
 ## Test the keyboard
 
 Choose an alphabetic keyboard, type `en` and select **𒂗**.
-To type š, the keyboard must send `Shift+C` to RIME. If its symbol panel
-inserts text directly, use an alphabetic layout or a hardware keyboard.
+With `Caps Lock` off, `Shift+C` gives š if the keyboard sends the shifted
+key to RIME. Continuous transliteration also requires the `Caps Lock`
+state. With it on, try `_a` → ā and `^a` → â. If the keyboard inserts
+symbols directly or lacks a lock key, try a hardware keyboard. You can
+still type cuneiform with `Caps Lock` off.
 Permission requirements for an app's synchronization or custom keyboard
 features are separate from this scheme's data files.
 

@@ -8,7 +8,7 @@ import subprocess
 import tempfile
 import unittest
 
-from tools.keyboard import DIRECT
+from tools.keyboard import DIRECT, SHIFT_DIRECT
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -70,7 +70,7 @@ class SchemaTests(unittest.TestCase):
                 self.assertIn(sign, self.probe(code)["CANDIDATE"])
 
     def test_direct_transliteration_needs_no_space(self):
-        for code, sign in DIRECT.items():
+        for code, sign in SHIFT_DIRECT.items():
             with self.subTest(code=code):
                 self.assert_commit(code, sign)
 
@@ -79,6 +79,90 @@ class SchemaTests(unittest.TestCase):
         self.assert_commit("CARRUM", "šarrum")
         self.assert_commit("KU#SIG!&", "ku₃sig₁₇")
         self.assert_commit("CARRUMca ", "šarrum𒊭")
+
+    def test_caps_lock_examples_commit_immediately(self):
+        for code, text in [("Lock+c", "š"), ("Lock+Shift+c", "Š"),
+                           ("Lock+1", "₁"), ("Lock+6", "₆"), ("Lock+KP_6", "₆")]:
+            with self.subTest(code=code):
+                output = self.probe("{" + code + "}")
+                self.assertEqual(output["COMMIT"], [text])
+                self.assertFalse(output["CANDIDATE"])
+                self.assertFalse(output["PREEDIT"])
+
+    def test_caps_lock_alphabet(self):
+        for keys in ("abcdefghijklmnopqrstuvwxyz", "ABCDEFGHIJKLMNOPQRSTUVWXYZ"):
+            with self.subTest(keys=keys):
+                self.assert_commit("".join("{Lock+" + k + "}" for k in keys),
+                                   "abšdefgḫijklmnśpqrstuvwₓŋz")
+                self.assert_commit("".join("{Lock+Shift+" + k + "}" for k in keys),
+                                   "ABŠDEFGḪIJKLMNŚPQRSTUVWXŊZ")
+        self.assert_commit("{Lock+comma}{Lock+period}{Lock+apostrophe}", "ṣṭʾ")
+        for symbols in ("{Lock+Shift+less}{Lock+Shift+greater}",
+                        "{Lock+Shift+comma}{Lock+Shift+period}"):
+            self.assert_commit(symbols, "ṢṬ")
+
+    def test_number_row_and_keypad_give_subscripts(self):
+        for prefix in ("Lock+", "Lock+KP_"):
+            keys = "".join("{" + prefix + k + "}" for k in "1234567890")
+            self.assert_commit(keys, "₁₂₃₄₅₆₇₈₉₀")
+        self.assert_commit("{Shift+asciicircum}{Shift+underscore}", "₆-")
+        self.assert_commit("{Shift+6}{Shift+minus}", "₆-")
+        self.assert_commit("du6 ", "𒇯")
+
+    def test_all_marked_vowels_commit_on_the_second_key(self):
+        for mark, outputs in (("underscore", "āēīōū"), ("asciicircum", "âêîôû")):
+            prefix = "{Lock+Shift+" + mark + "}"
+            for key, glyph in zip("aeiou", outputs, strict=True):
+                for modifier, result in (("Lock+", glyph), ("Lock+Shift+", glyph.upper())):
+                    with self.subTest(mark=mark, key=key, modifier=modifier):
+                        code = key if "Shift" in modifier else key.upper()
+                        output = self.probe(prefix + "{" + modifier + code + "}")
+                        self.assertEqual(output["COMMIT"], [result])
+                        self.assertFalse(output["CANDIDATE"])
+                        self.assertFalse(output["PREEDIT"])
+
+    def test_vowel_prefixes_and_alternate_key_reports(self):
+        self.assert_commit("{Lock+Shift+minus}{Lock+a}{Lock+Shift+6}{Lock+Shift+U}", "āÛ")
+        self.assert_commit("{Lock+underscore}{Lock+I}{Lock+asciicircum}{Lock+O}", "īô")
+        self.assert_commit("{Lock+O}{Lock+Shift+o}{Lock+Shift+minus}{Lock+O}"
+                           "{Lock+Shift+6}{Lock+Shift+o}", "śŚōÔ")
+        self.assert_commit("{Lock+B}{Lock+Shift+underscore}{Lock+I}"
+                           "{Lock+T}{Lock+U}{Lock+M}{Lock+2}", "bītum₂")
+
+    def test_caps_lock_installation_example(self):
+        keys = ("{Lock+Shift+underscore}{Lock+A}{Lock+Shift+underscore}{Lock+Shift+a}"
+                "{Lock+Shift+asciicircum}{Lock+A}{Lock+Shift+asciicircum}{Lock+Shift+a}"
+                "{Lock+1}{Lock+6}")
+        self.assert_commit(keys, "āĀâÂ₁₆")
+
+    def test_prefix_waits_and_can_be_cancelled(self):
+        for mark, expected in (("minus", "_"), ("6", "^")):
+            prefix = "{Lock+Shift+" + mark + "}"
+            pending = self.probe(prefix)
+            self.assertFalse(pending["COMMIT"])
+            self.assertFalse(pending["CANDIDATE"])
+            self.assertEqual(pending["PREEDIT"], [expected])
+            for key in ("Lock+Escape", "Lock+BackSpace", "Lock+Shift+Escape",
+                        "Lock+Shift+BackSpace"):
+                self.assert_commit(prefix + "{" + key + "}{Lock+O}", "ś")
+            self.assert_commit(prefix + "{Lock+space}", expected)
+            self.assert_commit(prefix + "{Lock+Return}", expected)
+            self.assert_commit(prefix + "{Lock+Caps_Lock}ca ", "𒊭")
+            self.assert_commit(prefix + "{Caps_Lock}ca ", "𒊭")
+
+    def test_caps_lock_transitions_do_not_expose_internal_codes(self):
+        self.assert_commit("{Lock+Shift+c}{Lock+Shift+minus}{Lock+A}{Lock+R}{Lock+U}ca ",
+                           "Šāru𒊭")
+        self.assert_commit("du{Down}{Lock+Shift+c}{Lock+1}", "𒌅Š₁")
+        self.assert_commit("du{Down}{Caps_Lock}{Lock+Shift+minus}{Lock+A}", "𒌅ā")
+        self.assert_commit("du{Down}{Lock+A}", "𒌅a")
+        self.assert_commit("du{Down}{Lock+Return}", "𒌅")
+        self.assert_commit("du10{Lock+C}", "𒄭š")
+        self.assert_commit("[C", "[š")
+        self.assert_commit("[1 ", "[𒁹")
+        self.assert_commit("du][ ", "𒁺")
+        self.assert_commit("du5= ", "𒂆")
+        self.assert_commit("gu7- ", "𒅗")
 
     def test_semicolon_is_cuneiform_punctuation(self):
         self.assertEqual(self.probe(";")["PREEDIT"], [":"])

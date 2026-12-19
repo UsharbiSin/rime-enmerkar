@@ -1,7 +1,7 @@
 # 𒁾𒊭𒅆𒀉𒊑𒅎.
 ---
 name: enmerkar
-version: "𒑱.𒐈.𒑱"
+version: "𒑱.𒐉.𒑱"
 sort: original
 use_preset_vocabulary: false
 ...
@@ -11,12 +11,12 @@ use_preset_vocabulary: false
 ₃	#	1
 ₄	$	1
 ₅	%	1
-₆	^	1
+₆	[^	1
 ₇	&	1
 ₈	*	1
 ₉	(	1
 ₀	)	1
--	_	1
+-	[_	1
 q	Q	1
 w	W	1
 e	E	1
@@ -51,6 +51,54 @@ m	M	1
 ṣ	<	1
 ṭ	>	1
 /	?	1
+Q	[Q	1
+W	[W	1
+E	[E	1
+R	[R	1
+T	[T	1
+Ŋ	[Y	1
+U	[U	1
+I	[I	1
+Ś	[O	1
+P	[P	1
+A	[A	1
+S	[S	1
+D	[D	1
+F	[F	1
+G	[G	1
+Ḫ	[H	1
+J	[J	1
+K	[K	1
+L	[L	1
+Z	[Z	1
+X	[X	1
+Š	[C	1
+V	[V	1
+B	[B	1
+N	[N	1
+M	[M	1
+Ṣ	[<	1
+Ṭ	[>	1
+ā	_a	1
+ē	_e	1
+ī	_i	1
+ō	_o	1
+ū	_u	1
+Ā	_A	1
+Ē	_E	1
+Ī	_I	1
+Ō	_O	1
+Ū	_U	1
+â	^a	1
+ê	^e	1
+î	^i	1
+ô	^o	1
+û	^u	1
+Â	^A	1
+Ê	^E	1
+Î	^I	1
+Ô	^O	1
+Û	^U	1
 ​	/	1
 𒀀	'u4	3
 𒀀	.ur5	1

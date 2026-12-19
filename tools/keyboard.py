@@ -27,8 +27,23 @@ SHIFTED_US = (
     "ZXCVBNM<>?"
 )
 SUBSCRIPTS = str.maketrans("0123456789x", "₀₁₂₃₄₅₆₇₈₉ₓ")
-DIRECT = {key: letter.translate(SUBSCRIPTS)
-          for key, letter in zip(SHIFTED_US, QWERTY, strict=True) if key != "+"}
+SHIFT_DIRECT = {key: letter.translate(SUBSCRIPTS)
+                for key, letter in zip(SHIFTED_US, QWERTY, strict=True) if key != "+"}
+
+# `[`𒄿𒈾𒇷𒅁𒁉𒅆𒅁𒊑𒅎𒈠𒊭𒆠𒅔.
+CAPS_DIRECT = {"[" + key: letter.upper()
+               for key, letter in zip(SHIFTED_US, QWERTY, strict=True)
+               if key.isalpha() or key in "<>"}
+
+# 𒄿𒈾𒉺𒀭𒄿𒀉𒁴`_`𒇻𒌑`^`𒋗𒆪𒌦.
+VOWELS = {
+    marker + key: vowel
+    for marker, letters in (("_", "āēīōūĀĒĪŌŪ"), ("^", "âêîôûÂÊÎÔÛ"))
+    for key, vowel in zip("aeiouAEIOU", letters, strict=True)
+}
+DIRECT = {("[" + key if key in "_^" else key): glyph
+          for key, glyph in SHIFT_DIRECT.items()} | CAPS_DIRECT | VOWELS
+
 LOOKUP = {"š": "sz", "ṣ": "s,", "ṭ": "t,", "ś": "ss"}
 OGSL_CHARS = str.maketrans("₀₁₂₃₄₅₆₇₈₉ₓāēīūâêîûhy", "0123456789xaeiuaeiuḫj")
 BASE = re.compile(r"[a-uwyz,.'0-9x]+(?:v[0-9]+|[-=])?")

@@ -5,8 +5,8 @@
 A RIME input scheme for typing Sumero-Akkadian cuneiform with Latin keys.
 Its schema ID is `enmerkar`; its display name is **𒂗𒈨𒅕𒃸**.
 Use the US **QWERTŊ** layout from [Enmerkar](https://github.com/eggrobin/Enmerkar#layout)
-with a RIME frontend. Type a reading for cuneiform or hold `Shift` for
-transliteration.
+with a RIME frontend. Type readings for cuneiform. Hold `Shift` for a few
+transliteration characters or turn on `Caps Lock` for a longer passage.
 
 The primary table comes from Enmerkar release `𒀭𒄑𒉈𒂵𒈩`.
 The build also uses **OGSL (Oracc Global Sign List)** for additional readings.
@@ -39,24 +39,22 @@ enable `enmerkar`, redeploy and select **𒂗𒈨𒅕𒃸**.
 Back up existing configuration and retain your other schemes.
 See [shared configuration](docs/install/common.md).
 
-## Upgrading from 0.2.0 to 0.3.0 · `𒑱.𒐈.𒑱`
+## Keyboard quick reference
 
-Replace `enmerkar.schema.yaml` and `enmerkar.dict.yaml` together and
-redeploy. **The meaning of `ca` has changed.** It now gives 𒊭 (ša).
-Use `,a` for the previous sign 𒍝 (ṣa).
+Use `enmerkar.schema.yaml` and `enmerkar.dict.yaml` from the same archive.
+After redeployment, select **𒂗𒈨𒅕𒃸** and leave RIME's ASCII mode off.
 
-| Reading | 0.2.0 | 0.3.0 | Sign |
-| --- | --- | --- | --- |
-| `ša` | `fa` | `ca` | 𒊭 |
-| `ṣa` | `ca` | `,a` | 𒍝 |
-| `ṭup` | `xup` | `.up` | 𒁾 |
-| `ŋal₂` | `jal2` | `yal2` | 𒅅 |
-| `ya` → `ja` | `ya` | `ja` | 𒉿 |
-| `ʾa` | `,a` | `'a` | 𒀪 |
-| `emeₓgir₂` | `emevgir2` | `emexgir2` | 𒅨 |
+| Keys | Caps Lock off | Caps Lock on |
+| --- | --- | --- |
+| `du10` | `du₁₀` → `Space` → 𒄭 | `du₁₀` |
+| `Shift+C` | `š` | `Š` |
+| `Shift+6` | `₆` | `^` then `a` → `â` |
+| `Shift+-` | `-` | `_` then `a` → `ā` |
 
-Use `x` for the unknown index ₓ, even inside a reading. In `duxv1`,
-`v1` selects the first variant of duₓ.
+Turn on `Caps Lock` for continuous transliteration. For a lowercase vowel,
+release `Shift` after the mark. For a capital, keep holding it through the
+vowel. Type `_a_A^a^A16` to check for `āĀâÂ₁₆`. Turn `Caps Lock` off again
+for cuneiform.
 
 ## Typing
 
@@ -122,6 +120,8 @@ commits with `Space`.
 | `.up` | ṭup | 𒁾 |
 | `yal2` | ŋal₂ | 𒅅 |
 | `'a` | ʾa | 𒀪 |
+| `ja` | ja | 𒉿 |
+| `emexgir2` | emeₓgir₂ | 𒅨 |
 | `duxv1` | duₓv1 | 𒄸 |
 
 The unindexed reading comes first, followed by numeric indices, then
@@ -152,8 +152,8 @@ zero-width space, or `/v1` for 𒑰. Type `;` for 𒑱 and `;v1` for 𒑲.
 
 ### Literal scholarly characters
 
-With no composition in progress, hold `Shift` and press one key on the
-US keyboard. The character appears immediately.
+With `Caps Lock` off and no composition in progress, hold `Shift` and press a
+US keyboard key to write the corresponding character immediately.
 
 | Keys | Output | Keys | Output |
 | --- | --- | --- | --- |
@@ -168,10 +168,56 @@ Type `carrum` and press `Space` for 𒈗. Hold `Shift` throughout `carrum`
 to write `šarrum` directly. The same gesture with `ku3sig17` produces
 `ku₃sig₁₇`. Release `Shift` to resume cuneiform input.
 
-The old semicolon shortcuts are retired. The Shift layer provides lowercase
-letters and subscripts. Use a separate transliteration keyboard for long
-vowels, circumflexes and uppercase transliteration. On mobile, the keyboard
-must send shifted keys through RIME.
+The semicolon is reserved for cuneiform punctuation. Mobile keyboards
+must pass shifted keys through to RIME.
+
+### Continuous transliteration with Caps Lock
+
+In **𒂗𒈨𒅕𒃸**, leave ASCII mode off and press `Caps Lock`. Letters now
+appear immediately. Hold `Shift` for capitals. Press `Caps Lock`
+again to resume cuneiform input.
+
+| US keys | Caps Lock on | With Shift |
+| --- | --- | --- |
+| `c , . h y o` | `š ṣ ṭ ḫ ŋ ś` | `Š Ṣ Ṭ Ḫ Ŋ Ś` |
+
+Type `carrum` for `šarrum`. Hold `Shift` on the first key for `Šarrum` or
+throughout the word for `ŠARRUM`.
+
+#### Long and circumflex vowels
+
+Type the mark first, then the vowel. On a US keyboard, press `Shift+-`
+for `_` (macron) or `Shift+6` for `^` (circumflex). Release `Shift` before
+the vowel for lowercase, or keep it down for uppercase.
+
+| Key | Long vowel | Long capital | Circumflex | Circumflex capital |
+| --- | --- | --- | --- | --- |
+| `a` | `_a` → ā | `_A` → Ā | `^a` → â | `^A` → Â |
+| `e` | `_e` → ē | `_E` → Ē | `^e` → ê | `^E` → Ê |
+| `i` | `_i` → ī | `_I` → Ī | `^i` → î | `^I` → Î |
+| `o` | `_o` → ō | `_O` → Ō | `^o` → ô | `^O` → Ô |
+| `u` | `_u` → ū | `_U` → Ū | `^u` → û | `^U` → Û |
+
+The mark waits for a vowel. The second key commits one precomposed
+character without a selection or a space. Press `Esc` or `Backspace`
+to cancel the mark, or press `Space` to insert it literally.
+
+Try `b_itum` → bītum, `aw_ilum` → awīlum or `c^u` → šû. A plain hyphen
+in `a-na` stays a hyphen. The unmarked `o` key still gives ś.
+
+#### Subscripts
+
+The number row and the numeric keypad with `Num Lock` on both produce
+subscripts. Type `1234567890` for `₁₂₃₄₅₆₇₈₉₀`. With `Caps Lock` off,
+`Shift+6` still gives ₆ and `Shift+-` still gives a hyphen.
+
+If a cuneiform candidate is highlighted, entering the first letter or
+mark confirms that candidate as `Space` would. To discard the pending
+reading, press `Esc` first.
+
+This layer requires a frontend that reports the Caps Lock state to RIME.
+If `_a` does not produce `ā`, check the keyboard and the installed files
+using the [shared setup guide](docs/install/common.md#check-the-result).
 
 ## Data and generation
 
@@ -184,7 +230,7 @@ The release generator `tools/build_dictionary.py` verifies both source
 revisions and SHA-256 hashes. It maps the original compositions to US
 keys and supplements them from OGSL without overriding existing codes.
 Additional strings with occupied readings receive project variant
-numbers. One dictionary holds both compositions and Shift characters.
+numbers. One dictionary holds both cuneiform and transliteration entries.
 
 ```sh
 python3 -m tools.build_dictionary
@@ -199,7 +245,7 @@ script's behavior and the distinction between the two entry points.
 ## Versions and layout
 
 Versions contain three integers, displayed as cuneiform tags: for example,
-`𒑱.𒁹.𒑱` represents `0.1.0`. Sixty is `𒐕`, without a hyphen or trailing
+`𒑱.𒐉.𒑱` represents `0.4.0`. Sixty is `𒐕`, without a hyphen or trailing
 zero; zero itself is `𒑱`. Integer components are stored in `VERSION.json`,
 so version order does not depend on Unicode lexical sorting.
 See [building and releasing](docs/development/releases.md).

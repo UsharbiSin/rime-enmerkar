@@ -45,6 +45,10 @@ cp -i rime/enmerkar.schema.yaml rime/enmerkar.dict.yaml "$HOME/.config/ibus/rime
 Enable `enmerkar` as in the shared guide, then use IBus Rime's deployment
 command and select the scheme. Do not copy these files into `/usr/share`.
 
+With `Caps Lock` off, `Shift+C` gives š. Turn `Caps Lock` on and try
+`Shift+C` → Š, `_a` → ā, `^a` → â and `16` → ₁₆. Turn it off to resume
+cuneiform. See the [input checks](common.md#check-the-result) for details.
+
 ## Verification scope
 
 The project's integration tests compile the scheme in an isolated user

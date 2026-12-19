@@ -22,7 +22,11 @@ enmerkar.dict.yaml
 Enable `enmerkar` using [Shared setup](common.md#enable-the-scheme), or
 select it in Weasel's scheme settings once available. Choose **Redeploy**
 from Weasel's menu, then select **𒂗𒈨𒅕𒃸** in the scheme switcher.
-Test `en` for **𒂗** and `Shift+C` for **š**.
+Test `en` for **𒂗**.
+
+With `Caps Lock` off, `Shift+C` gives š. Turn `Caps Lock` on and try
+`Shift+C` → Š, `_a` → ā, `^a` → â and `16` → ₁₆. Turn it off to resume
+cuneiform. See the [input checks](common.md#check-the-result) for details.
 
 When editing YAML, retain UTF-8 and actual `.yaml` extensions. Windows
 Explorer may hide extensions, making an accidental `.yaml.txt` difficult

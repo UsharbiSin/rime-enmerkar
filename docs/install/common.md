@@ -43,7 +43,7 @@ switcher and select **𒂗𒈨𒅕𒃸**. Desktop RIME defaults commonly provide
 
 ## Check the result
 
-Type `en` to find **𒂗**. Use these checks after installation or upgrade.
+With `Caps Lock` off, type `en` to find **𒂗**. Use these checks after installation or upgrade.
 
 | Keys | Expected result |
 | --- | --- |
@@ -52,8 +52,21 @@ Type `en` to find **𒂗**. Use these checks after installation or upgrade.
 | `du10`, then `Space` | Both digits stay in `du₁₀` until you commit 𒄭. |
 | Hold `Shift` throughout `carrum` | `šarrum` appears immediately. |
 
-If `ca` still produces 𒍝, check that both YAML files came from the same
-new archive. Replace both even if the extracted files have earlier
+Turn `Caps Lock` on and type `_a_A^a^A16`. Expect `āĀâÂ₁₆`. Use
+`Shift+-` for `_` and `Shift+6` for `^`. Keep `Shift` down through a
+vowel to capitalize it. Turn `Caps Lock` off, type `ca` and press
+`Space` to confirm 𒊭.
+
+If `_a` appears literally or gives the wrong character, keep **𒂗𒈨𒅕𒃸**
+selected and turn off RIME's ASCII mode. Download `manifest.json` from
+the same release as the ZIP. Compare its `version` with the `version`
+fields in both YAML headers. All three should match.
+
+If pressing `Caps Lock` changes the input source, check the system and
+frontend key settings. RIME needs the lock state as well as the key itself.
+
+If the sign for `ca` is wrong, check that both YAML files came from the
+same archive. Replace both even if the extracted files have earlier
 timestamps. Redeploy and select **𒂗𒈨𒅕𒃸** again.
 
 If the scheme is absent, confirm the two filenames, the enabled schema
@@ -64,9 +77,8 @@ scheme; no font files are included here.
 
 ## Update or remove
 
-Back up the old files and your settings. Replace the schema and dictionary
-together and redeploy. You can archive the old `enmerkar_symbols.dict.yaml`
-from 0.2.0 once the new scheme is working. To remove the scheme,
+Back up your settings, replace the schema and dictionary together, then
+redeploy. To remove the scheme,
 remove its entry from your enabled schema list and redeploy; do not delete
 your entire RIME user directory. Keep user-generated data unless you have
 separately decided to remove it.

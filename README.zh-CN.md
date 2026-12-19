@@ -5,7 +5,7 @@
 使用拉丁键位输入苏美尔语、阿卡德语楔形文字的 RIME 输入方案。
 方案标识为 `enmerkar`，方案菜单显示名称为 **𒂗𒈨𒅕𒃸**。
 本方案采用 [Enmerkar 原版](https://github.com/eggrobin/Enmerkar#layout) 的美式 **QWERTŊ** 布局。
-直接输入读音可以查找楔文，按住 `Shift` 可以连续输入学术转写。
+输入读音可以查找楔文。需要少量转写字符时按住 `Shift`，整段转写时打开 `Caps Lock`。
 
 主词表来自 Enmerkar 正式版 `𒀭𒄑𒉈𒂵𒈩`，补充读音来自 **OGSL (Oracc Global Sign List)**。
 
@@ -34,22 +34,21 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 方案，重新部署并选择 **𒂗𒈨𒅕𒃸**。编辑现有配置前先备份，保留其他方案。
 详见 [通用配置](docs/install/common.zh-CN.md)。平台教程及通用配置均提供中文、英文和阿卡德语版本。
 
-## 从 0.2.0 升级到 0.3.0（`𒑱.𒐈.𒑱`）
+## 输入速查
 
-一起替换 `enmerkar.schema.yaml` 和 `enmerkar.dict.yaml`，然后重新部署。
-**`ca` 的对应字形变了。** 现在输入 `ca` 得到 𒊭（ša），原先的 𒍝（ṣa）改用 `,a`。
+使用同一安装包中的 `enmerkar.schema.yaml` 和 `enmerkar.dict.yaml`。
+重新部署后选择 **𒂗𒈨𒅕𒃸**，保持 RIME 西文模式关闭。
 
-| 读音 | 0.2.0 | 0.3.0 | 字形 |
-| --- | --- | --- | --- |
-| `ša` | `fa` | `ca` | 𒊭 |
-| `ṣa` | `ca` | `,a` | 𒍝 |
-| `ṭup` | `xup` | `.up` | 𒁾 |
-| `ŋal₂` | `jal2` | `yal2` | 𒅅 |
-| `ya` → `ja` | `ya` | `ja` | 𒉿 |
-| `ʾa` | `,a` | `'a` | 𒀪 |
-| `emeₓgir₂` | `emevgir2` | `emexgir2` | 𒅨 |
+| 按键 | 关闭 Caps Lock | 打开 Caps Lock |
+| --- | --- | --- |
+| `du10` | `du₁₀` → `Space` → 𒄭 | `du₁₀` |
+| `Shift+C` | `š` | `Š` |
+| `Shift+6` | `₆` | `^` 再按 `a` → `â` |
+| `Shift+-` | `-` | `_` 再按 `a` → `ā` |
 
-读音中间和末尾的未知下标 ₓ 都用 `x` 输入。`duxv1` 中的 `v1` 指定 duₓ 的第一个异体。
+打开 `Caps Lock` 即可连续转写。输入小写元音时，按完前缀就松开 `Shift`。
+输入大写元音时，按住 `Shift` 直到按完元音。试打 `_a_A^a^A16`，应直接得到
+`āĀâÂ₁₆`。关闭 `Caps Lock` 即可继续输入楔文。
 
 ## 输入文字
 
@@ -109,6 +108,8 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 | `.up` | ṭup | 𒁾 |
 | `yal2` | ŋal₂ | 𒅅 |
 | `'a` | ʾa | 𒀪 |
+| `ja` | ja | 𒉿 |
+| `emexgir2` | emeₓgir₂ | 𒅨 |
 | `duxv1` | duₓv1 | 𒄸 |
 
 同一读音先列无下标的字形，再按下标数值升序排列，最后列未知下标 `ₓ`（键入 `x`）。
@@ -136,7 +137,7 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 
 ### 直接输入拉丁学术符号
 
-没有待选编码时，按住 `Shift` 再按美式键盘上的对应键，直接上屏，无需按空格。
+关闭 `Caps Lock`，在没有待选编码时按住 `Shift` 再按美式键盘上的对应键，即可直接上屏。
 
 | 按键 | 输出 | 按键 | 输出 |
 | --- | --- | --- | --- |
@@ -150,9 +151,51 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 输入 `carrum` 后按空格，得到 𒈗。按住 `Shift` 连续输入 `carrum`，直接得到 `šarrum`。
 同样，按住 `Shift` 输入 `ku3sig17` 得到 `ku₃sig₁₇`。松开 `Shift` 就能继续输入楔文。
 
-旧版分号转写快捷码已取消。`Shift` 层提供小写字母和下标。
-长元音、带抑扬符的元音和大写转写字母可通过其他转写键盘输入。
-手机键盘需能将带 `Shift` 的按键交给 RIME 处理。
+分号用于楔文标点。手机键盘需能将带 `Shift` 的按键交给 RIME 处理。
+
+### 打开 Caps Lock 连续转写
+
+在 **𒂗𒈨𒅕𒃸** 方案中保持 RIME 西文模式关闭，按一次 `Caps Lock`。
+此时普通字母直接上屏，按住 `Shift` 输入大写。再按一次 `Caps Lock` 即可恢复楔文输入。
+
+| 美式键盘键位 | 打开 Caps Lock 后 | 同时按住 Shift |
+| --- | --- | --- |
+| `c , . h y o` | `š ṣ ṭ ḫ ŋ ś` | `Š Ṣ Ṭ Ḫ Ŋ Ś` |
+
+输入 `carrum` 得到 `šarrum`。只在第一个字母上按住 `Shift` 得到 `Šarrum`，
+全程按住则得到 `ŠARRUM`。
+
+#### 长元音和抑扬元音
+
+**先按音标，再按元音。** 美式键盘用 `Shift+-` 输入长音前缀 `_`，
+用 `Shift+6` 输入抑扬音前缀 `^`。输入小写时，在按元音前松开 `Shift`。
+输入大写时，可以一直按住 `Shift`。
+
+| 元音键 | 小写长元音 | 大写长元音 | 小写抑扬元音 | 大写抑扬元音 |
+| --- | --- | --- | --- | --- |
+| `a` | `_a` → ā | `_A` → Ā | `^a` → â | `^A` → Â |
+| `e` | `_e` → ē | `_E` → Ē | `^e` → ê | `^E` → Ê |
+| `i` | `_i` → ī | `_I` → Ī | `^i` → î | `^I` → Î |
+| `o` | `_o` → ō | `_O` → Ō | `^o` → ô | `^O` → Ô |
+| `u` | `_u` → ū | `_U` → Ū | `^u` → û | `^U` → Û |
+
+前缀会暂时显示在输入区。按下元音后，单个预组合字符直接上屏，无需选字或按空格。
+按 `Esc` 或退格取消前缀，按空格可单独输入前缀本身。
+
+例如 `b_itum` → bītum、`aw_ilum` → awīlum、`c^u` → šû。
+`a-na` 中的连字符 `-` 照常输入，单按 `o` 仍得到 ś。
+
+#### 下标
+
+主键盘数字行和打开 `Num Lock` 的小键盘都能直接输入下标。
+按 `1234567890` 得到 `₁₂₃₄₅₆₇₈₉₀`。关闭 `Caps Lock` 后，
+`Shift+6` 仍输出 ₆，`Shift+-` 仍输出连字符。
+
+如果已有高亮的楔文候选，第一个字母或音标前缀会先按空格的规则确认该候选。
+如需放弃尚未提交的读音，请先按 `Esc`。
+
+这一功能要求客户端把 `Caps Lock` 状态传给 RIME。若 `_a` 没有输出 `ā`，
+请按[通用配置中的检查步骤](docs/install/common.zh-CN.md#检查安装结果)核对键盘和安装文件。
 
 ## 数据与生成程序
 
@@ -176,7 +219,7 @@ python3 -m unittest discover -s tests -v
 
 ## 版本与文件
 
-版本按三个整数递增，对外使用楔文标签，例如 `𒑱.𒁹.𒑱` 对应 `0.1.0`。
+版本按三个整数递增，对外使用楔文标签，例如 `𒑱.𒐉.𒑱` 对应 `0.4.0`。
 `60` 写作 `𒐕`，不添加连字符或尾部零；数值零使用 `𒑱`。
 内部以 `VERSION.json` 保存整数，避免按 Unicode 字符顺序比较版本。
 详见 [构建与发布](docs/development/releases.md)。

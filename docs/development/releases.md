@@ -5,13 +5,28 @@
 ## Version source
 
 `VERSION.json` contains `major`, `minor` and `patch` as nonnegative integers.
-The displayed tag uses cuneiform numerals separated by dots. The formatter
-uses absolute-value numeral groups rather than ambiguous positional padding:
+Choose the version by comparing the proposed release with the last
+published one. The build tools encode the three numbers in `VERSION.json`
+and check their consistency. They do not choose which number to increment.
+
+In `X.Y.Z`, `X` is the major component, `Y` the minor component and `Z` the
+patch component. The project is in initial development, so `X` remains zero.
+A new input mode advances the minor component and resets the patch to zero.
+A compatible fix alone advances the patch component. For example, a fix
+to `0.4.0` (`𒑱.𒐉.𒑱`) would give `0.4.1` (`𒑱.𒐉.𒁹`).
+
+### Cuneiform version tags
+
+The public tag joins three cuneiform numerals with dots. Each numeral
+uses absolute-value groups, so no positional padding is needed.
 
 | Integer | Written form |
 | --- | --- |
 | 0 | 𒑱 |
 | 1 | 𒁹 |
+| 2 | 𒈫 |
+| 3 | 𒐈 |
+| 4 | 𒐉 |
 | 10 | 𒌋 |
 | 60 | 𒐕 |
 | 61 | 𒐕𒁹 |
