@@ -35,8 +35,13 @@
 𒇻𒌑𒌓𒊭𒁾𒌍𒋗𒁴𒄿𒈾𒉺𒀭𒌓𒊭𒁾𒈠𒄴𒊒𒁴𒊭𒆠𒅔,𒈫𒁾𒅖𒋼𒉌𒅖𒋗𒆪𒌦𒈠`Redeploy`𒂊𒁍𒍑.𒉿𒅈𒆠𒋗`ca`𒋗𒌅𒌨𒈠𒊭𒇷𒆠.`,a`𒋗<br>
 𒌅𒌨𒈠𒍝𒇷𒆠.
 
-`du10`𒋗𒌅𒌨𒈠`du₁₀`𒀀𒈬𒌨.`Space`𒇻𒁍𒌓𒈠𒄭𒇷𒆠.`Shift`𒍝𒁀𒀜𒈠`carrum`𒋗𒌅𒌨.`šarrum`𒋫𒈠<br>
-𒅈.𒁾𒊭`enmerkar_symbols.dict.yaml`𒊭`0.2.0`𒀀𒈾𒈾𒍝𒊑𒅎𒄿𒈾𒁉𒁴𒊭𒉌𒅎𒋗𒆪𒌦.
+`Caps Lock`𒆷𒊭𒆠𒅔.`du10`𒋗𒌅𒌨𒈠`du₁₀`𒀀𒈬𒌨.`Space`𒇻𒁍𒌓𒈠𒄭𒇷𒆠.`Shift`𒍝𒁀𒀜𒈠<br>
+`carrum`𒋗𒌅𒌨.`šarrum`𒋫𒈠𒅈.
+
+`Caps Lock`𒇻𒁍𒌓.`_a_A^a^A16`𒋗𒌅𒌨𒈠`āĀâÂ₁₆`𒀀𒈬𒌨.`Caps Lock`𒊭𒉌𒅖𒇻𒁍𒌓𒈠𒀀𒈾𒊭𒁕𒅈𒀉𒋫<br>
+𒁴𒊭𒁾𒌅𒌨.
+
+𒁾𒊭`enmerkar_symbols.dict.yaml`𒊭`0.2.0`𒀀𒈾𒈾𒍝𒊑𒅎𒄿𒈾𒁉𒁴𒊭𒉌𒅎𒋗𒆪𒌦.
 
 𒄿𒈾`README.md`𒀀𒉿𒌈𒈠𒄴𒊏𒌈𒄿𒈾𒇷𒊭𒀭𒀀𒀝𒅗𒁲𒅎𒊭𒀜𒊏𒀀;𒄿𒈾`README.en.md`𒄿𒈾𒇷𒊭𒀭`English`𒅇𒄿𒈾<br>
 `README.zh-CN.md`𒄿𒈾𒇷𒊭𒀭`Chinese`𒊭𒀜𒊏𒀀.𒁀𒊒𒌝𒊭𒅆𒅁𒊑𒅎𒊭𒄿𒈾𒇷𒅁𒁉`RIME`𒅋𒆷𒆪𒄿𒈾𒁍𒄴𒁀𒊑𒅎𒊭𒅆<br>

@@ -173,23 +173,47 @@ must pass shifted keys through to RIME.
 
 ### Continuous transliteration with Caps Lock
 
-In **𒂗𒈨𒅕𒃸**, leave ASCII mode off and press `Caps Lock`. Each key now
-writes a character immediately. Hold `Shift` for capitals. Press `Caps Lock`
+In **𒂗𒈨𒅕𒃸**, leave ASCII mode off and press `Caps Lock`. Letters now
+appear immediately. Hold `Shift` for capitals. Press `Caps Lock`
 again to resume cuneiform input.
 
 | US keys | Caps Lock on | With Shift |
 | --- | --- | --- |
 | `c , . h y o` | `š ṣ ṭ ḫ ŋ ś` | `Š Ṣ Ṭ Ḫ Ŋ Ś` |
-| `1 2 3 4 5` | `ā ē ī ō ū` | `Ā Ē Ī Ō Ū` |
-| `6 7 8 9 0` | `â ê î ô û` | `Â Ê Î Ô Û` |
 
 Type `carrum` for `šarrum`. Hold `Shift` on the first key for `Šarrum` or
-throughout the word for `ŠARRUM`. The top-row vowel keys are an extension
-of this RIME port. With `Num Lock` on, keypad digits write subscripts.
+throughout the word for `ŠARRUM`.
 
-If a candidate is highlighted, the first letter or vowel key confirms it
-as `Space` would, then writes the new character. To discard a pending
-reading, press `Esc` before typing.
+#### Long and circumflex vowels
+
+Type the mark first, then the vowel. On a US keyboard, press `Shift+-`
+for `_` (macron) or `Shift+6` for `^` (circumflex). Release `Shift` before
+the vowel for lowercase, or keep it down for uppercase.
+
+| Key | Long vowel | Long capital | Circumflex | Circumflex capital |
+| --- | --- | --- | --- | --- |
+| `a` | `_a` → ā | `_A` → Ā | `^a` → â | `^A` → Â |
+| `e` | `_e` → ē | `_E` → Ē | `^e` → ê | `^E` → Ê |
+| `i` | `_i` → ī | `_I` → Ī | `^i` → î | `^I` → Î |
+| `o` | `_o` → ō | `_O` → Ō | `^o` → ô | `^O` → Ô |
+| `u` | `_u` → ū | `_U` → Ū | `^u` → û | `^U` → Û |
+
+The mark waits for a vowel. The second key commits one precomposed
+character without a selection or a space. Press `Esc` or `Backspace`
+to cancel the mark, or press `Space` to insert it literally.
+
+Try `b_itum` → bītum, `aw_ilum` → awīlum or `c^u` → šû. A plain hyphen
+in `a-na` stays a hyphen. The unmarked `o` key still gives ś.
+
+#### Subscripts
+
+The number row and the numeric keypad with `Num Lock` on both produce
+subscripts. Type `1234567890` for `₁₂₃₄₅₆₇₈₉₀`. With `Caps Lock` off,
+`Shift+6` still gives ₆ and `Shift+-` still gives a hyphen.
+
+If a cuneiform candidate is highlighted, entering the first letter or
+mark confirms that candidate as `Space` would. To discard the pending
+reading, press `Esc` first.
 
 This layer requires a frontend that reports the Caps Lock state to RIME.
 The 0.3.0 archive predates it. Install both files from the same newer
