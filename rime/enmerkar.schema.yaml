@@ -66,8 +66,11 @@ translator:
   always_show_comments: true
 
   preedit_format: &reading
-    - xform/([a-z,;0-9])v$/$1ₓ/
+    # 𒀉𒋫𒀜𒈬𒊭𒍣𒀉𒋫𒁴𒆠𒈠𒊭𒀜𒊏𒌑𒀫.
+    - 'xform/\b(non?|noneo?|noneove?|noneover[a-z]*)\b/\U$1/'
+    - xform/(?<=[a-z,;0-9])v/ₓ/
     - xlit/hcxfj,o0123456789/ḫṣṭšŋʾś₀₁₂₃₄₅₆₇₈₉/
+    - 'xform/\b(NO[A-Z]*)\b/\L$1/'
   comment_format: *reading
 
 # 𒈬𒂵𒄠𒊏𒄠𒀉𒋾𒈪𒈾𒋾𒋗𒄿𒈾𒁾𒀀𒈬𒌨.
