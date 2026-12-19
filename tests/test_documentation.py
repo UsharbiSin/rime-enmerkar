@@ -115,3 +115,21 @@ class DocumentationTests(unittest.TestCase):
                                      (".up", "t,up", "𒁾"), ("oa", "ssa", "𒊓")):
                 with self.subTest(name=name, key=key):
                     self.assertIn(f"| `{key}` | `{alias}` | {sign} |", text)
+
+    def test_upgrade_examples_match_the_installed_dictionary(self):
+        rows = (ROOT / "rime/enmerkar.dict.yaml").read_text(encoding="utf-8")
+        first = {}
+        for row in rows.split("...\n", 1)[1].splitlines():
+            glyph, code, _ = row.split("\t")
+            first.setdefault(code, glyph)
+        for name in READMES:
+            text = (ROOT / name).read_text(encoding="utf-8")
+            with self.subTest(name=name):
+                self.assertIn("`𒑱.𒐈.𒑱`", text)
+                self.assertIn("| 0.2.0 | 0.3.0 |", text)
+                for old, new in (("fa", "ca"), ("ca", ",a"), ("xup", ".up"),
+                                 ("jal2", "yal2"), ("ya", "ja"), (",a", "'a"),
+                                 ("emevgir2", "emexgir2")):
+                    self.assertIn(f"| `{old}` | `{new}` | {first[new]} |", text)
+                for sample in ("carrum", "šarrum", "ku3sig17", "ku₃sig₁₇"):
+                    self.assertIn(f"`{sample}`", text)

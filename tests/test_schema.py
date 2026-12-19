@@ -74,6 +74,12 @@ class SchemaTests(unittest.TestCase):
             with self.subTest(code=code):
                 self.assert_commit(code, sign)
 
+    def test_continuous_shift_examples(self):
+        self.assert_commit("carrum ", "𒈗")
+        self.assert_commit("CARRUM", "šarrum")
+        self.assert_commit("KU#SIG!&", "ku₃sig₁₇")
+        self.assert_commit("CARRUMca ", "šarrum𒊭")
+
     def test_semicolon_is_cuneiform_punctuation(self):
         self.assertEqual(self.probe(";")["PREEDIT"], [":"])
         self.assert_commit("; ", "𒑱")
