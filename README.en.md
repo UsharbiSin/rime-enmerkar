@@ -5,8 +5,8 @@
 A RIME input scheme for typing Sumero-Akkadian cuneiform with Latin keys.
 Its schema ID is `enmerkar`; its display name is **𒂗𒈨𒅕𒃸**.
 Use the US **QWERTŊ** layout from [Enmerkar](https://github.com/eggrobin/Enmerkar#layout)
-with a RIME frontend. Type a reading for cuneiform or hold `Shift` for
-transliteration.
+with a RIME frontend. Type readings for cuneiform. Hold `Shift` for a few
+transliteration characters or turn on `Caps Lock` for a longer passage.
 
 The primary table comes from Enmerkar release `𒀭𒄑𒉈𒂵𒈩`.
 The build also uses **OGSL (Oracc Global Sign List)** for additional readings.
@@ -39,11 +39,28 @@ enable `enmerkar`, redeploy and select **𒂗𒈨𒅕𒃸**.
 Back up existing configuration and retain your other schemes.
 See [shared configuration](docs/install/common.md).
 
-## Upgrading from 0.2.0 to 0.3.0 · `𒑱.𒐈.𒑱`
+## Upgrading from 0.3.0 to 0.4.0 · `𒑱.𒐉.𒑱`
 
-Replace `enmerkar.schema.yaml` and `enmerkar.dict.yaml` together and
-redeploy. **The meaning of `ca` has changed.** It now gives 𒊭 (ša).
-Use `,a` for the previous sign 𒍝 (ṣa).
+Replace `enmerkar.schema.yaml` and `enmerkar.dict.yaml` from the same
+archive, then redeploy. Keep the existing `enmerkar` entry. Select
+**𒂗𒈨𒅕𒃸** and leave RIME's ASCII mode off.
+
+| Keys | Caps Lock off | Caps Lock on |
+| --- | --- | --- |
+| `du10` | `du₁₀` → `Space` → 𒄭 | `du₁₀` |
+| `Shift+C` | `š` | `Š` |
+| `Shift+6` | `₆` | `^` then `a` → `â` |
+| `Shift+-` | `-` | `_` then `a` → `ā` |
+
+Turn on `Caps Lock` for continuous transliteration. For a lowercase vowel,
+release `Shift` after the mark. For a capital, keep holding it through the
+vowel. Type `_a_A^a^A16` to check for `āĀâÂ₁₆`. Turn `Caps Lock` off again
+for cuneiform. The readings and their candidate order are unchanged.
+
+### Earlier key changes from 0.2.0 to 0.3.0 · `𒑱.𒐈.𒑱`
+
+If you last used 0.2.0, note the change to `ca`. Since 0.3.0 it gives
+𒊭 (ša). Use `,a` for the previous sign 𒍝 (ṣa).
 
 | Reading | 0.2.0 | 0.3.0 | Sign |
 | --- | --- | --- | --- |
@@ -216,8 +233,8 @@ mark confirms that candidate as `Space` would. To discard the pending
 reading, press `Esc` first.
 
 This layer requires a frontend that reports the Caps Lock state to RIME.
-The 0.3.0 archive predates it. Install both files from the same newer
-revision and redeploy.
+If `_a` does not produce `ā`, check the keyboard and the installed files
+using the [shared setup guide](docs/install/common.md#check-the-result).
 
 ## Data and generation
 
@@ -230,7 +247,7 @@ The release generator `tools/build_dictionary.py` verifies both source
 revisions and SHA-256 hashes. It maps the original compositions to US
 keys and supplements them from OGSL without overriding existing codes.
 Additional strings with occupied readings receive project variant
-numbers. One dictionary holds both compositions and Shift characters.
+numbers. One dictionary holds both cuneiform and transliteration entries.
 
 ```sh
 python3 -m tools.build_dictionary
