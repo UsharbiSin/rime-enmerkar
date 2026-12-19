@@ -34,9 +34,15 @@ SHIFT_DIRECT = {key: letter.translate(SUBSCRIPTS)
 CAPS_DIRECT = {"[" + key: letter.upper()
                for key, letter in zip(SHIFTED_US, QWERTY, strict=True)
                if key.isalpha() or key in "<>"}
-CAPS_DIRECT.update({"[" + key: letter for key, letter in
-                    zip("1234567890!@#$%^&*()", "āēīōūâêîôûĀĒĪŌŪÂÊÎÔÛ", strict=True)})
-DIRECT = SHIFT_DIRECT | CAPS_DIRECT
+
+# 𒄿𒈾𒉺𒀭𒄿𒀉𒁴`_`𒇻𒌑`^`𒋗𒆪𒌦.
+VOWELS = {
+    marker + key: vowel
+    for marker, letters in (("_", "āēīōūĀĒĪŌŪ"), ("^", "âêîôûÂÊÎÔÛ"))
+    for key, vowel in zip("aeiouAEIOU", letters, strict=True)
+}
+DIRECT = {("[" + key if key in "_^" else key): glyph
+          for key, glyph in SHIFT_DIRECT.items()} | CAPS_DIRECT | VOWELS
 
 LOOKUP = {"š": "sz", "ṣ": "s,", "ṭ": "t,", "ś": "ss"}
 OGSL_CHARS = str.maketrans("₀₁₂₃₄₅₆₇₈₉ₓāēīūâêîûhy", "0123456789xaeiuaeiuḫj")

@@ -57,7 +57,7 @@ recognizer:
            v)=
       )$
     number: "^[x0-9/`][a-z0-9,/.']*$"
-    symbols: "^\\[[A-Z<>0-9!@#$%^&*()]?$|^;(?:v1?)?$|^[A-Z<>\"!@#$%^&*()~_{}|:?]$"
+    symbols: "^[_^][aeiouAEIOU]?$|^\\[[A-Z<>_^]?$|^;(?:v1?)?$|^[A-Z<>\"!@#$%&*()~{}|:?]$"
 
 speller:
   alphabet: "[abcdefghijklmnopqrstuvwxyz0123456789,.';`/ABCDEFGHIJKLMNOPQRSTUVWXYZ<>\"!@#$%^&*()~_{}|:?"
@@ -66,7 +66,7 @@ speller:
     - "derive/^([a-uwyz,.']+)(?:[0-9]+|x)?(?:v[0-9]+)?$/$1/"
     - "derive/^([a-uwyz,.']+)[0-9x]+([a-uwyz,.']+)[0-9x]*([a-uwyz,.']*)[0-9x]*$/$1$2$3/"
   auto_select: true
-  auto_select_pattern: "^\\[[A-Z<>0-9!@#$%^&*()]$|^[A-Z<>\"!@#$%^&*()~_{}|:?]$"
+  auto_select_pattern: "^[_^][aeiouAEIOU]$|^\\[[A-Z<>_^]$|^[A-Z<>\"!@#$%&*()~{}|:?]$"
 
 translator:
   dictionary: enmerkar
@@ -144,6 +144,70 @@ key_binder:
     # 𒆷𒄠𒊭𒁕𒅈𒄿𒀉𒁴𒌍𒊺𒁴𒄿𒀉𒌓𒈠𒄴𒊑𒌓𒇷𒆠.
     # `[`𒄿𒈾𒇷𒅁𒁉𒅆𒅁𒊑𒅎𒈠𒊭𒆠𒅔.
     - { when: always, accept: bracketleft, send: braceleft }
+    - { when: always, accept: asciicircum, send_sequence: "[^" }
+    - { when: always, accept: Shift+asciicircum, send_sequence: "[^" }
+    - { when: always, accept: Shift+6, send_sequence: "[^" }
+    - { when: always, accept: underscore, send_sequence: "[_" }
+    - { when: always, accept: Shift+underscore, send_sequence: "[_" }
+    - { when: always, accept: Shift+minus, send_sequence: "[_" }
+    # 𒄿𒈾𒉺𒀭𒄿𒀉𒁴`_`𒇻𒌑`^`𒋗𒆪𒌦.
+    - { when: always, accept: Lock+underscore, send_sequence: "{space}_" }
+    - { when: always, accept: Lock+asciicircum, send_sequence: "{space}^" }
+    - { when: always, accept: Lock+Shift+minus, send_sequence: "{space}_" }
+    - { when: always, accept: Lock+Shift+underscore, send_sequence: "{space}_" }
+    - { when: always, accept: Lock+Shift+6, send_sequence: "{space}^" }
+    - { when: always, accept: Lock+Shift+asciicircum, send_sequence: "{space}^" }
+    - { when: composing, accept: Lock+Escape, send: Escape }
+    - { when: composing, accept: Lock+BackSpace, send: BackSpace }
+    - { when: composing, accept: Lock+space, send: space }
+    - { when: composing, accept: Lock+Return, send: space }
+    - { when: composing, accept: Lock+Shift+Escape, send: Escape }
+    - { when: composing, accept: Lock+Shift+BackSpace, send: BackSpace }
+    - { when: has_menu, accept: Lock+Caps_Lock, send: Caps_Lock }
+    - { when: composing, accept: Lock+Caps_Lock, send: Escape }
+    - { when: has_menu, accept: Caps_Lock, send: Caps_Lock }
+    - { when: composing, accept: Caps_Lock, send: Escape }
+    # 𒋳𒈠𒋛𒀉𒊒𒌝𒉿𒌅𒌑,𒄿𒀉𒌓𒈠𒄴𒊑𒌓𒇷𒆠.
+    - { when: has_menu, accept: Lock+a, send_sequence: "{space}A" }
+    - { when: composing, accept: Lock+a, send: a }
+    - { when: has_menu, accept: Lock+Shift+a, send_sequence: "{space}[A" }
+    - { when: composing, accept: Lock+Shift+a, send: A }
+    - { when: has_menu, accept: Lock+A, send_sequence: "{space}A" }
+    - { when: composing, accept: Lock+A, send: a }
+    - { when: has_menu, accept: Lock+Shift+A, send_sequence: "{space}[A" }
+    - { when: composing, accept: Lock+Shift+A, send: A }
+    - { when: has_menu, accept: Lock+e, send_sequence: "{space}E" }
+    - { when: composing, accept: Lock+e, send: e }
+    - { when: has_menu, accept: Lock+Shift+e, send_sequence: "{space}[E" }
+    - { when: composing, accept: Lock+Shift+e, send: E }
+    - { when: has_menu, accept: Lock+E, send_sequence: "{space}E" }
+    - { when: composing, accept: Lock+E, send: e }
+    - { when: has_menu, accept: Lock+Shift+E, send_sequence: "{space}[E" }
+    - { when: composing, accept: Lock+Shift+E, send: E }
+    - { when: has_menu, accept: Lock+i, send_sequence: "{space}I" }
+    - { when: composing, accept: Lock+i, send: i }
+    - { when: has_menu, accept: Lock+Shift+i, send_sequence: "{space}[I" }
+    - { when: composing, accept: Lock+Shift+i, send: I }
+    - { when: has_menu, accept: Lock+I, send_sequence: "{space}I" }
+    - { when: composing, accept: Lock+I, send: i }
+    - { when: has_menu, accept: Lock+Shift+I, send_sequence: "{space}[I" }
+    - { when: composing, accept: Lock+Shift+I, send: I }
+    - { when: has_menu, accept: Lock+o, send_sequence: "{space}O" }
+    - { when: composing, accept: Lock+o, send: o }
+    - { when: has_menu, accept: Lock+Shift+o, send_sequence: "{space}[O" }
+    - { when: composing, accept: Lock+Shift+o, send: O }
+    - { when: has_menu, accept: Lock+O, send_sequence: "{space}O" }
+    - { when: composing, accept: Lock+O, send: o }
+    - { when: has_menu, accept: Lock+Shift+O, send_sequence: "{space}[O" }
+    - { when: composing, accept: Lock+Shift+O, send: O }
+    - { when: has_menu, accept: Lock+u, send_sequence: "{space}U" }
+    - { when: composing, accept: Lock+u, send: u }
+    - { when: has_menu, accept: Lock+Shift+u, send_sequence: "{space}[U" }
+    - { when: composing, accept: Lock+Shift+u, send: U }
+    - { when: has_menu, accept: Lock+U, send_sequence: "{space}U" }
+    - { when: composing, accept: Lock+U, send: u }
+    - { when: has_menu, accept: Lock+Shift+U, send_sequence: "{space}[U" }
+    - { when: composing, accept: Lock+Shift+U, send: U }
     - { when: always, accept: Lock+a, send_sequence: "{space}A" }
     - { when: always, accept: Lock+A, send_sequence: "{space}A" }
     - { when: always, accept: Lock+Shift+a, send_sequence: "{space}[A" }
@@ -254,44 +318,43 @@ key_binder:
     - { when: always, accept: Lock+period, send_sequence: "{space}>" }
     - { when: always, accept: Lock+Shift+period, send_sequence: "{space}[>" }
     - { when: always, accept: Lock+Shift+greater, send_sequence: "{space}[>" }
-    # `1–5`→`āēīōū`·`6–0`→`âêîôû`
-    - { when: always, accept: Lock+1, send_sequence: "{space}[1" }
-    - { when: always, accept: Lock+Shift+1, send_sequence: "{space}[!" }
-    - { when: always, accept: Lock+Shift+exclam, send_sequence: "{space}[!" }
-    - { when: always, accept: Lock+2, send_sequence: "{space}[2" }
-    - { when: always, accept: Lock+Shift+2, send_sequence: "{space}[@" }
-    - { when: always, accept: Lock+Shift+at, send_sequence: "{space}[@" }
-    - { when: always, accept: Lock+3, send_sequence: "{space}[3" }
-    - { when: always, accept: Lock+Shift+3, send_sequence: "{space}[#" }
-    - { when: always, accept: Lock+Shift+numbersign, send_sequence: "{space}[#" }
-    - { when: always, accept: Lock+4, send_sequence: "{space}[4" }
-    - { when: always, accept: Lock+Shift+4, send_sequence: "{space}[$" }
-    - { when: always, accept: Lock+Shift+dollar, send_sequence: "{space}[$" }
-    - { when: always, accept: Lock+5, send_sequence: "{space}[5" }
-    - { when: always, accept: Lock+Shift+5, send_sequence: "{space}[%" }
-    - { when: always, accept: Lock+Shift+percent, send_sequence: "{space}[%" }
-    - { when: always, accept: Lock+6, send_sequence: "{space}[6" }
-    - { when: always, accept: Lock+Shift+6, send_sequence: "{space}[^" }
-    - { when: always, accept: Lock+Shift+asciicircum, send_sequence: "{space}[^" }
-    - { when: always, accept: Lock+7, send_sequence: "{space}[7" }
-    - { when: always, accept: Lock+Shift+7, send_sequence: "{space}[&" }
-    - { when: always, accept: Lock+Shift+ampersand, send_sequence: "{space}[&" }
-    - { when: always, accept: Lock+8, send_sequence: "{space}[8" }
-    - { when: always, accept: Lock+Shift+8, send_sequence: "{space}[*" }
-    - { when: always, accept: Lock+Shift+asterisk, send_sequence: "{space}[*" }
-    - { when: always, accept: Lock+9, send_sequence: "{space}[9" }
-    - { when: always, accept: Lock+Shift+9, send_sequence: "{space}[(" }
-    - { when: always, accept: Lock+Shift+parenleft, send_sequence: "{space}[(" }
-    - { when: always, accept: Lock+0, send_sequence: "{space}[0" }
-    - { when: always, accept: Lock+Shift+0, send_sequence: "{space}[)" }
-    - { when: always, accept: Lock+Shift+parenright, send_sequence: "{space}[)" }
+    # 𒀉𒋫𒀜𒈪𒈾𒁴𒊭𒊑𒅆𒅎𒅇𒊭𒀀𒄭𒅎𒈪𒀉𒄩𒊏.
+    - { when: always, accept: Lock+1, send_sequence: "{space}!" }
+    - { when: always, accept: Lock+Shift+1, send_sequence: "{space}!" }
+    - { when: always, accept: Lock+Shift+exclam, send_sequence: "{space}!" }
+    - { when: always, accept: Lock+2, send_sequence: "{space}@" }
+    - { when: always, accept: Lock+Shift+2, send_sequence: "{space}@" }
+    - { when: always, accept: Lock+Shift+at, send_sequence: "{space}@" }
+    - { when: always, accept: Lock+3, send_sequence: "{space}#" }
+    - { when: always, accept: Lock+Shift+3, send_sequence: "{space}#" }
+    - { when: always, accept: Lock+Shift+numbersign, send_sequence: "{space}#" }
+    - { when: always, accept: Lock+4, send_sequence: "{space}$" }
+    - { when: always, accept: Lock+Shift+4, send_sequence: "{space}$" }
+    - { when: always, accept: Lock+Shift+dollar, send_sequence: "{space}$" }
+    - { when: always, accept: Lock+5, send_sequence: "{space}%" }
+    - { when: always, accept: Lock+Shift+5, send_sequence: "{space}%" }
+    - { when: always, accept: Lock+Shift+percent, send_sequence: "{space}%" }
+    - { when: always, accept: Lock+6, send_sequence: "{space}[^" }
+    - { when: always, accept: Lock+7, send_sequence: "{space}&" }
+    - { when: always, accept: Lock+Shift+7, send_sequence: "{space}&" }
+    - { when: always, accept: Lock+Shift+ampersand, send_sequence: "{space}&" }
+    - { when: always, accept: Lock+8, send_sequence: "{space}*" }
+    - { when: always, accept: Lock+Shift+8, send_sequence: "{space}*" }
+    - { when: always, accept: Lock+Shift+asterisk, send_sequence: "{space}*" }
+    - { when: always, accept: Lock+9, send_sequence: "{space}(" }
+    - { when: always, accept: Lock+Shift+9, send_sequence: "{space}(" }
+    - { when: always, accept: Lock+Shift+parenleft, send_sequence: "{space}(" }
+    - { when: always, accept: Lock+0, send_sequence: "{space})" }
+    - { when: always, accept: Lock+Shift+0, send_sequence: "{space})" }
+    - { when: always, accept: Lock+Shift+parenright, send_sequence: "{space})" }
+
     - { when: always, accept: Lock+KP_0, send_sequence: "{space})" }
     - { when: always, accept: Lock+KP_1, send_sequence: "{space}!" }
     - { when: always, accept: Lock+KP_2, send_sequence: "{space}@" }
     - { when: always, accept: Lock+KP_3, send_sequence: "{space}#" }
     - { when: always, accept: Lock+KP_4, send_sequence: "{space}$" }
     - { when: always, accept: Lock+KP_5, send_sequence: "{space}%" }
-    - { when: always, accept: Lock+KP_6, send_sequence: "{space}^" }
+    - { when: always, accept: Lock+KP_6, send_sequence: "{space}[^" }
     - { when: always, accept: Lock+KP_7, send_sequence: "{space}&" }
     - { when: always, accept: Lock+KP_8, send_sequence: "{space}*" }
     - { when: always, accept: Lock+KP_9, send_sequence: "{space}(" }
