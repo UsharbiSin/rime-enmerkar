@@ -1,13 +1,20 @@
 {
-  "dictionary_sha256": "c2fa8eaefd4794e7915b81f8806dd31e497a2d746888c76910bd250c64ac636b",
+  "dictionary_sha256": "f40d97eb52781b0fc7706be2a22c77aa41b0677dcb731111df2c30e3844b5948",
+  "direct_characters": 46,
   "encoded_sign_records": 1913,
-  "entries": 9027,
+  "enmerkar_aliases": 0,
+  "enmerkar_compositions": 15574,
+  "enmerkar_sha256": "22eef2f24d517a6ce7587bb7f78320fcb9aa4d6d133f5d6e0cfa6f060fd48c26",
+  "entries": 16238,
+  "layout_sha256": "ea67cf232ab125ad36db0bae9deaf1a4695320ecd14045ffb3717657792234ab",
+  "ogsl_extra_variants": 61,
+  "ogsl_supplement_pairs": 599,
   "project_numeric_aliases": 4,
   "sign_records": 2389,
-  "skipped_empty_readings": 11,
+  "skipped_empty_or_unsupported_readings": 196,
   "skipped_unencoded_or_invalid_signs": 476,
-  "source_reading_pairs": 9023,
+  "source_reading_pairs": 8840,
   "source_sha256": "c37ef5fd9c9c3f7275e6c741d13bfc79f99f39703e716b0a97fef1859fc7a463",
-  "unique_codes": 8453,
-  "unique_sign_strings": 1848
+  "unique_codes": 16213,
+  "unique_sign_strings": 2924
 }
