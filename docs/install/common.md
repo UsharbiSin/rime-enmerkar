@@ -7,13 +7,12 @@
 
 ## Files
 
-Install these three UTF-8 files together in the frontend's **user data
+Install these two UTF-8 files together in the frontend's **user data
 directory**, not its installation directory or compiled `build/` directory:
 
 ```text
 enmerkar.schema.yaml
 enmerkar.dict.yaml
-enmerkar_symbols.dict.yaml
 ```
 
 The release ZIP contains these files at its root. A source-code download
@@ -42,10 +41,10 @@ switcher and select **𒂗𒈨𒅕𒃸**. Desktop RIME defaults commonly provide
 
 ## Check the result
 
-Type `en` and find **𒂗** among the candidates. Type `fa` and find **𒊭**.
-Type `;f` for the literal character **š**, and `;0` for **₀**.
+Type `en` and find **𒂗** among the candidates. Type `ca` and find **𒊭**.
+Type `Shift+C` for the literal character **š**, and `Shift+0` for **₀**.
 
-If the scheme is absent, confirm the three filenames, the enabled schema
+If the scheme is absent, confirm the two filenames, the enabled schema
 ID `enmerkar`, valid YAML indentation and a successful deployment. If signs
 appear as boxes, test font coverage in both the candidate window and the
 target application. Installing a font is separate from installing a RIME
@@ -53,8 +52,9 @@ scheme; no font files are included here.
 
 ## Update or remove
 
-Back up the existing three files and relevant custom configuration before
-replacing them with another release, then redeploy. To remove the scheme,
+Back up the old files and your settings. Replace the schema and dictionary
+together and redeploy. You can archive the old `enmerkar_symbols.dict.yaml`
+from 0.2.0 once the new scheme is working. To remove the scheme,
 remove its entry from your enabled schema list and redeploy; do not delete
 your entire RIME user directory. Keep user-generated data unless you have
 separately decided to remove it.

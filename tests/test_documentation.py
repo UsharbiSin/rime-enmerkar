@@ -84,11 +84,26 @@ class DocumentationTests(unittest.TestCase):
                 with self.subTest(path=path.relative_to(ROOT), target=target):
                     self.assertTrue((path.parent / target.split("#")[0]).exists())
 
-    def test_symbol_shortcut_alternatives_remain_separate(self):
-        pattern = re.compile(r";[A-Za-z0-9,](?: ;[A-Za-z0-9,])*")
+    def test_documented_semicolon_codes_are_punctuation_only(self):
         for name in READMES:
             text = (ROOT / name).read_text(encoding="utf-8")
-            for code in re.findall(r"`([^`\n]+)`", text):
-                if code.startswith(";") and code != ";":
-                    with self.subTest(name=name, code=code):
-                        self.assertIsNotNone(pattern.fullmatch(code))
+            codes = set(re.findall(r"`(;[^`\n]*)`", text))
+            with self.subTest(name=name):
+                self.assertEqual(codes, {";", ";v1"})
+                for key in ("Shift+C", "Shift+,", "Shift+.", "Shift+2", "Shift+X"):
+                    self.assertIn(key, text)
+
+    def test_guide_files_and_examples(self):
+        for _, suffix in LANGUAGES:
+            for name in GUIDES:
+                path = ROOT / "docs/install" / (name + suffix)
+                body = path.read_text(encoding="utf-8")
+                with self.subTest(path=path.name):
+                    self.assertNotRegex(body, r"`;[A-Za-z0-9]")
+                    if name != "common":
+                        self.assertNotIn("enmerkar_symbols", body)
+                    if name in ("common", "linux", "macos", "windows"):
+                        self.assertIn("enmerkar.schema.yaml", body)
+                        self.assertIn("enmerkar.dict.yaml", body)
+                    for fence in re.findall(r"```[^\n]*\n(.*?)```", body, re.S):
+                        self.assertNotIn("enmerkar_symbols", fence)

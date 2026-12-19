@@ -12,12 +12,12 @@ interface; newer interfaces may use different labels.
 
 Save `rime-enmerkar.zip` from the release to Files. In Hamster, open input
 scheme settings, tap **+**, select **Import Scheme**, and choose that ZIP.
-The archive's three YAML files must be at the root, without an enclosing
+The archive's two YAML files must be at the root, without an enclosing
 `rime-enmerkar/` directory. The release asset is packaged that way; GitHub's
 automatic source-code ZIP is not the same installation archive.
 
 Alternatively, use the app's documented file-management or Wi-Fi import
-and copy the three YAML files into **Application Files → Rime**. Edit the
+and copy the two YAML files into **Application Files → Rime**. Edit the
 application files rather than the keyboard's runtime copy.
 
 Keep existing settings and other schemes. Do not use an import mode that
@@ -28,9 +28,9 @@ Run **RIME → Redeploy**, then select **𒂗𒈨𒅕𒃸**.
 
 ## Test the keyboard
 
-Choose an alphabetic keyboard, type `en` and select **𒂗**. The `;f` and
-`;0` shortcuts require the keyboard layout to send semicolon and subsequent
-keys to RIME; a panel that inserts symbols directly will not do this.
+Choose an alphabetic keyboard, type `en` and select **𒂗**.
+To type š, the keyboard must send `Shift+C` to RIME. If its symbol panel
+inserts text directly, use an alphabetic layout or a hardware keyboard.
 Permission requirements for an app's synchronization or custom keyboard
 features are separate from this scheme's data files.
 

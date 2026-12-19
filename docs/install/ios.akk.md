@@ -10,11 +10,11 @@
 ## 𒊭𒅗𒀭𒋼𒅕𒁴
 
 `rime-enmerkar.zip`𒅖𒌅𒁾𒊭𒊭𒉺𒊑𒅎𒇷𒆠𒈠𒄿𒈾`Files`𒋗𒆪𒌦.𒄿𒈾`Hamster`𒋼𒅕𒌓𒊭𒊭𒅗𒀭𒊑𒅅𒋛𒉿𒋾.<br>
-`+`𒇻𒁍𒌓𒈠`Import Scheme`𒇷𒆠;𒉿𒅈𒆠𒅖`ZIP`𒋗𒀀𒋾𒇷𒆠.𒊭𒆷𒊭𒀜𒁾𒊭`YAML`𒄿𒈾𒊑𒌍𒊑𒅅𒋛𒅎𒄿𒁀𒀸𒋗𒌑.𒁉𒀉<br>
+`+`𒇻𒁍𒌓𒈠`Import Scheme`𒇷𒆠;𒉿𒅈𒆠𒅖`ZIP`𒋗𒀀𒋾𒇷𒆠.𒈫𒁾𒊭`YAML`𒄿𒈾𒊑𒌍𒊑𒅅𒋛𒅎𒄿𒁀𒀸𒋗𒌑.𒁉𒀉<br>
 𒊭𒉡𒌝𒊭`rime-enmerkar/`𒊭𒅗𒇷𒋗𒉡𒄿𒈾𒇷𒅁𒁉𒋗𒄿𒅗𒀠𒇻𒌑𒌌𒄿𒁀𒀸𒅆.𒊑𒅅𒋧𒊭𒊭𒉺𒊑𒅎𒀭𒉡𒌝𒆠𒀀𒄠𒁀𒉡𒌑;𒊑𒅅𒋧𒊭<br>
 `GitHub`𒊭𒁾𒅆𒅁𒊑𒅎𒅗𒇷𒋗𒉡𒄑𒁀𒌅𒊭𒉡𒌝.
 
-𒇻𒌑𒄿𒈾𒋼𒅕𒋾𒄿𒊭𒁾𒊭`Hamster`𒇻𒌑𒄿𒈾𒋼𒅕𒋾𒄿𒊭`Wi-Fi`𒊭𒉌𒅖𒋗𒌅𒌨.𒊭𒆷𒊭𒀜𒁾𒀀𒈾<br>
+𒇻𒌑𒄿𒈾𒋼𒅕𒋾𒄿𒊭𒁾𒊭`Hamster`𒇻𒌑𒄿𒈾𒋼𒅕𒋾𒄿𒊭`Wi-Fi`𒊭𒉌𒅖𒋗𒌅𒌨.𒈫𒁾𒀀𒈾<br>
 `Application Files → Rime`𒊭𒉌𒅖𒋗𒌅𒌨.𒁾𒊭𒄿𒈾`Application Files → Rime`𒊭𒀝𒉡𒌋𒋗<br>
 𒌦𒉌;𒁾𒊭𒄿𒉡𒈠𒅆𒅁𒊒𒌝𒅋𒆷𒆪𒆷𒌅𒊭𒀭𒉡𒌑.
 
@@ -25,8 +25,10 @@
 
 ## 𒁀𒊒𒌝𒊭𒆷𒉺𒁴
 
-𒋛𒀉𒊏𒄠𒊭𒀉𒋫𒀜`Latin`𒇷𒆠.`en`𒋗𒌅𒌨𒈠𒂗𒇷𒆠.𒀀𒈾`;f`𒅇`;0`𒋛𒀉𒊒𒌝𒊭𒆷𒉺𒁴`;`𒅇𒀉𒋫𒊭𒉿𒅈𒆠𒊭𒀀𒈾`RIME`<br>
-𒇷𒅖𒁓.𒋳𒈠𒅆𒅁𒊒𒌝𒊭𒀉𒋫𒁴𒊭𒈾𒋾𒅎𒅆𒀉𒊏𒄠𒆠𒈠𒂵𒄠𒊏𒄠𒌑𒊺𒅕𒊑𒅁,𒅆𒅁𒊒𒋗𒉡𒌌𒅔𒉈𒅁𒉿𒋗𒌑.𒋼𒅕𒌈𒊭𒂊𒊑𒁉𒅎𒊭𒅆𒅁𒊒𒌝<br>
+𒋛𒀉𒊏𒄠𒊭𒀉𒋫𒀜`Latin`𒇷𒆠.`en`𒋗𒌅𒌨𒈠𒂗𒇷𒆠.
+𒄿𒈾𒆷𒉺𒀜`Shift+C`,𒅆𒅁𒊒𒌝𒊭𒆷𒉺𒁴𒄿𒀉𒌓𒀀𒈾`RIME`𒇷𒅖𒁓.𒋳𒈠`š`𒆷𒅔𒈾𒄠𒈠𒅈,𒋛𒀉𒊏𒄠𒊭𒆷𒉺𒁴𒊭𒉌𒄠𒇻𒌑𒌑𒉡𒌓𒆷𒉺<br>
+𒁴𒊭𒉌𒌓𒇷𒆠.
+𒋼𒅕𒌈𒊭𒂊𒊑𒁉𒅎𒊭𒅆𒅁𒊒𒌝<br>
 `synchronization`𒇻𒌑`custom keyboard`𒄿𒄩𒀸𒊭𒄷𒊭𒉌𒌈;𒋼𒅕𒌈𒊭𒁾𒊭𒅆𒅁𒊑𒅎𒀭𒉌𒅎𒊭𒉌𒌈.
 
 𒅆𒅁𒊒𒌝𒌍𒋗𒌝𒊭`Hamster`<br>
@@ -36,9 +38,6 @@
 
 ## 𒁾𒊭𒆷𒈠𒁲𒅎
 
--<br>
-[`Hamster`: 𒋼𒅕𒌓𒇷𒄣𒌝](https://ihsiao.com/apps/hamster/docs/guides/input_schema/)
--<br>
-[`Hamster`: 𒁾𒊭𒅆𒅁𒊑𒅎](https://ihsiao.com/apps/hamster/docs/guides/file_manager/)
--<br>
-[`Hamster`: 𒊭𒉌𒅖𒊭𒅗𒉡𒌝](https://ihsiao.com/apps/hamster/docs/guides/rime/)
+- [`Hamster`: 𒋼𒅕𒌓𒇷𒄣𒌝](https://ihsiao.com/apps/hamster/docs/guides/input_schema/)
+- [`Hamster`: 𒁾𒊭𒅆𒅁𒊑𒅎](https://ihsiao.com/apps/hamster/docs/guides/file_manager/)
+- [`Hamster`: 𒊭𒉌𒅖𒊭𒅗𒉡𒌝](https://ihsiao.com/apps/hamster/docs/guides/rime/)

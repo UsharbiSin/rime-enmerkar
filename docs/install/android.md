@@ -10,19 +10,18 @@ keyboard settings. Open Trime's preferences and identify its configured
 Trime version and Android release; do not assume that `/sdcard/rime` is
 always the active directory.
 
-Extract `rime-enmerkar.zip`, then copy the three root-level YAML files to
+Extract `rime-enmerkar.zip`, then copy the two root-level YAML files to
 that user directory using a file manager or Trime's supported import/file
 access mechanism. Grant only the file access needed for that location.
-The source checkout's `rime/` directory contains the same three files.
+The source checkout's `rime/` directory contains the same two files.
 
 Enable `enmerkar` following [Shared setup](common.md#enable-the-scheme),
 then run **Deploy** in Trime. Open its input-scheme selector and choose
 **𒂗𒈨𒅕𒃸**. Use an alphabetic keyboard layout, type `en`, and select **𒂗**.
 
-For `;f` or `;0`, the keyboard must send both keys through RIME. Some mobile
-symbol panels insert punctuation as committed text, so switching panels
-may prevent a two-key sequence. Use a suitable keyboard layout or a
-hardware keyboard when testing those shortcuts. Candidate taps can select
+To type š, the keyboard must send `Shift+C` to RIME. If its symbol panel
+inserts text directly, use an alphabetic layout or a hardware keyboard.
+Candidate taps can select
 signs without a desktop number row.
 
 A missing glyph is usually a font-coverage question, not evidence that the

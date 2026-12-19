@@ -4,26 +4,28 @@
 
 A RIME input scheme for typing Sumero-Akkadian cuneiform with Latin keys.
 Its schema ID is `enmerkar`; its display name is **𒂗𒈨𒅕𒃸**.
-The keyboard layout is adapted from an existing Enmerkar-style scheme.
-This is a portable scheme, not a standalone keyboard application.
+Use the US **QWERTŊ** layout from [Enmerkar](https://github.com/eggrobin/Enmerkar#layout)
+with a RIME frontend. Starting with this layout, `ca` gives 𒊭 (ša) and
+`,a` gives 𒍝 (ṣa). Replace the schema and the dictionary together
+when upgrading from 0.2.0.
 
-Sign and reading data comes from **OGSL (Oracc Global Sign List)**:
+The primary table comes from Enmerkar release `𒀭𒄑𒉈𒂵𒈩`.
+The build also uses **OGSL (Oracc Global Sign List)** for additional readings.
 
 ```python
 OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogsl-sl.xml"
 ```
 
-The pinned export produces **9,027 sign–code pairs**, covering **1,848 distinct
-cuneiform strings**. See the [source lock](data/ogsl.lock.json) and
-[build statistics](data/dictionary-stats.json). Personal text, learned
-frequencies and runtime user databases are not distributed.
+The build includes **15,574 upstream compositions** and covers **2,924
+distinct cuneiform strings**. See the [Enmerkar lock](data/enmerkar.lock.json),
+[OGSL lock](data/ogsl.lock.json) and [build statistics](data/dictionary-stats.json).
+The package excludes personal text, learned frequencies and user databases.
 
 ## Installation
 
 Download `rime-enmerkar.zip` from [Releases](../../releases), then follow the
-platform guide. The archive has no enclosing directory: the three scheme
-files are at its root. Alternatively, use the files in this repository's
-`rime/` directory.
+platform guide. The scheme and dictionary are at the archive root. You can
+also use the files in this repository's `rime/` directory.
 
 | Platform | RIME frontend | Guide |
 | --- | --- | --- |
@@ -33,7 +35,7 @@ files are at its root. Alternatively, use the files in this repository's
 | Android | Trime | [Android](docs/install/android.md) |
 | iOS | Hamster | [iOS](docs/install/ios.md) |
 
-Install a frontend, copy the three files into its RIME user directory,
+Install a frontend, copy both files into its RIME user directory,
 enable `enmerkar`, redeploy and select **𒂗𒈨𒅕𒃸**.
 Back up existing configuration and retain your other schemes.
 See [shared configuration](docs/install/common.md).
@@ -48,21 +50,28 @@ Type a reading and select the intended sign from the candidates:
 | `me` | 𒈨 |
 | `ir` | 𒅕 |
 | `kar2` | 𒃸 |
-| `fa` | 𒊭 |
+| `ca` | 𒊭 |
 
-After a reading, type its index with the number row or numeric keypad.
-Use the arrow keys to move the highlight and press `Space` to commit the
-selected sign. With the menu open, `-` goes back one page and `=` goes
-forward one page.
+Type the index on the number row or keypad. Select with the arrow keys
+and confirm with `Space` or `Enter`. Use `Page Up` / `Page Down` or
+`[` / `]` to turn pages.
+
+The keys `-` and `=` select a simpler or more complex form when the full
+code exists. For example, `gu7` gives 𒅥 and `gu7-` gives 𒅗. The `=` key
+types Enmerkar's `+`, so `du5=` shows `du₅+` and gives 𒂆. With the
+menu open, `-` and `=` otherwise go back and forward one page.
 
 ### Reading keys
 
 | Key | Displayed reading | Key | Displayed reading |
 | --- | --- | --- | --- |
-| `h` | ḫ | `c` | ṣ |
-| `x` | ṭ | `f` | š |
-| `j` | ŋ | `,` | ʾ |
-| `o` | ś | | |
+| `c` | š | `,` | ṣ |
+| `.` | ṭ | `h` | ḫ |
+| `y` | ŋ | `'` | ʾ |
+| `o` | ś | `x` | ₓ |
+
+The physical `j` key keeps the letter j. Type `d`, `m` or `f` and confirm
+to enter the determinatives 𒀭, 𒁹 or 𒊩. An apostrophe enters ʾ.
 
 Type `du` to browse readings, or add digits to narrow the list.
 You can keep typing after the first digit. For example, `du10` displays
@@ -74,47 +83,57 @@ commits with `Space`.
 | `e2` | e₂ | 𒂍 |
 | `du2` | du₂ | 𒌅 |
 | `du10` | du₁₀ | 𒄭 |
-| `fa3` | ša₃ | 𒊮 |
+| `ca3` | ša₃ | 𒊮 |
+| `,a` | ṣa | 𒍝 |
+| `.up` | ṭup | 𒁾 |
+| `yal2` | ŋal₂ | 𒅅 |
+| `'a` | ʾa | 𒀪 |
+| `duxv1` | duₓv1 | 𒄸 |
 
-For each reading the unindexed form comes first, followed by numeric
-indices in ascending order, then `ₓ` (typed `v`). For example, `du₉` precedes
-`du₁₀`. Signs with the same index keep their dictionary order. Choosing a
-sign repeatedly leaves the order unchanged.
+The unindexed reading comes first, followed by numeric indices, then
+the unknown index `x` (ₓ). Use `v` and a number to select a variant.
+The order is fixed, even across pages and repeated selections.
+For example, `du9` precedes `du10` and `gurxv2` precedes `gurxv10`.
 
 Input codes normalize vowel length, accents and other reading marks.
 Some distinctions in scholarly transliteration share a code.
 
-### Numeric-only readings
+### Numbers, fractions and sign lists
 
-Numeric OGSL readings receive additional Latin-key aliases, prefixed by `n`.
-Digits are spelled individually in English and `/` becomes `over`:
+Initial digits enter quantities. Switch to ASCII mode to type ordinary
+digits directly. Type `x` at the beginning of a code, followed by the
+list abbreviation and number, to look up a sign by catalogue entry.
 
-| OGSL reading | Input code | Sign |
-| --- | --- | --- |
-| `1/8` | `noneovereight` | 𒑟 |
-| `1/6` | `noneoversix` | 𒑡 |
-| `1/4` | `noneoverfour` | 𒑢 |
+| Keys | Available signs |
+| --- | --- |
+| `30` | 𒌍 |
+| `1/2` | 𒈦 |
+| `1/8` · `noneovereight` | 𒑟 |
+| `1/6` · `noneoversix` | 𒑡 |
+| `1/4` · `noneoverfour` | 𒑠 · 𒑢 |
+| `xmzl164` · `xmea99` | 𒂗 |
 
-These aliases belong to this project. OGSL's original numeric codes are
-retained in the dictionary. With no reading in progress, digits pass
-through to the application. Use the aliases above for fractions.
-The current build has 9,023 source reading pairs and 4 project aliases.
+The `noneover…` spellings are project shortcuts. Type `/` and confirm for a
+zero-width space, or `/v1` for 𒑰. Type `;` for 𒑱 and `;v1` for 𒑲.
 
 ### Literal scholarly characters
 
-Type a semicolon followed by a key to output a Latin character or a
-subscript rather than a cuneiform sign:
+With no composition in progress, hold `Shift` and press one key on the
+US keyboard. The character appears immediately.
 
 | Keys | Output | Keys | Output |
 | --- | --- | --- | --- |
-| `;a ;e ;i ;u` | ā ē ī ū | `;A ;E ;I ;U` | â ê î û |
-| `;f ;c ;x ;h` | š ṣ ṭ ḫ | `;F ;C ;X ;H` | Š Ṣ Ṭ Ḫ |
-| `;j ;o ;,` | ŋ ś ʾ | `;J ;O` | Ŋ Ś |
-| `;0` … `;9` | ₀ … ₉ | `;v` | ₓ |
+| `Shift+C` | š | `Shift+,` | ṣ |
+| `Shift+.` | ṭ | `Shift+H` | ḫ |
+| `Shift+Y` | ŋ | `Shift+O` | ś |
+| `Shift+'` | ʾ | `Shift+X` | ₓ |
+| `Shift+2` | ₂ | `Shift+0` | ₀ |
+| `Shift+A` | a | `Shift+J` | j |
 
-A mobile keyboard must send the semicolon and letter as RIME key events.
-A symbol panel that commits text directly cannot activate these shortcuts;
-see the mobile guides.
+The old semicolon shortcuts are retired. The Shift layer provides lowercase
+letters and subscripts. Use a separate transliteration keyboard for long
+vowels, circumflexes and uppercase transliteration. On mobile, the keyboard
+must send shifted keys through RIME.
 
 ## Data and generation
 
@@ -123,11 +142,11 @@ with its executable logic preserved. It downloads the specified OGSL XML,
 extracts each sign's `utf8` value and direct `v` children, converts reading
 codes, deduplicates and sorts the pairs, and writes the dictionary.
 
-Release builds use `tools/build_dictionary.py`. It pins the OGSL revision
-and SHA-256, rejects invalid or unencoded characters, normalizes input
-codes, and produces a reproducible dictionary and statistics. Unencoded
-signs and readings nested inside `form` records are not silently assigned
-to the parent sign. The generated header imports the symbol dictionary.
+The release generator `tools/build_dictionary.py` verifies both source
+revisions and SHA-256 hashes. It maps the original compositions to US
+keys and supplements them from OGSL without overriding existing codes.
+Additional strings with occupied readings receive project variant
+numbers. One dictionary holds both compositions and Shift characters.
 
 ```sh
 python3 -m tools.build_dictionary
@@ -148,9 +167,9 @@ so version order does not depend on Unicode lexical sorting.
 See [building and releasing](docs/development/releases.md).
 
 ```text
-rime/                 Three deployable RIME files
+rime/                 Two deployable RIME files
 tools/                Original generator, reproducible build and release tools
-data/                 OGSL source lock and build statistics
+data/                 Source locks and build statistics
 docs/install/         Shared setup and five platform guides
 docs/development/     Generator and release documentation
 tests/                Unit tests and librime input verification
