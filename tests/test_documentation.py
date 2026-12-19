@@ -107,3 +107,11 @@ class DocumentationTests(unittest.TestCase):
                         self.assertIn("enmerkar.dict.yaml", body)
                     for fence in re.findall(r"```[^\n]*\n(.*?)```", body, re.S):
                         self.assertNotIn("enmerkar_symbols", fence)
+
+    def test_readmes_share_the_four_lookup_examples(self):
+        for name in READMES:
+            text = (ROOT / name).read_text(encoding="utf-8")
+            for key, alias, sign in (("ca", "sza", "𒊭"), (",a", "s,a", "𒍝"),
+                                     (".up", "t,up", "𒁾"), ("oa", "ssa", "𒊓")):
+                with self.subTest(name=name, key=key):
+                    self.assertIn(f"| `{key}` | `{alias}` | {sign} |", text)
