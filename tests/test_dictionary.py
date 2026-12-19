@@ -15,7 +15,7 @@ from tools.build_dictionary import (LAYOUT, NAMESPACE, OGSL_XML_URL, SIGN_LIST,
                                     clean_to_safe_ascii, extract, load_locked_xml,
                                     numeric_reading_alias, reading_weights, render,
                                     load_enmerkar, parse_compositions, valid_sign)
-from tools.keyboard import (CAPS_DIRECT, DIRECT, QWERTY, SHIFT_DIRECT,
+from tools.keyboard import (CAPS_DIRECT, DIRECT, QWERTY, SHIFT_DIRECT, VOWELS,
                             check_layout, spellings)
 
 
@@ -72,13 +72,20 @@ class DictionaryTests(unittest.TestCase):
             self.assertEqual(SHIFT_DIRECT[key], expected)
 
     def test_caps_lock_codes_are_separate_from_physical_shift_keys(self):
-        self.assertEqual(len(CAPS_DIRECT), 48)
-        self.assertEqual(len(set(CAPS_DIRECT.values())), 48)
+        self.assertEqual(len(CAPS_DIRECT), 28)
         self.assertTrue(set(SHIFT_DIRECT).isdisjoint(CAPS_DIRECT))
         self.assertTrue(all(len(key) == 2 and key.startswith("[") for key in CAPS_DIRECT))
-        self.assertEqual(set(CAPS_DIRECT.values()),
-                         set("ABŠDEFGḪIJKLMNŚPQRSTUVWXŊZṢṬ"
-                             "āēīōūâêîôûĀĒĪŌŪÂÊÎÔÛ"))
+        self.assertEqual(set(CAPS_DIRECT.values()), set("ABŠDEFGḪIJKLMNŚPQRSTUVWXŊZṢṬ"))
+
+    def test_vowel_prefixes_have_only_precomposed_outputs(self):
+        self.assertEqual(len(VOWELS), 20)
+        self.assertEqual(len(DIRECT), 94)
+        for mark, vowels in (("_", "āēīōū"), ("^", "âêîôû")):
+            self.assertNotIn(mark, DIRECT)
+            for key, glyph in zip("aeiou", vowels, strict=True):
+                self.assertEqual(DIRECT[mark + key], glyph)
+                self.assertEqual(DIRECT[mark + key.upper()], glyph.upper())
+        self.assertFalse(any(key.startswith("[") and key[-1].isdigit() for key in DIRECT))
 
     def test_compositions_validate_keys_and_outputs(self):
         self.assertEqual(parse_compositions('"ša"="𒊭"\n"/"="\u200b"'.encode()),
