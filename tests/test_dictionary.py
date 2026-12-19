@@ -15,7 +15,8 @@ from tools.build_dictionary import (LAYOUT, NAMESPACE, OGSL_XML_URL, SIGN_LIST,
                                     clean_to_safe_ascii, extract, load_locked_xml,
                                     numeric_reading_alias, reading_weights, render,
                                     load_enmerkar, parse_compositions, valid_sign)
-from tools.keyboard import DIRECT, QWERTY, check_layout, spellings
+from tools.keyboard import (CAPS_DIRECT, DIRECT, QWERTY, SHIFT_DIRECT,
+                            check_layout, spellings)
 
 
 def document(signs: str) -> bytes:
@@ -63,12 +64,21 @@ class DictionaryTests(unittest.TestCase):
                           "cav2": "𒄸", "szav2": "𒄸"})
 
     def test_shift_layer_has_no_prefix(self):
-        self.assertEqual(len(DIRECT), 46)
-        self.assertTrue(all(len(key) == 1 for key in DIRECT))
-        self.assertNotIn(";", DIRECT)
+        self.assertEqual(len(SHIFT_DIRECT), 46)
+        self.assertTrue(all(len(key) == 1 for key in SHIFT_DIRECT))
+        self.assertNotIn(";", SHIFT_DIRECT)
         for key, expected in zip('AC<>HOYX!"',
                                  'ašṣṭḫśŋₓ₁ʾ', strict=True):
-            self.assertEqual(DIRECT[key], expected)
+            self.assertEqual(SHIFT_DIRECT[key], expected)
+
+    def test_caps_lock_codes_are_separate_from_physical_shift_keys(self):
+        self.assertEqual(len(CAPS_DIRECT), 48)
+        self.assertEqual(len(set(CAPS_DIRECT.values())), 48)
+        self.assertTrue(set(SHIFT_DIRECT).isdisjoint(CAPS_DIRECT))
+        self.assertTrue(all(len(key) == 2 and key.startswith("[") for key in CAPS_DIRECT))
+        self.assertEqual(set(CAPS_DIRECT.values()),
+                         set("ABŠDEFGḪIJKLMNŚPQRSTUVWXŊZṢṬ"
+                             "āēīōūâêîôûĀĒĪŌŪÂÊÎÔÛ"))
 
     def test_compositions_validate_keys_and_outputs(self):
         self.assertEqual(parse_compositions('"ša"="𒊭"\n"/"="\u200b"'.encode()),

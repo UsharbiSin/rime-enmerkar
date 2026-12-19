@@ -8,7 +8,7 @@ import subprocess
 import tempfile
 import unittest
 
-from tools.keyboard import DIRECT
+from tools.keyboard import DIRECT, SHIFT_DIRECT
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -70,7 +70,7 @@ class SchemaTests(unittest.TestCase):
                 self.assertIn(sign, self.probe(code)["CANDIDATE"])
 
     def test_direct_transliteration_needs_no_space(self):
-        for code, sign in DIRECT.items():
+        for code, sign in SHIFT_DIRECT.items():
             with self.subTest(code=code):
                 self.assert_commit(code, sign)
 
@@ -79,6 +79,48 @@ class SchemaTests(unittest.TestCase):
         self.assert_commit("CARRUM", "šarrum")
         self.assert_commit("KU#SIG!&", "ku₃sig₁₇")
         self.assert_commit("CARRUMca ", "šarrum𒊭")
+
+    def test_caps_lock_examples_commit_immediately(self):
+        for code, text in [("Lock+c", "š"), ("Lock+Shift+c", "Š"),
+                           ("Lock+1", "ā"), ("Lock+Shift+exclam", "Ā"),
+                           ("Lock+6", "â"), ("Lock+Shift+asciicircum", "Â")]:
+            with self.subTest(code=code):
+                output = self.probe("{" + code + "}")
+                self.assertEqual(output["COMMIT"], [text])
+                self.assertFalse(output["CANDIDATE"])
+                self.assertFalse(output["PREEDIT"])
+
+    def test_caps_lock_alphabet(self):
+        for keys in ("abcdefghijklmnopqrstuvwxyz", "ABCDEFGHIJKLMNOPQRSTUVWXYZ"):
+            with self.subTest(keys=keys):
+                self.assert_commit("".join("{Lock+" + k + "}" for k in keys),
+                                   "abšdefgḫijklmnśpqrstuvwₓŋz")
+                self.assert_commit("".join("{Lock+Shift+" + k + "}" for k in keys),
+                                   "ABŠDEFGḪIJKLMNŚPQRSTUVWXŊZ")
+        self.assert_commit("{Lock+comma}{Lock+period}{Lock+apostrophe}", "ṣṭʾ")
+        for symbols in ("{Lock+Shift+less}{Lock+Shift+greater}",
+                        "{Lock+Shift+comma}{Lock+Shift+period}"):
+            self.assert_commit(symbols, "ṢṬ")
+
+    def test_caps_lock_vowels_and_keypad(self):
+        digits = "1234567890"
+        shifted = ("exclam", "at", "numbersign", "dollar", "percent",
+                   "asciicircum", "ampersand", "asterisk", "parenleft", "parenright")
+        self.assert_commit("".join("{Lock+" + k + "}" for k in digits), "āēīōūâêîôû")
+        for keys in (digits, shifted):
+            self.assert_commit("".join("{Lock+Shift+" + k + "}" for k in keys),
+                               "ĀĒĪŌŪÂÊÎÔÛ")
+        self.assert_commit("".join("{Lock+KP_" + k + "}" for k in digits), "₁₂₃₄₅₆₇₈₉₀")
+
+    def test_caps_lock_transitions_do_not_expose_internal_codes(self):
+        self.assert_commit("{Lock+Shift+c}{Lock+1}{Lock+R}{Lock+U}ca ", "Šāru𒊭")
+        self.assert_commit("du{Down}{Lock+Shift+c}{Lock+1}", "𒌅Šā")
+        self.assert_commit("du10{Lock+C}", "𒄭š")
+        self.assert_commit("[C", "[š")
+        self.assert_commit("[1 ", "[𒁹")
+        self.assert_commit("du][ ", "𒁺")
+        self.assert_commit("du5= ", "𒂆")
+        self.assert_commit("gu7- ", "𒅗")
 
     def test_semicolon_is_cuneiform_punctuation(self):
         self.assertEqual(self.probe(";")["PREEDIT"], [":"])
