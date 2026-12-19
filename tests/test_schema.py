@@ -98,6 +98,20 @@ class SchemaTests(unittest.TestCase):
         self.assert_commit("du2{BackSpace}3 ", "𒆕")
         self.assert_commit("du10{BackSpace}1 ", "𒅗")
 
+    def test_unknown_indices_in_compound_readings(self):
+        for base, code, reading, sign in [
+            ("emegir", "emevgir2", "emeₓgir₂", "𒅨"),
+            ("udifgun", "uvdifgun3", "uₓdišgun₃", "𒁹𒁯"),
+            ("dede", "devdev", "deₓdeₓ", "𒌉𒌉"),
+        ]:
+            with self.subTest(code=code):
+                menu = self.probe(base)
+                self.assertIn((sign, reading), zip(menu["CANDIDATE"], menu["COMMENT"]))
+                self.assertEqual(self.probe(code)["PREEDIT"], [reading])
+                self.assert_commit(code + " ", sign)
+        self.assertEqual(self.probe("duv")["PREEDIT"], ["duₓ"])
+        self.assertEqual(self.probe("v")["PREEDIT"], ["v"])
+
     def test_missing_index_is_not_split_into_two_readings(self):
         output = self.probe("du18")
         self.assertFalse(output["COMMIT"])
@@ -147,8 +161,13 @@ class SchemaTests(unittest.TestCase):
     def test_space_commit(self):
         self.assert_commit("a ", "𒀀")
 
-    def test_numeric_only_signs_are_reachable(self):
+    def test_numeric_aliases_keep_literal_letters(self):
+        for prefix in ("no", "none", "noneov", "noneover"):
+            with self.subTest(prefix=prefix):
+                self.assertEqual(self.probe(prefix)["PREEDIT"], [prefix])
         for code, sign in (("noneovereight", "𒑟"),
                            ("noneoversix", "𒑡"), ("noneoverfour", "𒑢")):
             with self.subTest(code=code):
-                self.assertIn(sign, self.probe(code)["CANDIDATE"])
+                output = self.probe(code)
+                self.assertEqual(output["PREEDIT"], [code])
+                self.assertIn((sign, code), zip(output["CANDIDATE"], output["COMMENT"]))
