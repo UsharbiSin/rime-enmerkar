@@ -5,7 +5,7 @@
 使用拉丁键位输入苏美尔语、阿卡德语楔形文字的 RIME 输入方案。
 方案标识为 `enmerkar`，方案菜单显示名称为 **𒂗𒈨𒅕𒃸**。
 本方案采用 [Enmerkar 原版](https://github.com/eggrobin/Enmerkar#layout) 的美式 **QWERTŊ** 布局。
-直接输入读音可以查找楔文，按住 `Shift` 可以连续输入学术转写。
+输入读音可以查找楔文。需要少量转写字符时按住 `Shift`，整段转写时打开 `Caps Lock`。
 
 主词表来自 Enmerkar 正式版 `𒀭𒄑𒉈𒂵𒈩`，补充读音来自 **OGSL (Oracc Global Sign List)**。
 
@@ -34,10 +34,27 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 方案，重新部署并选择 **𒂗𒈨𒅕𒃸**。编辑现有配置前先备份，保留其他方案。
 详见 [通用配置](docs/install/common.zh-CN.md)。平台教程及通用配置均提供中文、英文和阿卡德语版本。
 
-## 从 0.2.0 升级到 0.3.0（`𒑱.𒐈.𒑱`）
+## 从 0.3.0 升级到 0.4.0（`𒑱.𒐉.𒑱`）
 
-一起替换 `enmerkar.schema.yaml` 和 `enmerkar.dict.yaml`，然后重新部署。
-**`ca` 的对应字形变了。** 现在输入 `ca` 得到 𒊭（ša），原先的 𒍝（ṣa）改用 `,a`。
+从同一安装包中取出 `enmerkar.schema.yaml` 和 `enmerkar.dict.yaml`，
+一起替换后重新部署。已启用的 `enmerkar` 无需重复添加。选择 **𒂗𒈨𒅕𒃸**，
+保持 RIME 西文模式关闭。
+
+| 按键 | 关闭 Caps Lock | 打开 Caps Lock |
+| --- | --- | --- |
+| `du10` | `du₁₀` → `Space` → 𒄭 | `du₁₀` |
+| `Shift+C` | `š` | `Š` |
+| `Shift+6` | `₆` | `^` 再按 `a` → `â` |
+| `Shift+-` | `-` | `_` 再按 `a` → `ā` |
+
+打开 `Caps Lock` 即可连续转写。输入小写元音时，按完前缀就松开 `Shift`。
+输入大写元音时，按住 `Shift` 直到按完元音。试打 `_a_A^a^A16`，应直接得到
+`āĀâÂ₁₆`。关闭 `Caps Lock` 即可继续输入楔文。原有读音和候选顺序不变。
+
+### 旧版键位变化（0.2.0 至 0.3.0 · `𒑱.𒐈.𒑱`）
+
+如果上次使用的是 0.2.0，请留意 `ca` 的变化。从 0.3.0 起，输入 `ca` 得到
+𒊭（ša），原先的 𒍝（ṣa）改用 `,a`。
 
 | 读音 | 0.2.0 | 0.3.0 | 字形 |
 | --- | --- | --- | --- |
@@ -193,8 +210,8 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 如果已有高亮的楔文候选，第一个字母或音标前缀会先按空格的规则确认该候选。
 如需放弃尚未提交的读音，请先按 `Esc`。
 
-这一功能要求客户端把 `Caps Lock` 状态传给 RIME。0.3.0 发布包尚未包含此功能，
-请使用同一新版中的方案和词库，替换后重新部署。
+这一功能要求客户端把 `Caps Lock` 状态传给 RIME。若 `_a` 没有输出 `ā`，
+请按[通用配置中的检查步骤](docs/install/common.zh-CN.md#检查安装结果)核对键盘和安装文件。
 
 ## 数据与生成程序
 
