@@ -65,8 +65,8 @@ class SchemaTests(unittest.TestCase):
             with self.subTest(code=code):
                 self.probe(code, sign)
 
-    def test_numeric_candidate_selection(self):
-        self.probe("a1", "𒀀", committed=True)
+    def test_indexed_reading(self):
+        self.probe("du2 ", "𒌅", committed=True)
 
     def test_space_commit(self):
         self.probe("a ", "𒀀", committed=True)
