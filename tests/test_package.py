@@ -63,6 +63,28 @@ class PackageTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "Version mismatch"):
                 collect(root)
 
+    def test_schema_timestamp_tracks_content_across_upgrades(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.fixture(root)
+            name = "enmerkar.schema.yaml"
+            source = root / "rime" / name
+
+            def timestamps():
+                archive = build(root, root / "dist", change_text="𒁾")
+                with zipfile.ZipFile(archive) as package:
+                    return {entry.filename: entry.date_time for entry in package.infolist()}
+
+            first = timestamps()
+            self.assertGreater(first[name], (1980, 1, 1, 0, 0, 0))
+            self.assertEqual(first[name][-1] % 2, 0)
+            original = source.read_bytes()
+            source.write_bytes(original + b"\n")
+            changed = timestamps()
+            self.assertEqual([key for key in first if first[key] != changed[key]], [name])
+            source.write_bytes(original)
+            self.assertEqual(timestamps(), first)
+
     def test_dictionary_tampering_fails(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
