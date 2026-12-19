@@ -10,8 +10,10 @@ import unittest
 from unittest.mock import patch
 import xml.etree.ElementTree as ET
 
-from tools.build_dictionary import (NAMESPACE, OGSL_XML_URL, clean_to_safe_ascii,
-                                    atomic_write, extract, load_locked_xml, numeric_reading_alias, render, valid_sign)
+from tools.build_dictionary import (NAMESPACE, OGSL_XML_URL, atomic_write,
+                                    clean_to_safe_ascii, extract, load_locked_xml,
+                                    numeric_reading_alias, reading_weights, render,
+                                    valid_sign)
 
 
 def document(signs: str) -> bytes:
@@ -70,9 +72,25 @@ class DictionaryTests(unittest.TestCase):
         entries=extract(document(sign())).entries
         output=render(entries,"𒑱.𒁹.𒑱")
         self.assertEqual(output,render(entries,"𒑱.𒁹.𒑱"))
-        self.assertTrue(output.endswith("𒀀\ta\n"))
+        self.assertIn("sort: original\n", output)
+        self.assertTrue(output.endswith("𒀀\ta\t1\n"))
         self.assertNotIn("\x00",output)
         self.assertIn("  - enmerkar_symbols\n",output)
+
+    def test_reading_weights_are_numeric_and_local_to_each_reading(self):
+        codes = ("du", "du0", "du2", "du9", "du10", "du25", "du100", "duv")
+        entries = tuple(("𒀀", code) for code in reversed(codes))
+        weights = reading_weights(entries)
+        self.assertEqual(sorted(codes, key=weights.get, reverse=True), list(codes))
+        extra = (("𒀁", "duv"), ("𒀀", "me"), ("𒀀", "me3"))
+        combined = reading_weights(extra + entries)
+        self.assertEqual({code: combined[code] for code in codes}, weights)
+        self.assertGreater(combined["me"], combined["me3"])
+
+    def test_compound_indices_and_leading_quantities(self):
+        codes = ("kuku", "ku2ku2", "ku2ku10", "ku10ku10", "kukuv", "2kuku", "10kuku")
+        weights = reading_weights(tuple(("𒀀", code) for code in codes))
+        self.assertEqual(sorted(codes, key=weights.get, reverse=True), list(codes))
 
     def test_locked_file_integrity_and_domain(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -214,7 +232,8 @@ class DictionaryTests(unittest.TestCase):
         rows = (ROOT / "rime/enmerkar.dict.yaml").read_text(encoding="utf-8")
         codes = defaultdict(set)
         for line in rows.split("...\n", 1)[1].splitlines():
-            text, code = line.split("\t")
+            text, code, weight = line.split("\t")
+            self.assertGreater(int(weight), 0)
             codes[text].update((code, re.sub(r"[0-9v]", "", code)))
         for sign, choices in codes.items():
             with self.subTest(sign=sign):

@@ -4,7 +4,7 @@
 #include <string>
 
 int main(int argc, char** argv) {
-  if (argc != 5) return 2;
+  if (argc != 4) return 2;
   RimeApi* api = rime_get_api();
   RIME_STRUCT(RimeTraits, traits);
   traits.user_data_dir = argv[1];
@@ -19,25 +19,33 @@ int main(int argc, char** argv) {
     return 3;
   }
   api->set_option(session, "ascii_mode", False);
-  bool found = false;
-  bool accepted = api->simulate_key_sequence(session, argv[3]);
+  const std::string keys(argv[3]);
+  bool accepted = keys.size() == 1
+                      ? api->process_key(session, keys.front(), 0)
+                      : api->simulate_key_sequence(session, keys.c_str());
+  if (!accepted)
+    std::cout << "PASSTHROUGH\t" << keys << '\n';
   RIME_STRUCT(RimeCommit, commit);
   if (api->get_commit(session, &commit)) {
     std::cout << "COMMIT\t" << commit.text << '\n';
-    found = std::string(commit.text) == argv[4];
     api->free_commit(&commit);
+  }
+  RIME_STRUCT(RimeContext, context);
+  if (api->get_context(session, &context)) {
+    if (context.composition.preedit)
+      std::cout << "PREEDIT\t" << context.composition.preedit << '\n';
+    api->free_context(&context);
   }
   RimeCandidateListIterator it = {};
   if (api->candidate_list_begin(session, &it)) {
-    int count = 0;
-    while (api->candidate_list_next(&it) && count++ < 2000) {
-      if (std::string(it.candidate.text) == argv[4]) found = true;
-      if (count <= 10)
-        std::cout << "CANDIDATE\t" << it.candidate.text << '\n';
+    while (api->candidate_list_next(&it)) {
+      std::cout << "CANDIDATE\t" << it.candidate.text << '\n';
+      std::cout << "COMMENT\t"
+                << (it.candidate.comment ? it.candidate.comment : "") << '\n';
     }
     api->candidate_list_end(&it);
   }
   api->destroy_session(session);
   api->finalize();
-  return accepted && found ? 0 : 1;
+  return 0;
 }

@@ -1,0 +1,58 @@
+# 通用配置
+
+[𒁾 · 阿卡德语](common.akk.md) · [English](common.md) · **中文**
+
+[中文首页](../../README.zh-CN.md) · [Linux](linux.zh-CN.md) · [macOS](macos.zh-CN.md) ·
+[Windows](windows.zh-CN.md) · [Android](android.zh-CN.md) · [iOS](ios.zh-CN.md)
+
+## 需要的文件
+
+把以下三个 UTF-8 编码的文件一起放入所用 RIME 客户端的**用户数据目录**，
+而不是程序安装目录或已编译的 `build/` 目录：
+
+```text
+enmerkar.schema.yaml
+enmerkar.dict.yaml
+enmerkar_symbols.dict.yaml
+```
+
+正式发布的 ZIP 根目录直接包含这三个文件；下载仓库源码时，它们位于 `rime/` 下。
+不要复制其他用户数据库、`installation.yaml`、`user.yaml` 或其他平台生成的 `.bin` 文件。
+
+## 启用方案
+
+修改前备份 `default.custom.yaml`。若此文件不存在，可新建：
+
+```yaml
+patch:
+  "schema_list/@next":
+    schema: enmerkar
+```
+
+如果文件已有 `patch`，把新条目合并到原有映射，**不要再添加第二个 `patch` 键**。
+如果你已自行覆盖 `schema_list`，则应在已有列表追加 `- schema: enmerkar`，
+不要丢弃其他输入方案和设置。客户端提供方案选择界面时，也可以在那里启用已安装的方案。
+
+执行客户端的 **Deploy / Redeploy（部署 / 重新部署）**，然后在方案切换界面选择
+**𒂗𒈨𒅕𒃸**。桌面端 RIME 常见的切换快捷键为 `Ctrl+grave` 或 `F4`，
+但客户端和用户自定义设置可能改变它们。
+
+## 检查安装结果
+
+输入 `en`，确认候选中有 **𒂗**；输入 `fa`，确认有 **𒊭**。
+输入 `;f` 应得到拉丁字母 **š**；输入 `;0` 应得到下标 **₀**。
+
+如找不到方案，检查这三个文件的名称、启用的方案 ID `enmerkar`、YAML 缩进、
+部署过程是否成功。若候选或目标应用内出现方框，分别检查候选窗和目标应用的字体覆盖。
+**安装字体和安装 RIME 方案是两件事**；此项目不附带字体。
+
+## 更新和移除
+
+更新前备份原有三个文件及相关自定义配置，再替换文件并重新部署。
+移除时，从已启用方案列表去掉 `enmerkar` 并重新部署；
+**不要删除整个 RIME 用户目录**，除非你已另外决定删除其中的个人数据。
+
+## 参考资料
+
+- [RIME 方案与用户目录](https://github.com/rime/home/wiki/RimeWithSchemata)
+- [RIME 自定义配置](https://github.com/rime/home/wiki/CustomizationGuide)

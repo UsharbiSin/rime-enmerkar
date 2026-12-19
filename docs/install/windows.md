@@ -1,5 +1,7 @@
 # Windows — Weasel
 
+[𒁾 · Akkadian](windows.akk.md) · **English** · [中文](windows.zh-CN.md)
+
 [Home](../../README.en.md) · [Shared setup](common.md)
 
 Install **Weasel** from the official project. Open its **User Folder**

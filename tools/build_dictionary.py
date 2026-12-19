@@ -2,10 +2,11 @@
 from __future__ import annotations
 
 import argparse
-from collections import Counter
+from collections import Counter, defaultdict
 from dataclasses import dataclass
 import hashlib
 import json
+import math
 import os
 from pathlib import Path
 import re
@@ -116,15 +117,36 @@ def extract(xml: bytes) -> Extraction:
     return Extraction(tuple(sorted(entries)), dict(sorted(stats.items())))
 
 
+def reading_order(code: str) -> tuple[bool, tuple[float, ...], str]:
+    indices = tuple(math.inf if part == "v" else int(part)
+                    for part in re.findall(r"[0-9]+|v", code))
+    return code[0].isdigit(), indices, code
+
+
+def reading_weights(entries: tuple[tuple[str, str], ...]) -> dict[str, int]:
+    # 𒆠𒈠𒈪𒈾𒋾𒋗𒀀𒊬𒈬𒄿𒈾𒋛𒀉𒊑𒅎𒊭𒆠𒅔.
+    groups: dict[str, set[str]] = defaultdict(set)
+    for _, code in entries:
+        groups[re.sub(r"[0-9v]", "", code)].add(code)
+    weights = {}
+    for codes in groups.values():
+        ordered = sorted(codes, key=reading_order, reverse=True)
+        for weight, code in enumerate(ordered, start=1):
+            weights[code] = weight
+    return weights
+
+
 def render(entries: tuple[tuple[str, str], ...], version: str) -> str:
     header = (
         "# 𒁾𒊭𒅆𒀉𒊑𒅎.\n"
         "---\nname: enmerkar\n"
         f'version: "{version}"\n'
-        "sort: by_weight\nuse_preset_vocabulary: false\n"
+        "sort: original\nuse_preset_vocabulary: false\n"
         "import_tables:\n  - enmerkar_symbols\n...\n"
     )
-    return header + "".join(f"{text}\t{code}\n" for text, code in entries)
+    weights = reading_weights(entries)
+    return header + "".join(f"{text}\t{code}\t{weights[code]}\n"
+                            for text, code in entries)
 
 
 def atomic_write(path: Path, data: bytes) -> None:

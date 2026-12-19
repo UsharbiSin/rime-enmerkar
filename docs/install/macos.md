@@ -1,5 +1,7 @@
 # macOS — Squirrel
 
+[𒁾 · Akkadian](macos.akk.md) · **English** · [中文](macos.zh-CN.md)
+
 [Home](../../README.en.md) · [Shared setup](common.md)
 
 Install **Squirrel** from its official project and add it in macOS input

@@ -37,6 +37,9 @@ class PackageTests(unittest.TestCase):
                 names = archive.namelist()
                 for name in SCHEMAS:
                     self.assertIn(name, names)
+                for guide in ("common", "linux", "macos", "windows", "android", "ios"):
+                    for suffix in (".md", ".akk.md", ".zh-CN.md"):
+                        self.assertIn(f"docs/install/{guide}{suffix}", names)
                 self.assertNotIn(".env", names)
                 self.assertFalse(any("userdb" in n or n.startswith("rime/") for n in names))
                 manifest = json.loads((first.parent / "manifest.json").read_text(encoding="utf-8"))
@@ -59,6 +62,28 @@ class PackageTests(unittest.TestCase):
                             encoding="utf-8")
             with self.assertRaisesRegex(ValueError, "Version mismatch"):
                 collect(root)
+
+    def test_schema_timestamp_tracks_content_across_upgrades(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.fixture(root)
+            name = "enmerkar.schema.yaml"
+            source = root / "rime" / name
+
+            def timestamps():
+                archive = build(root, root / "dist", change_text="𒁾")
+                with zipfile.ZipFile(archive) as package:
+                    return {entry.filename: entry.date_time for entry in package.infolist()}
+
+            first = timestamps()
+            self.assertGreater(first[name], (1980, 1, 1, 0, 0, 0))
+            self.assertEqual(first[name][-1] % 2, 0)
+            original = source.read_bytes()
+            source.write_bytes(original + b"\n")
+            changed = timestamps()
+            self.assertEqual([key for key in first if first[key] != changed[key]], [name])
+            source.write_bytes(original)
+            self.assertEqual(timestamps(), first)
 
     def test_dictionary_tampering_fails(self):
         with tempfile.TemporaryDirectory() as tmp:

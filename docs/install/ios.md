@@ -1,5 +1,7 @@
 # iOS — Hamster
 
+[𒁾 · Akkadian](ios.akk.md) · **English** · [中文](ios.zh-CN.md)
+
 [Home](../../README.en.md) · [Shared setup](common.md)
 
 Install **Hamster (仓输入法)** and enable its keyboard in iOS keyboard

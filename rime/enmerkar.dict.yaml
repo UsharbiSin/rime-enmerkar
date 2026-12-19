@@ -1,9036 +1,9036 @@
 # 𒁾𒊭𒅆𒀉𒊑𒅎.
 ---
 name: enmerkar
-version: "𒑱.𒁹.𒑱"
-sort: by_weight
+version: "𒑱.𒈫.𒑱"
+sort: original
 use_preset_vocabulary: false
 import_tables:
   - enmerkar_symbols
 ...
-𒀀	,u4
-𒀀	a
-𒀀	aia2
-𒀀	aya2
-𒀀	barv
-𒀀	bunijv
-𒀀	burv
-𒀀	dur5
-𒀀	duru5
-𒀀	e4
-𒀀	ea
-𒀀	ebir3
-𒀀	ef10
-𒀀	emv
-𒀀	epir3
-𒀀	fegv
-𒀀	ia10
-𒀀	id5
-𒀀	ja10
-𒀀	me5
-𒀀	mu14
-𒀀	sedv
-𒀀	xur5
-𒀀	ya10
-𒀀𒀀	ai
-𒀀𒀀	aia
-𒀀𒀀	aya
-𒀀𒀀	aye
-𒀀𒀀	ayi
-𒀀𒀀	ayu
-𒀀𒀀	ayya
-𒀀𒀀	ayye
-𒀀𒀀	ayyi
-𒀀𒀀	ayyu
-𒀀𒀀	iya
-𒀀𒀀	iyi
-𒀀𒀀	iyu
-𒀀𒀀	iyya
-𒀀𒀀	iyyi
-𒀀𒀀	iyyu
-𒀀𒀀	yav
-𒀀𒀀𒀀	ayayav
-𒀀𒀭	a4
-𒀀𒀭	am3
-𒀀𒀭	fe7
-𒀀𒀭	feg3
-𒀀𒀭	fej3
-𒀀𒀭	femv
-𒀀𒁺	ara2
-𒀀𒁺	tufe
-𒀀𒁺	tuffuru
-𒀀𒂔	eribv
-𒀀𒂔	eru4
-𒀀𒂔	erua
-𒀀𒂔	erum4
-𒀀𒂔	ummudv
-𒀀𒂔	ummuv
-𒀀𒂔𒇲	ummu3
-𒀀𒂔𒇲	ummud
-𒀀𒃼	agar3
-𒀀𒃼	ugar
-𒀀𒄠	adar
-𒀀𒄠	ildagv
-𒀀𒄩	kuar2
-𒀀𒄩	kuara2
-𒀀𒄩	ri
-𒀀𒄩	sahv
-𒀀𒄩	tuba2
-𒀀𒄩	zahv
-𒀀𒄩𒀀	sahv
-𒀀𒄩𒀀	zahv
-𒀀𒄩𒋻𒁺	girim3
-𒀀𒄩𒋻𒁺	girima3
-𒀀𒄩𒋻𒁺	girimma3
-𒀀𒄩𒋻𒁺	girin2
-𒀀𒄩𒋻𒁺	nun2
-𒀀𒄷𒋛	liq3
-𒀀𒅆	ef9
-𒀀𒅆	er2
-𒀀𒅆	era2
-𒀀𒅆	esef
-𒀀𒅆	esif3
-𒀀𒅆	fefv
-𒀀𒅆	ir2
-𒀀𒅆	ira2
-𒀀𒅆	isif2
-𒀀𒅗	uga2
-𒀀𒅗	ugu2
-𒀀𒆗	ela
-𒀀𒆗	ella
-𒀀𒆗	illu
-𒀀𒆵	akfak2
-𒀀𒆸𒆸	enigin
-𒀀𒆹	bunijv
-𒀀𒆹	buninv
-𒀀𒆹	iv
-𒀀𒇉	i7
-𒀀𒇉	id2
-𒀀𒇉	ida2
-𒀀𒇉	it2
-𒀀𒇉	ita5
-𒀀𒇉	iti5
-𒀀𒇉	itu5
-𒀀𒇉𒁲	id7
-𒀀𒇉𒃲	id6
-𒀀𒇉𒋙	azadv
-𒀀𒇉𒌓𒉣𒆠	darengal
-𒀀𒇉𒌓𒉣𒆠	ifuruengal
-𒀀𒇉𒌓𒉣𒆠	surengal
-𒀀𒇉𒌓𒉣𒆠	surgal
-𒀀𒇉𒌓𒉣𒆠	turungal
-𒀀𒇒	efer
-𒀀𒇒	esir
-𒀀𒇒	kuninv
-𒀀𒇒	sarv
-𒀀𒇒𒈣𒋙𒀀	azad
-𒀀𒈕𒈾	arin4na
-𒀀𒈕𒈾	arinav
-𒀀𒈖	agar5
-𒀀𒈖	kunigara5
-𒀀𒈝	aslumv
-𒀀𒈪𒀀	ega
-𒀀𒈲	fev
-𒀀𒉺𒁉𒋛𒀀𒂵	samanv
-𒀀𒉺𒄐𒉻𒋛𒀀	a,u,u
-𒀀𒉺𒄐𒉻𒋛𒀀	addir
-𒀀𒉺𒄐𒉻𒋛𒀀	au
-𒀀𒉺𒄐𒉻𒋛𒀀	iddir
-𒀀𒉺𒄐𒉻𒋛𒀀	samanv
-𒀀𒊕	ugu3
-𒀀𒊺𒉪	asi
-𒀀𒊺𒉪	efa
-𒀀𒊺𒉪	efe4
-𒀀𒋗𒉀	tu17
-𒀀𒋙𒉀	feg4
-𒀀𒋝	epigv
-𒀀𒋢	aktum
-𒀀𒋤	bir8
-𒀀𒋤	kafbirv
-𒀀𒋻𒀀𒀭	ebla
-𒀀𒌅𒃮𒇺	afalv
-𒀀𒌅𒃮𒇺	afar2
-𒀀𒌅𒃮𒇺	asal2
-𒀀𒌅𒃮𒇺	asar2
-𒀀𒌅𒃮𒇺	azalv
-𒀀𒌉	edamu
-𒀀𒌋𒅗	uguv
-𒀀𒍝𒀭𒈹	afkudv
-𒀀𒍤	afkiv
-𒀀𒍤	fubv
-𒀀𒍤	fumun
-𒀀𒍤	ginv
-𒀀𒍤	gugv
-𒀀𒍤	lamahufv
-𒀀𒍤	mudv
-𒀀𒍤	numunv
-𒀀𒍤	suluhuv
-𒀀𒍤	zukumv
-𒀁	aya2aya2
-𒀁	edur
-𒀁	eduru
-𒀂	agam
-𒀄	sah7
-𒀄	saha7
-𒀄	zah3
-𒀄	zaha3
-𒀅	er6
-𒀅	fef3
-𒀅	ir6
-𒀅	isif3
-𒀆	fedu3
-𒀇	amuf
-𒀇	amufa
-𒀇	emuf
-𒀈	esag
-𒀈	esaj
-𒀉	a2
-𒀉	ah5
-𒀉	ahi2
-𒀉	ed
-𒀉	et
-𒀉	ex
-𒀉	id
-𒀉	idi2
-𒀉	it
-𒀉	ix
-𒀉	te8
-𒀉	ti8
-𒀉𒀸	liri5
-𒀉𒀸	liru5
-𒀉𒀸	lirum5
-𒀉𒃣	arhuf7
-𒀉𒆗	liri4
-𒀉𒆗	liru4
-𒀉𒆗	lirum4
-𒀉𒆗	uffuv
-𒀉𒆗	usu
-𒀉𒈹	afkud2
-𒀉𒈽	afkud
-𒀉𒉺	azag2
-𒀉𒊩	arhuf6
-𒀉𒌉	arhuf5
-𒀉𒌋𒆤	afita
-𒀉𒌋𒆤	afte
-𒀉𒌓𒁺	ehe
-𒀉𒌓𒁺	ehi
-𒀉𒍝𒈽	afkudv
-𒀊	ab
-𒀊	aba
-𒀊	abba
-𒀊	afv
-𒀊	agarinv
-𒀊	ap
-𒀊	ec3
-𒀊	ef3
-𒀊	efa3
-𒀊	efev
-𒀊	eri12
-𒀊	es3
-𒀊	esa3
-𒀊	ez3
-𒀊	giraba
-𒀊	ic3
-𒀊	if7
-𒀊	iri12
-𒀊	is3
-𒀊	iz3
-𒀊	unu5
-𒀊𒄩𒍠𒃮𒄷	efsadu
-𒀊𒄩𒍠𒃮𒄷	essadu
-𒀊𒄫	girabav
-𒀊𒈹	sugal6
-𒀊𒈹	zabala6
-𒀊𒈹	zabalam6
-𒀊𒉆	absin2
-𒀋	abba2
-𒀌	agarin
-𒀌	ajarin
-𒀍	efgal
-𒀍	erigal
-𒀍	irigal
-𒀍	unugi2
-𒀍	urugal
-𒀎	agarin2
-𒀎	ajarin2
-𒀏	naffe
-𒀏	nanfe
-𒀏	nazi
-𒀏	nigin6
-𒀏	nijin6
-𒀏	nina
-𒀏	sirara
-𒀏	siraran
-𒀐	unugi
-𒀑	efemen4
-𒀑	efemin4
-𒀒	niginv
-𒀓	ze4
-𒀓	zi4
-𒀔	erimv
-𒀔	gunuv
-𒀔	gunv
-𒀔	nuv
-𒀔	sirarav
-𒀔	unugv
-𒀔	unuv
-𒀔	urugalv
-𒀔	urukv
-𒀕	ab4
-𒀕	aba4
-𒀕	eri11
-𒀕	erim5
-𒀕	erin5
-𒀕	gun4
-𒀕	guna4
-𒀕	gunu4
-𒀕	iri11
-𒀕	irigal2
-𒀕	nu7
-𒀕	sirara5
-𒀕	unu
-𒀕	unug
-𒀕	urugal2
-𒀕	uruk
-𒀕𒈹𒍝	zabalav
-𒀖	ab2
-𒀖	ap2
-𒀖	le8
-𒀖	let
-𒀖	li8
-𒀖	lid
-𒀖	lit
-𒀖	liti
-𒀖	lix
-𒀖	lixi
-𒀖	rem2
-𒀖	reme2
-𒀖	rim2
-𒀖	rimu2
-𒀖𒆪	munuv
-𒀖𒆪	nagadv
-𒀖𒆪	udul
-𒀖𒆪	unu3
-𒀖𒆪	unud
-𒀖𒆪	utul
-𒀖𒇻	udul10
-𒀖𒇻	utul10
-𒀖𒊮	fagv
-𒀖𒊮	femv
-𒀖𒊮	girv
-𒀖𒊮	kirv
-𒀖𒊮	libifv
-𒀖𒊮	lipifv
-𒀖𒊮	ubv
-𒀗	lilis
-𒀗	liliz
-𒀘	fem5
-𒀘	kir6
-𒀘	qir6
-𒀙	fem4
-𒀙	meze
-𒀙	ub6
-𒀚	fagv
-𒀚	fem3
-𒀚	gir9
-𒀚	kir2
-𒀚	kiri9
-𒀚	libif
-𒀚	lipif
-𒀚	ub3
-𒀛	fagv
-𒀛	fem6
-𒀛	girv
-𒀛	kirv
-𒀛	libifv
-𒀛	ub5
-𒀛	uba5
-𒀜	ab3
-𒀜	aba3
-𒀜	ad
-𒀜	ada
-𒀜	ap3
-𒀜	at
-𒀜	ax
-𒀜𒂍	adkidv
-𒀜𒂍	akkilv
-𒀜𒆤	adkid
-𒀜𒆤	akkil2
-𒀜𒆪	akkilv
-𒀝	a5
-𒀝	ag
-𒀝	aj
-𒀝	ak
-𒀝	aka
-𒀝	akiv
-𒀝	aq
-𒀝	aqa
-𒀝	fa5
-𒀝	ke3
-𒀝	ki3
-𒀝	kid3
-𒀝	me6
-𒀝	na3
-𒀝	ra6
-𒀞	me3
-𒀠	al
-𒀠	ala3
-𒀠	il10
-𒀠	mah2
-𒀠	maha2
-𒀠𒊺	ilv
-𒀡	bal3
-𒀢	lidim
-𒀣	gifbar
-𒀣	gifmaf
-𒀣	jefmaf
-𒀤	hibira
-𒀥	dubal
-𒀦	bal4
-𒀦	dubal2
-𒀧	il6
-𒀨	fufbar
-𒀨	fufmaf
-𒀨	hibis2
-𒀨	hibiz2
-𒀩	al2
-𒀩	alag
-𒀩	alaj
-𒀩	alala
-𒀩	alam
-𒀩	alan
-𒀩	belili
-𒀩	bifeba2
-𒀩	bifebi2
-𒀩	kaffeba2
-𒀩	kaffebi2
-𒀪	,
-𒀪	,a
-𒀪	,e
-𒀪	,i
-𒀪	,u
-𒀪	a,
-𒀪	ah4
-𒀪	e,
-𒀪	eh2
-𒀪	i,
-𒀪	ih2
-𒀪	u,
-𒀪	uh5
-𒀪	umun4
-𒀫	amar
-𒀫	car2
-𒀫	cur
-𒀫	curu
-𒀫	mar2
-𒀫	mara2
-𒀫	marad
-𒀫	surv
-𒀫	zur
-𒀫𒁕	marad2
-𒀫𒌓	marduk
-𒀬	disgur
-𒀬	sifkur
-𒀬	siskur
-𒀬	sizkur
-𒀬𒀬	sifkur2
-𒀬𒀬	siskur2
-𒀬𒀬	sizkur2
-𒀭	a11
-𒀭	am6
-𒀭	an
-𒀭	ana2
-𒀭	anu
-𒀭	ca3
-𒀭	d
-𒀭	dalhamunv
-𒀭	der
-𒀭	dibur
-𒀭	digir
-𒀭	dijir
-𒀭	dimer
-𒀭	dimir
-𒀭	dimmer
-𒀭	diner
-𒀭	dingir
-𒀭	dingira
-𒀭	dinir
-𒀭	dir3
-𒀭	effu2
-𒀭	el3
-𒀭	fubul
-𒀭	il3
-𒀭	ila
-𒀭	ili
-𒀭	ilu
-𒀭	le4
-𒀭	sa8
-𒀭	usanv
-𒀭	za5
-𒀭𒀀𒇉	ita4
-𒀭𒀀𒇉	iti4
-𒀭𒀀𒇉	itu4
-𒀭𒀭	abv
-𒀭𒀭	nab3
-𒀭𒀭	namv
-𒀭𒀯	fuhubv
-𒀭𒀸𒀀𒀭	tilla4
-𒀭𒀸𒀭	barzil
-𒀭𒀸𒀭	tilla2
-𒀭𒀹𒀭	tilla5
-𒀭𒁈	kunigara
-𒀭𒁹𒀭	tilla3
-𒀭𒁺𒀭	affan
-𒀭𒄙	usanv
-𒀭𒄛	usanv
-𒀭𒄷𒈪𒅎	anzuv
-𒀭𒄷𒈪𒅎	gunv
-𒀭𒅎	kutrav
-𒀭𒅎	qutrav
-𒀭𒅎𒂂	anzu
-𒀭𒅎𒂂	anzud
-𒀭𒅎𒈪	anzu2
-𒀭𒅎𒈪	anzud2
-𒀭𒈨𒌍	ili7
-𒀭𒈲	kunigara2
-𒀭𒈹𒀊	zabalav
-𒀭𒈹𒀕	zabalav
-𒀭𒈾	anna
-𒀭𒈾	nagga
-𒀭𒈾	nanga5
-𒀭𒈾	niggi
-𒀭𒈾	niggin
-𒀭𒉀	nanibgal
-𒀭𒊨	cil3
-𒀭𒊨	cillu
-𒀭𒊩𒌆𒅁	ligidbav
-𒀭𒊺𒉀	nanibgal2
-𒀭𒋀𒆠	nanna2
-𒀭𒌅	kunigara3
-𒀭𒍠	uzugv
-𒀮	nab
-𒀮	nap
-𒀮	tillav
-𒀯	fuhub2
-𒀯	fun2
-𒀯	kunga3
-𒀯	kungi3
-𒀯	mul
-𒀯	mulu
-𒀯	munv
-𒀯	nap2
-𒀯	suhub2
-𒀰	dalhamun5
-𒀱	dalhamun4
-𒀲	anfe
-𒀲	anfed
-𒀲	anfi
-𒀲	anfu
-𒀲	fakan3
-𒀲	sumugan
-𒀲𒀭	fakan4
-𒀲𒀴	du25
-𒀲𒀴	dur3
-𒀲𒀴	duru3
-𒀲𒀴	fagginv
-𒀲𒀴	fakkan6
-𒀲𒅆𒂠	dusi2
-𒀲𒅆𒂠	dussa2
-𒀲𒅆𒂠	dusu2
-𒀲𒆳	sisiv
-𒀲𒆳𒊏	sisi
-𒀲𒉺	anfev
-𒀲𒉺	anfuv
-𒀲𒉺	fakanv
-𒀲𒉺	sumuganv
-𒀲𒊩	eme6
-𒀲𒍑	durv
-𒀳	abfin3
-𒀳	absin3
-𒀳	apin
-𒀳	apina
-𒀳	bin
-𒀳	engar
-𒀳	engara
-𒀳	eref4
-𒀳	erif4
-𒀳	pin
-𒀳	uf8
-𒀳	ur11
-𒀳	uru4
-𒀴	arad
-𒀴	arda
-𒀴	er3
-𒀴	erad
-𒀴	eri3
-𒀴	eru
-𒀴	erum
-𒀴	fubur2
-𒀴	ir3
-𒀴	irda
-𒀴	ki
-𒀴	nintah2
-𒀴	nintav
-𒀴	nita2
-𒀴	nitah2
-𒀴	subarrumv
-𒀴	suburv
-𒀴	urda
-𒀴	urdu
-𒀴	war3
-𒀴	wardu
-𒀴𒆪	galav
-𒀴𒊏	era
-𒀵	arad2
-𒀵	er11
-𒀵	ge24
-𒀵	geme3
-𒀵	geref3
-𒀵	girif3
-𒀵	ir11
-𒀵	jeref
-𒀵	kiraf
-𒀵	nitav
-𒀵	urda2
-𒀵	urdu2
-𒀶	arkab2
-𒀶𒅁	arkabv
-𒀸	1af
-𒀸	1afc
-𒀸	1iku
-𒀸	ac3
-𒀸	af
-𒀸	afa
-𒀸	afc
-𒀸	affa
-𒀸	ana3
-𒀸	as3
-𒀸	az3
-𒀸	dal3
-𒀸	def2
-𒀸	del
-𒀸	dele
-𒀸	deli
-𒀸	dif2
-𒀸	dil
-𒀸	dili
-𒀸	ef18
-𒀸	ef20
-𒀸	fup2
-𒀸	ge15
-𒀸	gef4
-𒀸	ikuc
-𒀸	in6
-𒀸	ina
-𒀸	liri2
-𒀸	liru2
-𒀸	lirum2
-𒀸	makaf2
-𒀸	makkaf2
-𒀸	ram2
-𒀸	rim5
-𒀸	ru3
-𒀸	rum
-𒀸	sagtag
-𒀸	sagtak
-𒀸	sajtak
-𒀸	salugub
-𒀸	santa
-𒀸	santag
-𒀸	santak
-𒀸	simed
-𒀸	tal3
-𒀸	tef
-𒀸	til4
-𒀸	xil
-𒀸	zuv
-𒀸𒀸	didli
-𒀸𒀸	man3
-𒀸𒀸	min5
-𒀸𒀸𒀸	ef6
-𒀸𒄱𒄄	afgi
-𒀸𒄱𒄄	aski
-𒀸𒋩	affur
-𒀹	12iku
-𒀹	1aft
-𒀹	1aftc
-𒀹	af11
-𒀹	aft
-𒀹	def5
-𒀹	del4
-𒀹	dele4
-𒀹	dil4
-𒀹	dili4
-𒀹	ef18
-𒀹	ge23
-𒀹	if8
-𒀹	sagtag3
-𒀹	sagtak3
-𒀹	sajtak3
-𒀹	santa3
-𒀹	santag3
-𒀹	santak3
-𒀹	ubu
-𒀹	upuv
-𒀹	uzaglal
-𒀻	gafmu
-𒀼	ef16
-𒀼	fufur
-𒀼𒀸	limmu4
-𒀼𒀸	limu4
-𒀼𒀼	af9
-𒀼𒀼𒀸	imin3
-𒀼𒀼𒀸	imina3
-𒀼𒀼𒀸	umun9
-𒀼𒀼𒋰	ussa3
-𒀼𒀼𒋰	ussu3
-𒀼𒋰	ia9
-𒀽	fufur2
-𒀽	kad8
-𒀾	ac2
-𒀾	af2
-𒀾	afa2
-𒀾	ao
-𒀾	as2
-𒀾	asa2
-𒀾	az2
-𒀾	baef
-𒀾	banef
-𒀾	daf3
-𒀾	deffu
-𒀾	taf3
-𒀾	ud2
-𒀾	udeffu
-𒀾	ut2
-𒀾	utu5
-𒀾𒃼	efgar
-𒀾𒌋	banlimmu
-𒀿	afgab
-𒀿	erib
-𒀿	figagu
-𒀿	fikangu
-𒀿	irib
-𒁀	ba
-𒁀	be4
-𒁀	bi6
-𒁀	libit
-𒁀	pa2
-𒁀	wa2
-𒁁	ba9
-𒁁	bad
-𒁁	bada
-𒁁	bara4
-𒁁	bat
-𒁁	bata
-𒁁	bax
-𒁁	be
-𒁁	bi4
-𒁁	bid2
-𒁁	bit2
-𒁁	cic
-𒁁	dihi
-𒁁	dim7
-𒁁	edim
-𒁁	ef7
-𒁁	idin
-𒁁	mat2
-𒁁	me4
-𒁁	med
-𒁁	met
-𒁁	mex
-𒁁	mit
-𒁁	miti
-𒁁	mitu
-𒁁	mix
-𒁁	mud2
-𒁁	mut2
-𒁁	pad2
-𒁁	pat2
-𒁁	pav
-𒁁	pax2
-𒁁	pe3
-𒁁	pet2
-𒁁	pi3
-𒁁	pid2
-𒁁	pit2
-𒁁	qit3
-𒁁	sugin
-𒁁	sungin
-𒁁	ti5
-𒁁	tile
-𒁁	ulal
-𒁁	xil2
-𒁁	zar5
-𒁁	zara5
-𒁁	zaz
-𒁁	zis
-𒁁	ziz
-𒁁	zu4
-𒁁	zuru9
-𒁁𒀸	zar6
-𒁁𒀸	zara6
-𒁁𒀸	zuru10
-𒁁𒁁	dabda2
-𒁁𒅆𒁁	buruv
-𒁁𒅆𒁁	burv
-𒁁𒅆𒁁	gurinv
-𒁁𒅆𒁁	gurun2
-𒁁𒅆𒁁	kurunv
-𒁁𒆜	sagmaf
-𒁁𒆜	sajmaf
-𒁁𒆜	zanbur
-𒁁𒇽	adv
-𒁁𒈪	adama
-𒁁𒈪	adamu
-𒁁𒈪	mudgi
-𒁁𒌓	lugud
-𒁂	bag3
-𒁂	bak3
-𒁃	allura
-𒁃	alurv
-𒁃	bahar2
-𒁃	lil7
-𒁃	lillu
-𒁃	muftaptin
-𒁃	nunurra
-𒁃	nunurru
-𒁄	bal
-𒁄	bala
-𒁄	balak
-𒁄	bul3
-𒁄	kulv
-𒁄	pal
-𒁄	pala4
-𒁄	pul3
-𒁅	minbulugv
-𒁆	balag
-𒁆	balaj
-𒁆	bulug5
-𒁆	buluj5
-𒁆	bulunv
-𒁆	bum2
-𒁆	gud10
-𒁆	gudu10
-𒁆	lumha
-𒁆	takav
-𒁆𒀀	hurinv
-𒁆𒈜	tegi
-𒁆𒈜	tigi
-𒁆𒈜	tigu
-𒁆𒌉	zabitum
-𒁇	ba15
-𒁇	bar
-𒁇	bara
-𒁇	bare
-𒁇	par2
-𒁇	para2
-𒁇	sutu
-𒁇	war
-𒁇𒀭	kunga2
-𒁇𒀭	kungi2
-𒁇𒂔	bahar4
-𒁇𒄷𒆕	nunmeli
-𒁈	bar2
-𒁈	bara2
-𒁈	barag
-𒁈	fa23
-𒁈	far6
-𒁈	fara
-𒁈	par6
-𒁈	para10
-𒁈	parag
-𒁈𒉽𒉽	titab2
-𒁉	be2
-𒁉	bi
-𒁉	biz
-𒁉	dugv
-𒁉	ebirv
-𒁉	efemen5
-𒁉	efemin5
-𒁉	epir2
-𒁉	fa21
-𒁉	fu13
-𒁉	gaf
-𒁉	huburv
-𒁉	ka8
-𒁉	kac2
-𒁉	kaf
-𒁉	kas2
-𒁉	pe2
-𒁉	pi2
-𒁉	sa18
-𒁉	siris4
-𒁉	su15
-𒁉𒀀𒋤	kafbir
-𒁉𒀀𒋤	kafbir8
-𒁉𒀀𒋤	ulufinv
-𒁉𒀾	kafulufinv
-𒁉𒀾𒀀𒀭	kafulufin
-𒁉𒀾𒀭	kafulufin3
-𒁉𒀾𒀭𒈾	kafulufin2
-𒁉𒁯	lungav
-𒁉𒁷	kurun
-𒁉𒈜	faqa
-𒁉𒈜	faqu
-𒁉𒈜	faqum
-𒁉𒈜	kufum
-𒁉𒈪	kurun5
-𒁉𒈪	siris5
-𒁉𒌑𒊓	dida
-𒁉𒌑𒊓	kafdida
-𒁉𒌑𒊓	kafpihu
-𒁉𒌑𒊓	kafpihu4
-𒁉𒍑𒊓	kafdida2
-𒁉𒍑𒊓	kafpihu3
-𒁋	bappir3
-𒁋	bappira3
-𒁋	lungav
-𒁌	fembi3
-𒁌	fimbi3
-𒁍	bu
-𒁍	bur12
-𒁍	dim13
-𒁍	dul10
-𒁍	dur7
-𒁍	fafki
-𒁍	fafku
-𒁍	fer2
-𒁍	fir2
-𒁍	fud2
-𒁍	gazibu
-𒁍	gazimbi
-𒁍	gazinbi
-𒁍	gazinbu
-𒁍	gi27
-𒁍	gid2
-𒁍	gida2
-𒁍	gidi3
-𒁍	gidim3
-𒁍	gim7
-𒁍	git2
-𒁍	gix2
-𒁍	guz2
-𒁍	ildumv
-𒁍	kid10
-𒁍	kim3
-𒁍	kit10
-𒁍	madal
-𒁍	madla
-𒁍	madlu
-𒁍	malla
-𒁍	mudla
-𒁍	mudlu
-𒁍	mudra3
-𒁍	mudru3
-𒁍	mudul
-𒁍	mulla
-𒁍	mullu
-𒁍	nun3
-𒁍	pi8
-𒁍	pu
-𒁍	qid2
-𒁍	qit2
-𒁍	ra5
-𒁍	ser2
-𒁍	sir2
-𒁍	siv
-𒁍	su13
-𒁍	sud4
-𒁍	suf3
-𒁍	sugv
-𒁍	surv
-𒁍	tur8
-𒁎	sirsir
-𒁏	gutir
-𒁏	kide
-𒁐	unu12
-𒁑	bu9
-𒁑	bulug
-𒁑	buluj
-𒁑	magar
-𒁑	magara
-𒁑	mangara
-𒁑	muf6
-𒁑	nagarv
-𒁑	nijinv
-𒁑𒉄	minbulugv
-𒁒	fembulug
-𒁒	fimbulug
-𒁒	mebulug2
-𒁒	menbulug2
-𒁒	minbulug2
-𒁓	bur
-𒁓	buru
-𒁓	limv
-𒁓	pur
-𒁓	puru
-𒁔	bal2
-𒁔	bu8
-𒁔	bul2
-𒁔	bulug2
-𒁔	bur2
-𒁔	buru2
-𒁔	du9
-𒁔	dun5
-𒁔	fum5
-𒁔	pul2
-𒁔	su16
-𒁔	sun5
-𒁔	ufu
-𒁔	ufum
-𒁔𒁔	bubbur
-𒁕	av
-𒁕	da
-𒁕	div
-𒁕	du20
-𒁕	idi3
-𒁕	le10
-𒁕	li10
-𒁕	qab3
-𒁕	ta2
-𒁕	xa
-𒁕𒍑	gabrav
-𒁕𒍑	ragabv
-𒁖	bar3
-𒁖	bara3
-𒁖	barag2
-𒁖	da8
-𒁖	dag
-𒁖	dak
-𒁖	daq
-𒁖	ku12
-𒁖	lu10
-𒁖	par3
-𒁖	para3
-𒁖	tag2
-𒁖	tak2
-𒁖	taq2
-𒁖	xak
-𒁖𒆨	fihumv
-𒁗	massa2
-𒁘	garim2
-𒁘	jarim2
-𒁙	faran
-𒁚	hara4
-𒁚	haru4
-𒁚	harv
-𒁜	akan
-𒁜	akani
-𒁜	harav
-𒁜	kisim7
-𒁜	massa
-𒁜	subv
-𒁜	ubur
-𒁝	kef7
-𒁝	kifi7
-𒁞	kef8
-𒁞	kifi8
-𒁞	kirim
-𒁞	kisim4
-𒁞	kisiv
-𒁟	udul5
-𒁟	utul5
-𒁠	hulum3
-𒁠	hunin
-𒁡	ubur3
-𒁢	ubur4
-𒁣	gabar2
-𒁣	kabar2
-𒁣	pav
-𒁤	lahta6
-𒁤	lahtan6
-𒁥	kisimv
-𒁥	ubur2
-𒁦	amaf
-𒁦	amafa
-𒁦	harav
-𒁦	kisim3
-𒁦	ua4
-𒁦	udul3
-𒁦	utua2
-𒁦	utul3
-𒁦	utuwa2
-𒁧	hulum
-𒁨	furin4
-𒁨	furun4
-𒁨	ge28
-𒁩	rapiku
-𒁩	rapiqu
-𒁪	kisim2
-𒁫	zibin
-𒁬	faran2
-𒁬	farin
-𒁬	furin5
-𒁬	furun5
-𒁬	hara5
-𒁬	harub
-𒁬	kef9
-𒁬	kifi9
-𒁬	kisim
-𒁬	zibin2
-𒁭	udul6
-𒁭	utua
-𒁭	utul6
-𒁭	utuwa
-𒁮	da4
-𒁮	dam
-𒁮	dama
-𒁮	dum3
-𒁮	lam3
-𒁮	ta4
-𒁮	tam2
-𒁮	tum10
-𒁮	xa4
-𒁮	xam
-𒁯	daf4
-𒁯	dar
-𒁯	dav
-𒁯	dir2
-𒁯	gun3
-𒁯	gunu3
-𒁯	guv
-𒁯	tar2
-𒁯	tir3
-𒁯	xar2
-𒁯	xir4
-𒁰	dar3
-𒁰	dara3
-𒁰	durah
-𒁰	tar3
-𒁰	tara3
-𒁰	tarah
-𒁰	xar3
-𒁱	dar4
-𒁱	dara4
-𒁱	durahv
-𒁱	gana6
-𒁱	ganam6
-𒁱	inna
-𒁱	lahar2
-𒁱	lahrum2
-𒁱	mudru4
-𒁱	nina2
-𒁱	ninnav
-𒁱	tarahv
-𒁱	u10
-𒁱	ua2
-𒁲	de
-𒁲	di
-𒁲	duv
-𒁲	fa18
-𒁲	ful3
-𒁲	oa2
-𒁲	sa2
-𒁲	sal2
-𒁲	salagud
-𒁲	salgud
-𒁲	salim
-𒁲	se8
-𒁲	si8
-𒁲	silim
-𒁲	silima
-𒁲	siliv
-𒁲	sim3
-𒁲	sisav
-𒁲	te10
-𒁲	ti4
-𒁲	xe
-𒁲	xi
-𒁲𒁲	sadu
-𒁳	dab
-𒁳	daba
-𒁳	dabe
-𒁳	dap
-𒁳	deb
-𒁳	dib
-𒁳	dibi
-𒁳	dip
-𒁳	div
-𒁳	dubba
-𒁳	dul8
-𒁳	nu12
-𒁳	teb
-𒁳	tep
-𒁳	tib
-𒁳	tip
-𒁳	xab3
-𒁳	xap3
-𒁳	xeb
-𒁳	xep
-𒁳	xib
-𒁳	xip
-𒁴	di11
-𒁴	dim
-𒁴	dum4
-𒁴	mun3
-𒁴	tam3
-𒁴	tem
-𒁴	ti3
-𒁴	tim
-𒁴	tum8
-𒁴	xem
-𒁴	xim
-𒁵	gakkul2
-𒁵	kakkul2
-𒁵	mun
-𒁵	munu
-𒁶	dem2
-𒁶	dim2
-𒁶	dima2
-𒁶	div
-𒁶	fidi
-𒁶	fidim
-𒁶	filamv
-𒁶	fitalamv
-𒁶	fitim
-𒁶	fitlam
-𒁶	ge18
-𒁶	gem
-𒁶	gen7
-𒁶	gi18
-𒁶	gim
-𒁶	gimi
-𒁶	gin7
-𒁶	ke5
-𒁶	ki5
-𒁶	kim
-𒁶	kin8
-𒁶	mufda
-𒁶	mufdam
-𒁶	mufdama
-𒁶	qim
-𒁶	tam6
-𒁶	xem2
-𒁶	xim2
-𒁷	dan5
-𒁷	den
-𒁷	di2
-𒁷	din
-𒁷	dini
-𒁷	gurun8
-𒁷	idinv
-𒁷	kurun2
-𒁷	ten2
-𒁷	ti2
-𒁷	tilv
-𒁷	tim3
-𒁷	tin
-𒁷	xin
-𒁷𒊺𒉪	babilav
-𒁷𒊺𒉪	dintir
-𒁷𒊺𒉪	gamun
-𒁸	sagkurun
-𒁹	1barig
-𒁹	1bariga
-𒁹	1barigac
-𒁹	1barigc
-𒁹	1dif
-𒁹	1difc
-𒁹	af10
-𒁹	ana
-𒁹	anv
-𒁹	barigc
-𒁹	daf2
-𒁹	def
-𒁹	dif
-𒁹	difa
-𒁹	difc
-𒁹	duf2
-𒁹	ef4
-𒁹	fantag
-𒁹	fantak
-𒁹	gala10
-𒁹	ge3
-𒁹	gef2
-𒁹	gefta
-𒁹	gi3
-𒁹	gif2
-𒁹	if4
-𒁹	il4
-𒁹	ili6
-𒁹	jef2
-𒁹	jif2
-𒁹	m
-𒁹	makaf
-𒁹	makkaf
-𒁹	muf7
-𒁹	nigida
-𒁹	sajtak4
-𒁹	salubug2
-𒁹	salugub2
-𒁹	sandak4
-𒁹	santa4
-𒁹	santag4
-𒁹	santak4
-𒁹	taf2
-𒁹	tal4
-𒁹	tif
-𒁹	til5
-𒁹	tiz
-𒁹	uf9
-𒁹	xif
-𒁹𒁯	afdarv
-𒁹𒁯	uvdifgun3
-𒁹𒁹𒁹	ef5
-𒁹𒁹𒁹	efa5
-𒁹𒁹𒁹𒌋𒌋	effaba
-𒁹𒁹𒁹𒌋𒌋	effana
-𒁹𒁹𒁹𒌋𒌋	iffebu
-𒁹𒁹𒁹𒌍	iffebuv
-𒁺	ar6
-𒁺	ara6
-𒁺	aragub
-𒁺	de6
-𒁺	di6
-𒁺	du
-𒁺	dulv
-𒁺	er10
-𒁺	fa4
-𒁺	fe13
-𒁺	ge13
-𒁺	gen
-𒁺	gim6
-𒁺	gin
-𒁺	ginav
-𒁺	gir7
-𒁺	gub
-𒁺	guba
-𒁺	gubu
-𒁺	gup
-𒁺	im6
-𒁺	ir10
-𒁺	jen
-𒁺	jim6
-𒁺	jin
-𒁺	kaf5
-𒁺	kim6
-𒁺	kin7
-𒁺	kub
-𒁺	kup
-𒁺	kurv
-𒁺	kuv
-𒁺	lah6
-𒁺	men3
-𒁺	miv
-𒁺	nav
-𒁺	qub
-𒁺	qup
-𒁺	ra2
-𒁺	re6
-𒁺	ri6
-𒁺	tu3
-𒁺	tum2
-𒁺	tuma2
-𒁺	tumu2
-𒁺	ur8
-𒁺	xu3
-𒁺𒁺	erv
-𒁺𒁺	fuv
-𒁺𒁺	gidv
-𒁺𒁺	lah5
-𒁺𒁺	laha5
-𒁺𒁺	lalah2
-𒁺𒁺	rahv
-𒁺𒁺𒁺𒁺	fuv
-𒁺𒁺𒁺𒁺	lahv
-𒁺𒁺𒁺𒁺	lalahv
-𒁺𒁺𒁺𒁺	rahv
-𒁺𒁺𒁺𒁺	rev
-𒁺𒁺𒁺𒁺	subv
-𒁺𒁺𒁺𒁺	sugv
-𒁺𒁺𒁺𒁺	suv
-𒁺𒄸	rig12
-𒁺𒄸	rige12
-𒁻	la4
-𒁻	lah4
-𒁻	laha4
-𒁻	lalah
-𒁻	re7
-𒁻	ri7
-𒁻	su8
-𒁻	sub2
-𒁻	sug2
-𒁻	sup2
-𒁻𒁻	fuv
-𒁻𒁻	lahv
-𒁻𒁻	rahv
-𒁻𒁻	rev
-𒁻𒁻	subv
-𒁻𒁻	sugv
-𒁻𒁻	suv
-𒁼	fuhuf
-𒁼	gim5
-𒁼	gir6
-𒁼	giri6
-𒁼	ifdu
-𒁼	ifdumv
-𒁼	im5
-𒁼	kas5
-𒁼	kim5
-𒁼	suh6
-𒁼	suhuf
-𒁼𒁼	gigri
-𒁽	alik
-𒁽	gim4
-𒁽	gir5
-𒁽	giri5
-𒁽	girim2
-𒁽	im2
-𒁽	ka7
-𒁽	kaf4
-𒁽	kaku
-𒁽	kamaf
-𒁽	kas4
-𒁽	kim4
-𒁽	lah7
-𒁽	lasimu
-𒁽	rav
-𒁽	rim4
-𒁽𒀀	gan3
-𒁽𒀀	gana3
-𒁽𒁽	fuv
-𒁽𒁽	gigri2
-𒁽𒁽	lah7
-𒁽𒁽	rahv
-𒁽𒁽	rev
-𒁽𒁽	subv
-𒁽𒁽	sugv
-𒁽𒁽	suv
-𒁾	dab4
-𒁾	deh
-𒁾	dehi
-𒁾	dih
-𒁾	dub
-𒁾	duba
-𒁾	dubba
-𒁾	dubu
-𒁾	dup
-𒁾	fen4
-𒁾	kifib3
-𒁾	le,um
-𒁾	mebulug3
-𒁾	menbulug3
-𒁾	mes2
-𒁾	samag
-𒁾	simig
-𒁾	sumug
-𒁾	tehe
-𒁾	tehi
-𒁾	tub
-𒁾	tup
-𒁾	urud2
-𒁾	urudu2
-𒁾	xub
-𒁾	xup
-𒁾	zamug
-𒁾𒉄	dibira
-𒁾𒉄	tabira
-𒁾𒉄	tebiru
-𒁾𒉄	tibira
-𒁿	gaz3
-𒂀	dim5
-𒂀	dub2
-𒂀	duba2
-𒂀	dubu2
-𒂀	dup2
-𒂀	sagkurini
-𒂀	tig3
-𒂀	tu16
-𒂀	tub2
-𒂀	tunv
-𒂀	tup2
-𒂀	xub2
-𒂁	curcub
-𒂁	dug
-𒂁	duk
-𒂁	duka
-𒂁	duq
-𒂁	ebir
-𒂁	epig2
-𒂁	epir
-𒂁	fikin2
-𒂁	gurin
-𒂁	gurun7
-𒂁	kurin
-𒂁	kurum10
-𒂁	kurun3
-𒂁	lix2
-𒂁	lud
-𒂁	lum3
-𒂁	lumu3
-𒂁	lut
-𒂁	lutu
-𒂁	lux
-𒂁	luxu
-𒂁	si14
-𒂁	tug3
-𒂁	tuk3
-𒂁	tuq3
-𒂁	ulud
-𒂁	urcub
-𒂁	urrub
-𒂁	ursub
-𒂁	urzub
-𒂁	zurzub
-𒂁𒁓	baharv
-𒂁𒂁	lumv
-𒂁𒋡𒁓𒈾	bahar5
-𒂂	dugud
-𒂂	duguda
-𒂂	duguv
-𒂂	dukudv
-𒂂	gi25
-𒂂	ji25
-𒂂	kaptu
-𒂂	qaptu
-𒂃	duh
-𒂄	du24
-𒂄	dun
-𒂄	duna
-𒂄	dur9
-𒂄	duru9
-𒂄	fah2
-𒂄	fahan3
-𒂄	ful
-𒂄	sah3
-𒂄	su17
-𒂄	sul
-𒂄	tun4
-𒂄	zu7
-𒂄𒉈𒌉	zahdav
-𒂄𒌉	zahdav
-𒂅	du5
-𒂅	dug5
-𒂅	dulv
-𒂅	dun3
-𒂅	su18
-𒂅	sug5
-𒂅	tu18
-𒂅	tug8
-𒂅	tun3
-𒂅	tuna3
-𒂅	xu
-𒂆	aga3
-𒂆	aja3
-𒂆	ge11
-𒂆	gi11
-𒂆	gig4
-𒂆	gij4
-𒂆	gim2
-𒂆	gin2
-𒂆	gina2
-𒂆	puf4
-𒂆𒍑	agaus2
-𒂆𒍑	ukuuf
-𒂇	aga
-𒂇	agu
-𒂇	ir17
-𒂇	mer
-𒂇	mere
-𒂇	migir
-𒂇	mir
-𒂇	miri
-𒂇	nigir
-𒂇	nijir
-𒂇	nimgir
-𒂇	nimirv
-𒂇	ten3
-𒂇	tin3
-𒂇	uku
-𒂇𒍑	ukuf
-𒂇𒍝	nirv
-𒂈	dul4
-𒂈	dun4
-𒂈	fudul4
-𒂈	fudun4
-𒂈	futul4
-𒂈	futun4
-𒂈	migir2
-𒂈	nigir2
-𒂈	nijir2
-𒂈	nimgir2
-𒂈	tul6
-𒂉	dur2
-𒂉	duru2
-𒂉	durum2
-𒂉	durun
-𒂉	duruna
-𒂉	tur7
-𒂉	xur2
-𒂊	e
-𒂊	eg2
-𒂊	eki
-𒂊	furuv
-𒂊	i15
-𒂊	ig2
-𒂊	yi3
-𒂊𒋤𒄽	furuv
-𒂊𒋤𒄽	kuru
-𒂊𒌈	furuv
-𒂊𒌈	gur21
-𒂊𒌈	guru21
-𒂊𒌈	kur14
-𒂊𒌈	kuru14
-𒂊𒌈	kurul14
-𒂊𒌈𒃡	guruv
-𒂊𒌈𒃡	kurulv
-𒂋	pav
-𒂌	hilibu
-𒂍	,a3
-𒂍	a,3
-𒂍	a14
-𒂍	bed
-𒂍	bet
-𒂍	betu
-𒂍	bid
-𒂍	bit
-𒂍	biti
-𒂍	bitu
-𒂍	bix
-𒂍	e,3
-𒂍	e2
-𒂍	iski
-𒂍	pet
-𒂍	pid
-𒂍	pit
-𒂍	pix
-𒂍𒀀	e,i
-𒂍𒀀	e,u
-𒂍𒀀	eduruv
-𒂍𒀭𒊺𒉀	ingara
-𒂍𒄑𒌆𒉿𒀭𒊺𒉀	ingara
-𒂍𒆠𒋧𒂵	eurre
-𒂍𒆠𒋧𒂵	la
-𒂍𒆳𒁁	arala
-𒂍𒆳𒁁	arali
-𒂍𒈂𒀀	ennu
-𒂍𒈪	itimav
-𒂍𒉣	agrun
-𒂍𒉣	agrunav
-𒂍𒉣	agruv
-𒂍𒉣	e2gar6
-𒂍𒊩	amav
-𒂍𒊩	amev
-𒂍𒊺	esagv
-𒂍𒋞	egar
-𒂍𒋞	igar
-𒂍𒋞	ingar
-𒂍𒍑𒁍𒁕	aflug
-𒂍𒍑𒁍𒁕	arah4
-𒂍𒍑𒁍𒁕	araha
-𒂎	edakuav
-𒂏	egarav
-𒂏	ejarav
-𒂏	jalgav
-𒂐	gagigv
-𒂐	itimav
-𒂑	amav
-𒂑	arhufv
-𒂑	emev
-𒂑	ufv
-𒂑	urv
-𒂒	arahv
-𒂒	esagv
-𒂒	usiv
-𒂓	sadv
-𒂓	ulav
-𒂔	bilv
-𒂔	bir4
-𒂔	dinv
-𒂔	eden
-𒂔	edena
-𒂔	edimv
-𒂔	edin
-𒂔	edina
-𒂔	eru5
-𒂔	erua2
-𒂔	girv
-𒂔	gurv
-𒂔	idenv
-𒂔	la8
-𒂔	rabita
-𒂔	ri10
-𒂔	ribv
-𒂔	ru6
-𒂕	eger
-𒂕	egera
-𒂕	egir
-𒂕	ejer
-𒂕	ejera
-𒂕	ejir
-𒂕	lumhav
-𒂕	tum13
-𒂖	dam0
-𒂖	ef14
-𒂖	el
-𒂖	ele2
-𒂖	il5
-𒂖	ili5
-𒂖	ram0
-𒂖	sikil
-𒂗	adv
-𒂗	amv
-𒂗	en
-𒂗	ena
-𒂗	eni
-𒂗	enu
-𒂗	in4
-𒂗	ru12
-𒂗	uru16
-𒂗	urunv
-𒂗𒄀	engizv
-𒂗𒆠	tungal2
-𒂗𒆠	tunjal2
-𒂗𒆤	ellil
-𒂗𒆤	enlil2
-𒂗𒆤	illil
-𒂗𒆤	nibri
-𒂗𒆤	nibru
-𒂗𒆪𒀀	mudru2
-𒂗𒇷	ensiv
-𒂗𒈦𒆕	mafda4
-𒂗𒈨𒀜𒆬	fennu
-𒂗𒈨𒀭𒈹	ukurrim
-𒂗𒈨𒄀	engiz
-𒂗𒈨𒇬	murub3
-𒂗𒈨𒇷	ensi
-𒂗𒈨𒇷	feflam2
-𒂗𒈨𒈬	endib
-𒂗𒈨𒈬	endub
-𒂗𒈨𒍣𒀭𒈾	endib
-𒂗𒉡𒉭𒍣𒀭𒌓	nunuzziv
-𒂗𒉭𒁶	ennigi2
-𒂗𒉭𒍣𒀭𒋀𒆠	zirru
-𒂗𒉭𒍣𒀭𒌓	nunuzzi
-𒂗𒉭𒍣𒀭𒌓	nuzzi
-𒂗𒉽𒅊𒉣𒈨𒂬	enkum
-𒂗𒊩𒈨𒉭𒍣𒀭𒋀𒆠	zirruv
-𒂗𒋀	suruen
-𒂗𒋾	ebeh
-𒂗𒋾	ebih
-𒂗𒍪	sin3
-𒂗𒍪	suen
-𒂗𒍪	suena
-𒂗𒍪	tungal
-𒂗𒍪	zuen
-𒂗𒍪	zuena
-𒂙	bar8
-𒂙	bur14
-𒂙	buru14
-𒂙	ebur
-𒂙	eburuv
-𒂙	efgiri2
-𒂙	efkiri2
-𒂙	enkar
-𒂙	enkara
-𒂙	fibir2
-𒂙	geffir
-𒂙	giffir
-𒂙	jeffir
-𒂙	jiffir
-𒂙	ru13
-𒂙	sibir2
-𒂙	sullim
-𒂚	enme
-𒂚	ensi3
-𒂚𒄀	engiz2
-𒂛	adamen5
-𒂛	adamin5
-𒂛	dalhamun2
-𒂛	merimer
-𒂛	merimeri
-𒂛	mermer
-𒂛	mermeri
-𒂛	nigir3
-𒂛	nimgigri
-𒂛	nimgirgirri
-𒂛	urbigu2
-𒂛	urbingu2
-𒂛𒅐	dalhamun3
-𒂛𒅐	nimgigri2
-𒂛𒅐	nimgirgirri2
-𒂜	adaminv
-𒂝	merimer2
-𒂝	merimeri2
-𒂝	mermer2
-𒂝	mermeri2
-𒂞	eren
-𒂞	erena
-𒂞	erin
-𒂞	erina
-𒂞	fe22
-𒂞	fef4
-𒂞	suv
-𒂞𒋗𒈨	furmenv
-𒂟	bir3
-𒂟	cab
-𒂟	cabu
-𒂟	cap
-𒂟	capa
-𒂟	erem
-𒂟	eren2
-𒂟	erena2
-𒂟	erim
-𒂟	erin2
-𒂟	erina2
-𒂟	hif3
-𒂟	lah2
-𒂟	lih2
-𒂟	nura
-𒂟	nuri
-𒂟	nuru
-𒂟	par5
-𒂟	pir2
-𒂟	rin2
-𒂟	rina2
-𒂟	sap2
-𒂟	surv
-𒂟	tam5
-𒂟	udav
-𒂟	zab
-𒂟	zalag2
-𒂟	zap
-𒂟𒈾	urume
-𒂠	ci9
-𒂠	ef2
-𒂠	efe2
-𒂠	ege
-𒂠	eger2
-𒂠	egi
-𒂠	egir2
-𒂠	fa16
-𒂠	fe3
-𒂠	fi4
-𒂠	fu3
-𒂠	ge7
-𒂠	ger15
-𒂠	gi7
-𒂠	gir15
-𒂠	hug
-𒂠	huj
-𒂠	hun
-𒂠	if9
-𒂠	izid
-𒂠	je7
-𒂠	jer15
-𒂠	ji7
-𒂠	jir15
-𒂠	nah2
-𒂠	samanv
-𒂠	ub2
-𒂠	uba2
-𒂠	up2
-𒂠𒄾	efemen3
-𒂠𒄾	efemin3
-𒂠𒅗	sura13
-𒂠𒅗	surra13
-𒂠𒅗	zir2
-𒂠𒈤	ebih2
-𒂠𒉽𒉽	fe3munu4
-𒂠𒊺	dabin
-𒂠𒋤𒉣𒂠𒌅	faman
-𒂠𒋤𒉣𒂠𒌅	famanur
-𒂠𒋤𒉣𒂠𒌅	saman
-𒂠𒋤𒉣𒂠𒌅	samanurv
-𒂠𒋤𒉣𒂠𒌅	samun
-𒂠𒌓	zi3kum4
-𒂠𒌓	zikumv
-𒂡	asilalv
-𒂡	asilav
-𒂡	asilv
-𒂡	badv
-𒂡	esen
-𒂡	esin
-𒂡	ezem
-𒂡	ezema
-𒂡	ezen
-𒂡	ezena
-𒂡	ezin
-𒂡	fer3
-𒂡	fir3
-𒂡	izen
-𒂡	izim
-𒂡	izin
-𒂡	izun
-𒂡	ser3
-𒂡	sidra
-𒂡	silv
-𒂡	sir3
-𒂡	sirda
-𒂡	sirim2
-𒂢	asil3
-𒂢	asila3
-𒂢	asilal3
-𒂢	asillal3
-𒂢	murgifur
-𒂢	numgifur
-𒂢	sil6
-𒂢	silal
-𒂣	asil5
-𒂣	asila5
-𒂣	asilal5
-𒂣	sil7
-𒂤	asil4
-𒂤	asila4
-𒂤	asilal4
-𒂤	sil9
-𒂥	uv
-𒂦	anv
-𒂦	ba8
-𒂦	bad3
-𒂦	bada3
-𒂦	bat3
-𒂦	dur8
-𒂦	durum
-𒂦	u9
-𒂦	ubv
-𒂦	ug5
-𒂦	uga5
-𒂦	uj5
-𒂦	uk5
-𒂦	un3
-𒂦	uq5
-𒂦𒀭	duru
-𒂧	dugin
-𒂧	dugina
-𒂨	dugin2
-𒂨	dugina2
-𒂨	mir5
-𒂩	akfakv
-𒂩	udnimv
-𒂫	gumle
-𒂫	kisig2
-𒂫	udinim
-𒂫	udnim
-𒂬	asilav
-𒂬	kum3
-𒂬	sil5
-𒂬	sud5
-𒂬	ubar
-𒂬	ubara
-𒂬	ul5
-𒂬	umbara
-𒂬	un4
-𒂬	usigi
-𒂭	gugu2
-𒂮	kifag
-𒂮	kisig
-𒂮	kisiga
-𒂮	silalv
-𒂮	udnimv
-𒂯	gubalag
-𒂯	gubalaga
-𒂯	gublaga
-𒂯	laban
-𒂰	asil
-𒂰	asila
-𒂰	asilal
-𒂰	silv
-𒂱	libin
-𒂲	lubun
-𒂳	usil
-𒂴	asil6
-𒂴	asila6
-𒂴	asilal6
-𒂴	sil10
-𒂴	sillal
-𒂵	ebir4
-𒂵	epir4
-𒂵	fizbu
-𒂵	ga
-𒂵	gar9
-𒂵	gara9
-𒂵	ge20
-𒂵	gu11
-𒂵	gur11
-𒂵	ha7
-𒂵	ka3
-𒂵	kur15
-𒂵	qa2
-𒂵𒀀	gar11
-𒂵𒀀	gara11
-𒂵𒁹	gar12
-𒂵𒂵	garv
-𒂵𒆑	pefv
-𒂵𒆜	gaef
-𒂵𒆜	gaif
-𒂵𒆜	garaf3
-𒂵𒆜	garav
-𒂵𒆸	kisim6
-𒂵𒉌	gar10
-𒂵𒉌	gara10
-𒂶	gar2
-𒂶	gara2
-𒂷	alba
-𒂷	ba4
-𒂷	bisag
-𒂷	bisaj
-𒂷	bisan
-𒂷	efda3
-𒂷	fa13
-𒂷	ga2
-𒂷	ge26
-𒂷	ilba
-𒂷	ja2
-𒂷	je26
-𒂷	ma3
-𒂷	mal
-𒂷	mala
-𒂷	pisag
-𒂷	pisaj
-𒂷	pisan
-𒂷𒄑	efda
-𒂷𒄑	fita2
-𒂷𒄑	gifha
-𒂷𒄑	ha8
-𒂷𒄑	liddav
-𒂷𒄑	rig3
-𒂷𒄑	udub2
-𒂷𒄑	udug2
-𒂷𒄑	utug2
-𒂸	edakua
-𒂺	alimv
-𒂺	pi7
-𒂺	piru
-𒂻	gakiccu
-𒂼	ama
-𒂼	ame
-𒂼	ami
-𒂼	ammav
-𒂼	arhuf4
-𒂼	dagal
-𒂼	dagala
-𒂼	dajal
-𒂼	damal
-𒂼	eme4
-𒂼	faganv
-𒂼	fakkan7
-𒂼	hegal
-𒂼	imi2
-𒂼	mav
-𒂼𒀀𒌅	amedu
-𒂼𒀀𒌅	eme4e4du2
-𒂼𒀀𒌅	emedu2
-𒂼𒀭𒈹	agarim
-𒂼𒀭𒈹	amalu
-𒂼𒀭𒈹	amarim
-𒂼𒂆	agarin3
-𒂼𒂆	ajarin3
-𒂼𒆕𒀀	usud
-𒂼𒈜	amalug
-𒂼𒈜	malug
-𒂼𒋆	agarin4
-𒂼𒋆	ajarin4
-𒂼𒋋	agarin5
-𒂼𒋋	ajarin5
-𒂼𒋋	garinv
-𒂼𒌅	eme4du2
-𒂼𒌅	emedu
-𒂽	gaiku
-𒂽	iku2
-𒂽	jaiku
-𒂾	gazigal
-𒂿	etutumv
-𒂿	exutu
-𒂿	sabad2
-𒂿	sad3
-𒂿	tilhar
-𒃀	eburra
-𒃀	gaburra
-𒃁	jaburrav
-𒃂	gaburra
-𒃂	jaburra
-𒃃	dan7
-𒃃	tan7
-𒃄	edi
-𒃄	gadi
-𒃅	munu3
-𒃆	emedub
-𒃆	gadub
-𒃇	jasikillav
-𒃈	e,ella
-𒃈	esikilla
-𒃈	gasikilla
-𒃈	jasikilla
-𒃉	menv
-𒃉𒉣	janunv
-𒃊	esibir
-𒃊	gasibir
-𒃊	jasibir
-𒃋	dan4
-𒃋	tan4
-𒃌	egara
-𒃌	ejara
-𒃌	galga
-𒃌	ifhara
-𒃌	ifhuru
-𒃌	jalga
-𒃌	malga
-𒃍	bisagv
-𒃍	bisanv
-𒃍	gagi2
-𒃍	gagia2
-𒃍	gurdub
-𒃍	pisagv
-𒃍	pisanv
-𒃎	egia
-𒃎	gagi
-𒃎	gagia
-𒃎	gurdub2
-𒃎	jagia
-𒃎	pisagv
-𒃎	pisanv
-𒃏	jagiav
-𒃐	egirsu
-𒃐	gagirsu
-𒃐	jajirsu
-𒃑	halubba
-𒃒	jahallav
-𒃓	ehalla
-𒃓	gahalla
-𒃓	jahalla
-𒃔	ehili
-𒃔	gahili
-𒃔	jahili
-𒃕	garaf
-𒃖	bara10
-𒃖	gaga
-𒃖	galgav
-𒃖	sabad3
-𒃖	sad4
-𒃗	ifhuru5
-𒃗	ifhurum5
-𒃘	am4
-𒃘	ama4
-𒃙	me7
-𒃚	jalillav
-𒃛	elilla
-𒃛	galilla
-𒃛	jalilla
-𒃜	eazag
-𒃜	ga,azag
-𒃜	gazag
-𒃜	jasag
-𒃝	dajalv
-𒃞	dan2
-𒃞	era3
-𒃞	eri15
-𒃞	men
-𒃞	menav
-𒃞	mi4
-𒃞	min7
-𒃞	tan2
-𒃟	gagig
-𒃟	idi
-𒃟	itim
-𒃟	itima
-𒃟	utima
-𒃠	ganun
-𒃠	janun
-𒃠	ufuf
-𒃡	gufur
-𒃡	jufur
-𒃡	ur3
-𒃡	ura3
-𒃡	uru12
-𒃢	era4
-𒃢	eri16
-𒃢	ifhara4
-𒃢	ifhur4
-𒃢	ifhuru4
-𒃢	sila4
-𒃢	silaku
-𒃣	am5
-𒃣	ama5
-𒃣	ame2
-𒃣	ami2
-𒃣	arhuf
-𒃣	eme8
-𒃣	uf3
-𒃣	ur14
-𒃤	gazi3
-𒃥	arah3
-𒃥	asagv
-𒃥	esag2
-𒃥	esaj2
-𒃥	usi
-𒃦	esagtur
-𒃦	esajtur
-𒃧	emedub2
-𒃨	gazi2
-𒃩	dan3
-𒃩	tan3
-𒃪	dagv
-𒃪	sabad
-𒃪	sad2
-𒃪	ula2
-𒃫	erim4
-𒃫	erin4
-𒃫	etam
-𒃫	karam
-𒃬	e
-𒃭	lirumv
-𒃮	du8
-𒃮	dudda
-𒃮	duh
-𒃮	ga15
-𒃮	gab
-𒃮	gaba
-𒃮	gap
-𒃮	irtu
-𒃮	pitru
-𒃮	qab
-𒃮	qap
-𒃮	tah2
-𒃮	tu24
-𒃮	tuh
-𒃮	tuhu
-𒃮	xah2
-𒃮	xu5
-𒃮	xuh
-𒃰	gad
-𒃰	gada
-𒃰	gadu
-𒃰	gat
-𒃰	gid4
-𒃰	gida4
-𒃰	kad
-𒃰	kat
-𒃰	kid9
-𒃰	kit9
-𒃰	kut2
-𒃰	qad3
-𒃰	qat3
-𒃰	qax3
-𒃰	qid4
-𒃰𒋺	affa2
-𒃰𒋺	afta
-𒃰𒋺	akkil3
-𒃰𒋺	kil4
-𒃰𒋺𒄑	gi
-𒃰𒋺𒄑	gim8
-𒃰𒋺𒄑	seg8
-𒃰𒋺𒄑	sig8
-𒃰𒋺𒄑	uruaka
-𒃰𒋺𒄑	uruifdua
-𒃰𒋺𒄑	uruifduha
-𒃰𒋺𒄑	urulla
-𒃰𒋺𒋛	akkil
-𒃱	kinda
-𒃲	gal
-𒃲	gala8
-𒃲	gale
-𒃲	kal2
-𒃲	qal
-𒃲	rab2
-𒃲	rap2
-𒃲𒀭𒍪	eref5
-𒃲𒀿	afgabgalv
-𒃲𒁇𒂔	bahargalv
-𒃲𒁔	ufumgal
-𒃲𒁲	galdi
-𒃲𒁲	galti
-𒃲𒁴	dimgal
-𒃲𒁶	fidimgalv
-𒃲𒂇	nijirgalv
-𒃲𒄑𒌆𒋼𒀀𒁺	azlaggalv
-𒃲𒈛	sukkalgalv
-𒃲𒉄	nagargalv
-𒃲𒉌	fandan
-𒃲𒉌	fandana
-𒃲𒉌	santan
-𒃲𒉌	santana
-𒃲𒋚	ukra
-𒃲𒋚	ukur2
-𒃲𒋼	tiru
-𒃲𒋼	tirum
-𒃲𒋼𒇲	gallagalv
-𒃲𒌣	simuggalv
-𒃲𒌵	kindagal2
-𒃲𒌺	kingal
-𒃲𒍪	eriftiv
-𒃲𒍪	gagazu
-𒃲𒍪	galzu
-𒃳	kindagal
-𒃳	kindajal
-𒃴	galam
-𒃴	gav
-𒃴	gud5
-𒃴	sukud
-𒃴	sukuv
-𒃴	ubi
-𒃴𒃴	gagalam
-𒃴𒃴	gibil5
-𒃵	ar5
-𒃵	gam
-𒃵	gan7
-𒃵	girum
-𒃵	gum4
-𒃵	gur2
-𒃵	guru2
-𒃵	gurum
-𒃵	qam
-𒃵	qur3
-𒃵𒃵	gigirum
-𒃶	gam4
-𒃶	gan
-𒃶	gana
-𒃶	he2
-𒃶	hi2
-𒃶	kan
-𒃶	kana
-𒃶	li6
-𒃶	qan
-𒃶	sag7
-𒃶	seg16
-𒃶	sig16
-𒃷	afa5
-𒃷	afag
-𒃷	al3
-𒃷	alalv
-𒃷	buruv
-𒃷	eqlu
-𒃷	ga3
-𒃷	gan2
-𒃷	gana2
-𒃷	girriv
-𒃷	ifhuru3
-𒃷	ifhurum3
-𒃷	iku
-𒃷	ja3
-𒃷	kalav
-𒃷	kan2
-𒃷	kana2
-𒃷	karv
-𒃷	mulu4
-𒃷	ul8
-𒃷	ululv
-𒃷𒁍	fanna
-𒃷𒁍	mulu4
-𒃷𒁍	mulu4bu
-𒃸	gar19
-𒃸	garak
-𒃸	gur6
-𒃸	guru6
-𒃸	ilv
-𒃸	kar2
-𒃸	kara2
-𒃸	kiri2
-𒃸𒃸	gugru
-𒃹	lirumv
-𒃺	alal4
-𒃺	girriv
-𒃺	ulul2
-𒃻	fa2
-𒃻	fikin
-𒃻	fu7
-𒃻	ga4
-𒃻	gar
-𒃻	gara
-𒃻	garak5
-𒃻	inda3
-𒃻	inta3
-𒃻	jar
-𒃻	kar5
-𒃻	kuv
-𒃻	mar3
-𒃻	menari
-𒃻	mu8
-𒃻	neq2
-𒃻	ni3
-𒃻	nig2
-𒃻	nigiv
-𒃻	nij2
-𒃻	nik2
-𒃻	nim5
-𒃻	nin6
-𒃻	ninda
-𒃻	nindan
-𒃻	ninni3
-𒃻	niq2
-𒃻	niqiv
-𒃻	nita4
-𒃻	qar3
-𒃻	qara3
-𒃻	sa15
-𒃻𒂺	gapi
-𒃻𒃰𒋺𒌫	nisikiv
-𒃻𒅁	argab
-𒃻𒅁	arkab
-𒃻𒅁	irkab
-𒃻𒆸	kibfur
-𒃻𒆸	kibsur
-𒃻𒈖	gug3
-𒃻𒈖	gugina
-𒃻𒉺𒋼𒋛	ensiv
-𒃻𒊕𒅍𒂡𒊩	balla2
-𒃻𒊕𒅍𒂡𒍑	balla
-𒃻𒊮	kadra2
-𒃻𒊮𒀀	kadra
-𒃻𒊮𒀀	kadri
-𒃻𒊮𒀀	kadru
-𒃻𒊯	kadra3
-𒃻𒊯	kadri3
-𒃻𒊯	kadru3
-𒃻𒋃	uttuku
-𒃻𒋃	utugv
-𒃻𒋃	utuqv
-𒃻𒋃	uxuku
-𒃻𒋗𒂂	immal3
-𒃻𒑚𒋡	gidefta
-𒃻𒑛𒋡	gideftav
-𒃻𒑜𒋡	gideftav
-𒃼	gar3
-𒃼	gara3
-𒃼	jar3
-𒃼	kar3
-𒃼	qar
-𒃼	qer5
-𒃽	gafan
-𒃽	ugun2
-𒃽	ugunu2
-𒃾	geftin
-𒃾	geftina
-𒃾	geftind
-𒃾	jeftin
-𒃾	jeftina
-𒃾	mutin
-𒃿	adar3
-𒃿	ildag4
-𒄀	effa3
-𒄀	ge
-𒄀	gen6
-𒄀	gi
-𒄀	gin6
-𒄀	gitag
-𒄀	ke2
-𒄀	ki2
-𒄀	qan2
-𒄀	qe3
-𒄀	qi3
-𒄀	seg17
-𒄀	si22
-𒄀	sig17
-𒄀	sissiv
-𒄀	tar5
-𒄀	taru5
-𒄀𒆕	kilim3
-𒄀𒇻	ama3
-𒄀𒈾𒀊𒈾𒌈	futumv
-𒄀𒈾𒀊𒌋𒄞	futum
-𒄀𒉻	fudug
-𒄃	esir4
-𒄃	ge16
-𒄃	gel
-𒄃	gi16
-𒄃	gib
-𒄃	gig3
-𒄃	gil
-𒄃	gili
-𒄃	gilibv
-𒄃	gilim
-𒄃	gillim
-𒄃	kil2
-𒄃	kilim2
-𒄃	qil2
-𒄃	qili2
-𒄃	unu10
-𒄄	ga8
-𒄄	gagri
-𒄄	ge4
-𒄄	gi4
-𒄄	ki8
-𒄄	qe4
-𒄄	qi4
-𒄅	kilv
-𒄆	esir5
-𒄆	gigi
-𒄇	gedim
-𒄇	gidim
-𒄇	kitim
-𒄈	garv
-𒄈	gir2
-𒄈	giri2
-𒄈	irv
-𒄈	jir2
-𒄈	jiri2
-𒄈	mer3
-𒄈	meri3
-𒄈	miriv
-𒄈	patru
-𒄈	ukur
-𒄉	ad2
-𒄉	adda4
-𒄉	addu3
-𒄉	at2
-𒄉	ax2
-𒄉	kifa2
-𒄉	kifeg2
-𒄉	kifi17
-𒄉	kifig2
-𒄉	kifik2
-𒄉	tab2
-𒄉	ul4
-𒄊	anfe2
-𒄊	anfu2
-𒄊	er9
-𒄊	fakan2
-𒄊	fakkan2
-𒄊	ger3
-𒄊	gir3
-𒄊	giri3
-𒄊	giru3
-𒄊	huf2
-𒄊	imeriv
-𒄊	ir9
-𒄊	jir3
-𒄊	jiri3
-𒄊	kir10
-𒄊	kiri5
-𒄊	merv
-𒄊	miriv
-𒄊	qir7
-𒄊	sakkan
-𒄊	sumugan
-𒄊	sumugga
-𒄊	sumukan
-𒄊	sumuqan
-𒄊	wir
-𒄊𒀴	faggin
-𒄊𒀴	faggina
-𒄊𒀴	fagina
-𒄊𒀴	fakan6
-𒄊𒀴	fakkana
-𒄊𒁇	fer11
-𒄊𒁇	kifer
-𒄊𒃢𒀀𒀭	sakkan2
-𒄊𒋗𒅅	hubud
-𒄊𒍞	girv
-𒄊𒍞	irgi
-𒄋	alim
-𒄋	alima
-𒄌	gir16
-𒄌	giri16
-𒄌	girid2
-𒄌	irv
-𒄌	jiri16
-𒄍	alimv
-𒄎	lulim
-𒄎	lulima
-𒄏	anfe
-𒄐	biz2
-𒄐	gifal
-𒄐	gisal
-𒄐	gizal
-𒄐	jisal
-𒄐	jizal
-𒄐	jizzal
-𒄐	mizal
-𒄑	ec
-𒄑	ef19
-𒄑	es
-𒄑	ez
-𒄑	gef
-𒄑	gez
-𒄑	gic
-𒄑	gif
-𒄑	gifa
-𒄑	gis
-𒄑	giz
-𒄑	ic
-𒄑	icu
-𒄑	if6
-𒄑	is
-𒄑	iz
-𒄑	jef
-𒄑	jif
-𒄑	jizzalv
-𒄑	kis2
-𒄑	mif3
-𒄑	mu9
-𒄑	nef2
-𒄑	nif2
-𒄑	nis2
-𒄑𒁁	mifsun
-𒄑𒁇	gira2
-𒄑𒁷	geftin
-𒄑𒁷	wi5
-𒄑𒂆𒈦	gilgamef
-𒄑𒂆𒈦	gilgames
-𒄑𒃻𒌢	nisikiv
-𒄑𒅗𒆒	kajefkarav
-𒄑𒅗𒆓	kajefkarav
-𒄑𒆠𒁉	gefbunv
-𒄑𒆪	jeftukul2
-𒄑𒆰	kulv
-𒄑𒆵	umma
-𒄑𒆵	ummenv
-𒄑𒆵	ummiv
-𒄑𒇽	giriv
-𒄑𒇽	jefgiriv
-𒄑𒈣𒊏	amra
-𒄑𒈪	cil4
-𒄑𒈪	dimmufv
-𒄑𒈪	gissu
-𒄑𒈪	gizzu
-𒄑𒈪	jissu
-𒄑𒈪	luhummu
-𒄑𒈪	luhumv
-𒄑𒈪	ubilla2
-𒄑𒉈	bil4
-𒄑𒉈	pil4
-𒄑𒉈𒂵𒈩	gilgamef3
-𒄑𒉈𒂵𒈩	gilgames3
-𒄑𒉋	bil3
-𒄑𒉋	fegv
-𒄑𒉋	gibilv
-𒄑𒉋	pil3
-𒄑𒉋	ubilla
-𒄑𒉋𒂵𒈨𒌋𒌋𒌋	gilgamef2
-𒄑𒉌	v
-𒄑𒉢	jefnu11
-𒄑𒉿𒌆	gefdu3
-𒄑𒉿𒌆	geftu3
-𒄑𒉿𒌆	geftug3
-𒄑𒉿𒌆	gifdu3
-𒄑𒉿𒌆	giftu3
-𒄑𒉿𒌆	giftug3
-𒄑𒉿𒌆	jeftu3
-𒄑𒉿𒌆	jeftug3
-𒄑𒉿𒌆	jiftu3
-𒄑𒉿𒌆	jiftug3
-𒄑𒊒	gefbuv
-𒄑𒊒	gefpav
-𒄑𒊒	gefpuv
-𒄑𒊒	jefbuv
-𒄑𒊒	jefpav
-𒄑𒊒	jefpuv
-𒄑𒊩𒆳	ummav
-𒄑𒋗𒇽	giriv
-𒄑𒋻	mifhaf
-𒄑𒌆𒉿	gefdu2
-𒄑𒌆𒉿	geftu2
-𒄑𒌆𒉿	geftug2
-𒄑𒌆𒉿	gifdu2
-𒄑𒌆𒉿	giftu2
-𒄑𒌆𒉿	giftug2
-𒄑𒌆𒉿	jeftu2
-𒄑𒌆𒉿	jeftug2
-𒄑𒌆𒉿	jiftu2
-𒄑𒌆𒉿	jiftug2
-𒄑𒌆𒉿𒋔𒉣	jizzalv
-𒄑𒌆𒉿𒋼𒀀	aflag5
-𒄑𒌆𒉿𒋼𒀀	azalag5
-𒄑𒌆𒉿𒋼𒀀	azlag5
-𒄑𒌆𒉿𒋼𒀀𒁺	aflag3
-𒄑𒌆𒉿𒋼𒀀𒁺	azalag3
-𒄑𒌆𒉿𒋼𒀀𒁺	azlag3
-𒄑𒌆𒋼𒀀	aflag6
-𒄑𒌆𒋼𒀀	azalag6
-𒄑𒌆𒋼𒀀	azlag6
-𒄑𒌆𒋼𒀀𒁺	aflag4
-𒄑𒌆𒋼𒀀𒁺	azalag4
-𒄑𒌆𒋼𒀀𒁺	azlag4
-𒄒	adamen3
-𒄒	adamin3
-𒄒	alal3
-𒄒	an2
-𒄒	dara5
-𒄒	dari5
-𒄒	daru5
-𒄒	dur4
-𒄒	duru4
-𒄒	durum4
-𒄒	fallur
-𒄒	fennur
-𒄒	gib2
-𒄒	gip2
-𒄒	girriv
-𒄒	hul3
-𒄒	kib
-𒄒	kip
-𒄒	liri3
-𒄒	liru3
-𒄒	lirum3
-𒄒	puhrum
-𒄒	qeb
-𒄒	qep
-𒄒	qib
-𒄒	qip
-𒄒	tur4
-𒄒	ul3
-𒄒	ulul
-𒄒	xur4
-𒄒𒍝	lirumv
-𒄓	gefhar
-𒄓	gifhar
-𒄓	ziz4
-𒄔	ezinuv
-𒄔	fabuv
-𒄔	fev
-𒄔	qifatv
-𒄔	terv
-𒄔	tirv
-𒄕	gur17
-𒄕	guru17
-𒄕	kana7
-𒄖	gu
-𒄖	gumv
-𒄖	ku8
-𒄖	qu3
-𒄗	sah4
-𒄗	sav
-𒄗	sih5
-𒄗	suh3
-𒄗	zav
-𒄗	zih
-𒄗𒄗	sishe
-𒄘	gu2
-𒄘	gun2
-𒄘	kifadu
-𒄘	lil6
-𒄘	qu6
-𒄘	tek
-𒄘	tik
-𒄘	tiq
-𒄘	usanv
-𒄘𒃼	dallav
-𒄘𒃼	idigna
-𒄘𒉭	nida
-𒄘𒌦	biltu
-𒄘𒌦	gun
-𒄙	dur
-𒄙	tur2
-𒄙	usanv
-𒄙	xur
-𒄙𒄒	duran
-𒄙𒄒	turan
-𒄚	ugurv
-𒄛	munsub3
-𒄛	musub3
-𒄛	sub3
-𒄛	ufen
-𒄛	usan
-𒄛	usian
-𒄜	guerifi
-𒄝	mudv
-𒄝	munsub4
-𒄝	musub4
-𒄝	usan2
-𒄝	usav
-𒄞	alap
-𒄞	alpu
-𒄞	bahar
-𒄞	dapar
-𒄞	dapara
-𒄞	dipar
-𒄞	eftub
-𒄞	fufgim
-𒄞	gadma
-𒄞	gar4
-𒄞	gara4
-𒄞	gidim7
-𒄞	gu4
-𒄞	gud
-𒄞	gudma
-𒄞	gudu
-𒄞	gugarid
-𒄞	gurv
-𒄞	har2
-𒄞	hara2
-𒄞	kamuf
-𒄞	ku15
-𒄞	kufdim
-𒄞	kufgim
-𒄞	kufum3
-𒄞	lagabv
-𒄞	qadma
-𒄞	qudmav
-𒄞	rufban
-𒄞	rufpan
-𒄞	zeb3
-𒄞	zib3
-𒄞𒀭𒈾	lium
-𒄟	ildag2
-𒄠	adar2
-𒄠	am
-𒄠	ama2
-𒄠	ildag3
-𒄡	bifeba3
-𒄡	bifebi3
-𒄡	kaffeba3
-𒄡	kaffebi3
-𒄢	fun3
-𒄢	gul
-𒄢	gulu
-𒄢	isi2
-𒄢	isim2
-𒄢	isimu2
-𒄢	kul2
-𒄢	qul2
-𒄢	si23
-𒄢	sumun2
-𒄢	sumuna2
-𒄢	sumunu2
-𒄢	sun2
-𒄢	suna2
-𒄣	fa9
-𒄣	faqu3
-𒄣	gas2
-𒄣	gaz2
-𒄣	gu8
-𒄣	gum
-𒄣	kas6
-𒄣	ku13
-𒄣	kum
-𒄣	kun3
-𒄣	naga4
-𒄣	naja4
-𒄣	qu
-𒄣	qum
-𒄤	gac
-𒄤	gas
-𒄤	gaz
-𒄤	gaza
-𒄤	kac3
-𒄤	kaf6
-𒄤	kas3
-𒄤	kaz
-𒄤	kumv
-𒄤	naga3
-𒄤	naja3
-𒄥	gur
-𒄥	gura
-𒄥	guru
-𒄥	kur3
-𒄥	qur
-𒄥	quru
-𒄥	tari
-𒄥	taru
-𒄦	gur7
-𒄦	guru7
-𒄦	kara6
-𒄦	kuru13
-𒄧	bur7
-𒄧	buru7
-𒄧	gurin
-𒄧	guru20
-𒄧	gurumv
-𒄧	gurun
-𒄧	kurrunv
-𒄧	kurun6
-𒄨	giref2
-𒄨	girif2
-𒄨	guruf
-𒄨	jeref2
-𒄨	juruf
-𒄨	murufv
-𒄩	,a4
-𒄩	a7
-𒄩	ayav
-𒄩	gir14
-𒄩	ha
-𒄩	kir9
-𒄩	ku6
-𒄩	kua
-𒄩	pef11
-𒄩𒀀	kuar
-𒄩𒀀	kuara
-𒄩𒀀	sah6
-𒄩𒀀	saha6
-𒄩𒀀	zah2
-𒄩𒀀	zaha2
-𒄩𒉄𒁍	dulluv
-𒄩𒍠	enkuv
-𒄪	zubud
-𒄪	zugud
-𒄫	bif
-𒄫	bis2
-𒄫	buf2
-𒄫	fegv
-𒄫	ger
-𒄫	gir
-𒄫	giri
-𒄫	ha6
-𒄫	jir
-𒄫	jiri
-𒄫	kar4
-𒄫	ker
-𒄫	kir
-𒄫	kiri
-𒄫	pef
-𒄫	pes
-𒄫	pif
-𒄫	pifa
-𒄫	pis
-𒄫	puf3
-𒄫	pus
-𒄫	qer
-𒄫	qir
-𒄫	qiri
-𒄬	buluh
-𒄬	bur8
-𒄬	buru8
-𒄬	buruh
-𒄬	hal
-𒄬	hala
-𒄭	,i3
-𒄭	da10
-𒄭	dab3
-𒄭	de8
-𒄭	di2
-𒄭	du10
-𒄭	dub3
-𒄭	dug3
-𒄭	dugu
-𒄭	ha4
-𒄭	he
-𒄭	hi
-𒄭	i11
-𒄭	kugu
-𒄭	muv
-𒄭	ta8
-𒄭	te2
-𒄭	ti2
-𒄭	xa3
-𒄭	xab6
-𒄭	xe2
-𒄭	xi2
-𒄭𒀀	ha2
-𒄭𒄊	hif4
-𒄭𒄊	huf
-𒄭𒄊	hufa
-𒄭𒄊	hufuv
-𒄭𒄊	ruf
-𒄮	kaz8
-𒄮	kazaza
-𒄮	muf4
-𒄮	mul3
-𒄮	sur3
-𒄮	uf17
-𒄮	uffa
-𒄮	zinanutu
-𒄮	ziz3
-𒄯	ar3
-𒄯	ara3
-𒄯	endibdim
-𒄯	ga11
-𒄯	gadibdim
-𒄯	gin8
-𒄯	gu13
-𒄯	gudibdim
-𒄯	gunuv
-𒄯	gur14
-𒄯	har
-𒄯	hara
-𒄯	hir2
-𒄯	hu4
-𒄯	hur
-𒄯	huru
-𒄯	ir5
-𒄯	ken2
-𒄯	kikken
-𒄯	kikkin
-𒄯	kin2
-𒄯	kinkin
-𒄯	mar6
-𒄯	mur
-𒄯	muru
-𒄯	murum
-𒄯	sagbar
-𒄯	saggar2
-𒄯	sajjar2
-𒄯	surv
-𒄯	unuv
-𒄯	ur5
-𒄯	ura5
-𒄯	uruv
-𒄯𒁺	ur5fa4
-𒄯𒁺	urfa
-𒄯𒄯	ara5
-𒄯𒄯	kikken2
-𒄯𒄯	kikkin2
-𒄯𒄯	kinkin2
-𒄯𒅥	ur5gu7
-𒄯𒅥	urgu
-𒄯𒊕	azubir
-𒄯𒊕	azugna
-𒄯𒊕	azukna
-𒄰	du15
-𒄰	erif6
-𒄰	gam2
-𒄰	gama2
-𒄰	hud3
-𒄰	ka13
-𒄰	kam
-𒄰	kama
-𒄰	qam2
-𒄰	tu7
-𒄰	udul2
-𒄰	utul2
-𒄱	af8
-𒄱	as6
-𒄱	fardif
-𒄱	fargef
-𒄱	umma2
-𒄱	utulv
-𒄲	fargad
-𒄲	fargadu
-𒄲	sargad
-𒄳	gukin2
-𒄴	a,2
-𒄴	ah
-𒄴	aha
-𒄴	bi9
-𒄴	duga3
-𒄴	e,2
-𒄴	eh
-𒄴	girifv
-𒄴	guduv
-𒄴	i,2
-𒄴	ih
-𒄴	nu13
-𒄴	numun3
-𒄴	u,2
-𒄴	u13
-𒄴	uh
-𒄴	uhu
-𒄴	uman
-𒄴	umun3
-𒄴	upluv
-𒄴𒆜	kifi13
-𒄴𒈨	futug2
-𒄴𒈨	guda2
-𒄴𒈨	guddav
-𒄴𒈨	gudu4
-𒄴𒈨	gudug
-𒄴𒈨	gudv
-𒄴𒈨𒌋	luhfa
-𒄴𒈨𒌋	luhfu
-𒄴𒈨𒌋	ulu2
-𒄴𒈨𒌋	utul12
-𒄵	ber
-𒄵	bir
-𒄵	biri
-𒄵	dubur
-𒄵	ellag2
-𒄵	ellaj2
-𒄵	ellamv
-𒄵	geref
-𒄵	giref
-𒄵	girif
-𒄵	kalam2
-𒄵	pir3
-𒄵	urv
-𒄵	zanzana
-𒄶	1far,u
-𒄶	dubur2
-𒄶	far,u
-𒄶	faru
-𒄷	,u5
-𒄷	bag
-𒄷	bah
-𒄷	bak
-𒄷	baq
-𒄷	buruv
-𒄷	dalv
-𒄷	hu
-𒄷	muf8
-𒄷	mufen
-𒄷	mufena
-𒄷	pa7
-𒄷	pag
-𒄷	pah3
-𒄷	pak
-𒄷	paq
-𒄷	puq2
-𒄷	talv
-𒄷	u11
-𒄷	usan5
-𒄷𒄭	mat3
-𒄷𒄭	mu12
-𒄷𒄭	mud
-𒄷𒄭	mut
-𒄷𒄭	mux
-𒄷𒄭	muxuv
-𒄷𒆕	usanda
-𒄷𒆕	usandu
-𒄷𒈪𒀭𒅎	anzuv
-𒄷𒈿	fa22
-𒄷𒈿	fe21
-𒄷𒈿	nav
-𒄷𒈿	nuv
-𒄷𒈿	sa4
-𒄷𒋛	u5
-𒄷𒋛	ud3
-𒄸	duv
-𒄸	hub2
-𒄸	hup2
-𒄸	kup3
-𒄸	tu11
-𒄸	tukv
-𒄸	tumv
-𒄸	tun2
-𒄸𒁺	rig9
-𒄽	hub
-𒄽	hup
-𒄽	qup2
-𒄽	tu10
-𒄽	tumv
-𒄽	tun
-𒄾	bibra
-𒄾	bibri
-𒄾	guggal
-𒄾	gukkal
-𒄾	hul2
-𒄾	hula2
-𒄾	kuf8
-𒄾	kungal
-𒄾	ukuf2
-𒄿	i
-𒄿	nat2
-𒄿𒇻	kuj4
-𒄿𒇻	kun4
-𒄿𒈕𒈾	arinav
-𒅀	ia
-𒅀	ie
-𒅀	ii
-𒅀	iu
-𒅀	yi2
-𒅁	arkabv
-𒅁	dar2
-𒅁	dara2
-𒅁	dari2
-𒅁	daru2
-𒅁	darum2
-𒅁	diri2
-𒅁	eb
-𒅁	ep
-𒅁	ib
-𒅁	ibbi
-𒅁	ip
-𒅁	uraf
-𒅁	urta
-𒅂	ari2
-𒅂	banda4
-𒅂	dehi4
-𒅂	efe3
-𒅂	fullat
-𒅂	hanif
-𒅂	idim
-𒅂	iri8
-𒅂	kir5
-𒅂	mid
-𒅂	nagbu
-𒅂	pav
-𒅂	rapiqu2
-𒅂	sullat
-𒅂	tehi4
-𒅂	uri4
-𒅂	urumv
-𒅃	banfur2
-𒅃	bansur2
-𒅃	buru9
-𒅃	burv
-𒅃	gurinv
-𒅃	gurunv
-𒅃	kifi11
-𒅃	kurunv
-𒅄	buruv
-𒅄	burv
-𒅄	gurinv
-𒅄	gurunv
-𒅄	kurunv
-𒅅	da11
-𒅅	eg
-𒅅	ej
-𒅅	ek
-𒅅	eq
-𒅅	ga7
-𒅅	gagal
-𒅅	gal2
-𒅅	gala7
-𒅅	ig
-𒅅	iga
-𒅅	ik
-𒅅	iq
-𒅅	jal2
-𒅅	kagar
-𒅅	mal
-𒅅	mal3
-𒅆	bad5
-𒅆	badi
-𒅆	bat5
-𒅆	damu2
-𒅆	fe20
-𒅆	fi
-𒅆	ge8
-𒅆	gi8
-𒅆	igav
-𒅆	igi
-𒅆	igu
-𒅆	ina2
-𒅆	ini2
-𒅆	inu2
-𒅆	lam5
-𒅆	le3
-𒅆	lem
-𒅆	li3
-𒅆	lib4
-𒅆	lim
-𒅆	lima
-𒅆	limi
-𒅆	lum2
-𒅆	mahru
-𒅆	pa10
-𒅆	pad4
-𒅆	pan3
-𒅆	panu
-𒅆	rav
-𒅆	si17
-𒅆𒀀	ahhur
-𒅆𒀀	imhur4
-𒅆𒀀	uhhur3
-𒅆𒁉	imhur2
-𒅆𒁉	uhhur
-𒅆𒁍	igira
-𒅆𒁴	henzer
-𒅆𒁴	henzir
-𒅆𒁴	ubri2
-𒅆𒁺	afarid
-𒅆𒁺	afaridu
-𒅆𒁺	gefdu4
-𒅆𒁺	geftu4
-𒅆𒁺	igeftu
-𒅆𒁺	igiftu
-𒅆𒁺	mahra
-𒅆𒁺	mahru
-𒅆𒁺	palil
-𒅆𒁾	agrig
-𒅆𒁾	ajrig
-𒅆𒁾	gefkim
-𒅆𒁾	gifkim
-𒅆𒁾	giskim
-𒅆𒁾	gizkim
-𒅆𒁾	iskim
-𒅆𒁾	izkim
-𒅆𒁾	jefkim
-𒅆𒁾	jifkim
-𒅆𒁾	jiskim
-𒅆𒂍	u6
-𒅆𒂍	ug6
-𒅆𒂟	burumv
-𒅆𒂟	buruv
-𒅆𒂟	fa15
-𒅆𒂟	gurum2
-𒅆𒂟	guruv
-𒅆𒂟	kur7
-𒅆𒂟	kuru7
-𒅆𒂟	kurum7
-𒅆𒂟	sa13
-𒅆𒂟	sag10
-𒅆𒂟	seg5
-𒅆𒂟	sig5
-𒅆𒂠	libir
-𒅆𒂠	si5
-𒅆𒂠𒁺	geftuv
-𒅆𒂠𒁺𒂟	ildu
-𒅆𒂠𒁺𒂟	ildum
-𒅆𒂠𒁺𒂟	ilduma
-𒅆𒂠𒁺𒂟	ildumma
-𒅆𒂠𒁺𒂟	palil2
-𒅆𒂠𒁺𒂟	pallilv
-𒅆𒂵	imhur3
-𒅆𒂵	uhhur2
-𒅆𒃻	gurumv
-𒅆𒅆	dabda
-𒅆𒅆	lalla2
-𒅆𒅆	lelle
-𒅆𒅆	lelli
-𒅆𒅆	lilib
-𒅆𒅆	lilli
-𒅆𒆕	dala2
-𒅆𒆕	dalla2
-𒅆𒆕	fukur
-𒅆𒆕	henburv
-𒅆𒆕	ubri
-𒅆𒆕	ubrim
-𒅆𒆳	ganzer3
-𒅆𒆳	ganzir3
-𒅆𒆳	halib
-𒅆𒆳	hilib
-𒅆𒆳	luku
-𒅆𒆳𒍝	ganzer
-𒅆𒆳𒍝	ganzir
-𒅆𒈫	ini4
-𒅆𒈫	inuii
-𒅆𒉄	ilduv
-𒅆𒉄𒁍	ildu2
-𒅆𒉄𒁍	ildum2
-𒅆𒉄𒁍	ilduma2
-𒅆𒉄𒁍	ildumma2
-𒅆𒊒	pa3
-𒅆𒊒	pad3
-𒅆𒌉𒌉	ligim
-𒅆𒌉𒌉	ligima
-𒅆𒌉𒌉	ligin
-𒅆𒌨	hul
-𒅆𒌨	hula
-𒅆𒌨	hulu
-𒅆𒌨𒊒𒃻	hulpad
-𒅆𒌪	hul4
-𒅆𒍣	agrigv
-𒅇	fa17
-𒅇	u3
-𒅈	ar
-𒅈	ara8
-𒅉	dimsar
-𒅊	agar4
-𒅊	famagv
-𒅊	fev
-𒅊	fi7
-𒅊	igi2
-𒅊	igigunuv
-𒅊	imma3
-𒅊	nab4
-𒅊	nam4
-𒅊	sa7
-𒅊	sag12
-𒅊	samag6
-𒅊	se12
-𒅊	seg7
-𒅊	si12
-𒅊	sig7
-𒅊	ugur2
-𒅊	ukur5
-𒅊	ziv
-𒅊𒀩	sa7alan
-𒅊𒀩	salamv
-𒅊𒀩	ukdin
-𒅊𒀩	uktin
-𒅊𒀩	uludim2
-𒅊𒀩	uludin2
-𒅊𒀩	ulutim2
-𒅊𒀩	ulutin2
-𒅊𒋺𒀩	sermuffu
-𒅊𒋺𒀩	sirmuffu
-𒅊𒋺𒀩	zermuffu
-𒅊𒋺𒀩	zermufku
-𒅊𒋺𒀩	zirmuffu
-𒅋	al9
-𒅋	el2
-𒅋	il
-𒅌	el4
-𒅌	il8
-𒅍	dubsik
-𒅍	dupsik
-𒅍	dusi
-𒅍	dussu
-𒅍	dusu
-𒅍	ga6
-𒅍	gil3
-𒅍	gur3
-𒅍	guru3
-𒅍	il2
-𒅍	ila2
-𒅍	ili2
-𒅍	ja6
-𒅎	adad
-𒅎	anegi
-𒅎	dalhamunv
-𒅎	did
-𒅎	diig
-𒅎	em
-𒅎	enegi
-𒅎	enegir
-𒅎	ennegi
-𒅎	ennigi
-𒅎	far5
-𒅎	fara5
-𒅎	feg7
-𒅎	fej7
-𒅎	ifgurv
-𒅎	ifkur
-𒅎	ilumer
-𒅎	im
-𒅎	imev
-𒅎	imi
-𒅎	kakra
-𒅎	kakru
-𒅎	karkar
-𒅎	karkara
-𒅎	mer2
-𒅎	mir2
-𒅎	mur3
-𒅎	murim
-𒅎	muru3
-𒅎	tefub
-𒅎	tid
-𒅎	tu15
-𒅎	tum9
-𒅎	tumu
-𒅎𒀀	fegv
-𒅎𒀀𒀀	fegv
-𒅎𒀀𒀭	feg14
-𒅎𒀀𒀭	fej14
-𒅎𒂀	ferkan
-𒅎𒂂	agar6
-𒅎𒂂	ajar6
-𒅎𒂂	muru9
-𒅎𒂄𒂇	suhul3
-𒅎𒂇𒂄	suhul2
-𒅎𒃷𒄴𒈨𒌋	uluba
-𒅎𒃷𒄴𒈨𒌋	ulubar
-𒅎𒃷𒄴𒈨𒌋	ulumaf
-𒅎𒄴𒈨𒌋𒃷	uluba2
-𒅎𒄴𒈨𒌋𒃷	ulubar2
-𒅎𒄴𒈨𒌋𒃷	ulumaf2
-𒅎𒆑	tukv
-𒅎𒋖	dalhamun
-𒅎𒋙	fuv
-𒅎𒋙	uh6
-𒅎𒋛𒀀	dungav
-𒅎𒋛𒀀	dungu
-𒅏	kid7
-𒅏	tug7
-𒅏	tuk7
-𒅐	agar5
-𒅐	ajar5
-𒅐	angar
-𒅐	dalhamun6
-𒅐	merimer3
-𒅐	merimeri3
-𒅐	mermer3
-𒅐	mermeri3
-𒅐	nimgigre
-𒅐	zigara
-𒅐	zigkaru
-𒅐	zikara
-𒅐	zikaru
-𒅑	dalhamunv
-𒅒	ahud
-𒅒	merimer4
-𒅒	merimeri4
-𒅒	mermer4
-𒅒	mermeri4
-𒅓	imin
-𒅓	imina
-𒅓	umun7
-𒅓	umunav
-𒅔	en6
-𒅔	gir12
-𒅔	in
-𒅔	ini
-𒅔	isin2
-𒅕	er
-𒅕	ere14
-𒅕	eref3
-𒅕	erefu
-𒅕	eri14
-𒅕	ir
-𒅕	ire14
-𒅕	iri14
-𒅖	ef15
-𒅖	es5
-𒅖	fen6
-𒅖	fuf3
-𒅖	ic2
-𒅖	if
-𒅖	ifi
-𒅖	io
-𒅖	is2
-𒅖	isi
-𒅖	isif
-𒅖	iz2
-𒅖	kuf7
-𒅖	kukkuda2
-𒅖	kukkuf
-𒅖	kukuda2
-𒅖	mel
-𒅖	mil
-𒅖	mili
-𒅖	milla
-𒅖	sahar
-𒅖	sahardub
-𒅖	sufv
-𒅖	ukum
-𒅗	buv
-𒅗	da12
-𒅗	dag5
-𒅗	du11
-𒅗	dug4
-𒅗	duga4
-𒅗	e7
-𒅗	emev
-𒅗	en4
-𒅗	enej
-𒅗	enem
-𒅗	enim
-𒅗	fe28
-𒅗	fed17
-𒅗	feg13
-𒅗	fiv
-𒅗	fudv
-𒅗	ga14
-𒅗	gir17
-𒅗	giri17
-𒅗	gu3
-𒅗	gur18
-𒅗	i5
-𒅗	if5
-𒅗	inim
-𒅗	ka
-𒅗	kag2
-𒅗	kak2
-𒅗	kir4
-𒅗	kiri3
-𒅗	mev
-𒅗	nagv
-𒅗	pe4
-𒅗	pi4
-𒅗	pu5
-𒅗	qa3
-𒅗	qirv
-𒅗	sigv
-𒅗	su11
-𒅗	sugv
-𒅗	sumurv
-𒅗	sumuv
-𒅗	uzugv
-𒅗	zib4
-𒅗	zu2
-𒅗	zug2
-𒅗	zuh
-𒅗𒀭	babila
-𒅗𒀭𒉌𒋛	kurku2
-𒅗𒀭𒊏	babila2
-𒅗𒁆𒂷𒋼𒀀𒁽𒍝𒈾	bizaza
-𒅗𒁲	iftaran
-𒅗𒄭	dema
-𒅗𒄭	demma
-𒅗𒄭	demmu
-𒅗𒄭	demu
-𒅗𒄭	dima
-𒅗𒄭	dimma
-𒅗𒄭	dimmu
-𒅗𒄭	dimu
-𒅗𒄭	xemu
-𒅗𒄭𒂵	munv
-𒅗𒄭𒂵	ummav
-𒅗𒅗	duxu
-𒅗𒆕	gug6
-𒅗𒆕	pihu3
-𒅗𒋗	fudv
-𒅘	emma2
-𒅘	emmen2
-𒅘	emmin2
-𒅘	enmen2
-𒅘	gab3
-𒅘	gu6
-𒅘	imma2
-𒅘	immeli
-𒅘	immen2
-𒅘	immin2
-𒅘	kab2
-𒅘	na8
-𒅘	nag
-𒅘	naga2
-𒅘	naj
-𒅘	nak
-𒅘	namv
-𒅘	naq
-𒅘	nik5
-𒅙	akv
-𒅚	nagiri
-𒅚	nigru
-𒅛	ibira2
-𒅜	uf11
-𒅜	uh4
-𒅝	fe26
-𒅝	fed15
-𒅝	feg11
-𒅝	fidv
-𒅝	figv
-𒅝	fiv
-𒅝	gudiddi
-𒅝	si18
-𒅝	sigv
-𒅡	ma5
-𒅡	mu3
-𒅡	sub4
-𒅢	fubv
-𒅢	simv
-𒅢	sub
-𒅢𒊕	kulkul
-𒅣	agal
-𒅤	ba11
-𒅤	bu3
-𒅤	bum
-𒅤	burv
-𒅤	buzur5
-𒅤	kala
-𒅤	kan6
-𒅤	kana6
-𒅤	muv
-𒅤	pu3
-𒅤	pum
-𒅤	puzru
-𒅤	puzur5
-𒅤	tugure
-𒅤𒊭	buzur4
-𒅤𒊭	puzru
-𒅤𒊭	puzur4
-𒅥	fagar
-𒅥	fajar
-𒅥	gu7
-𒅥	ku2
-𒅥	kur8
-𒅦	melev
-𒅦	meliv
-𒅨	emev
-𒅨	emevgir2
-𒅩	gukri
-𒅪	gasa
-𒅪	gaza3
-𒅪	ibira
-𒅪	irhandiv
-𒅪	nehandiv
-𒅪	tibira2
-𒅬	kugre
-𒅬	kugur
-𒅮	ba5
-𒅮	bu13
-𒅮	buhv
-𒅮	bul4
-𒅮	bun2
-𒅮	kiriv
-𒅮	tuv
-𒅯	kir14
-𒅱	dunv
-𒅱	sulv
-𒅱	sumv
-𒅱	sunv
-𒅱	suv
-𒅲	fegv
-𒅲	gele3
-𒅲	geli3
-𒅲	gili3
-𒅲	gilib3
-𒅲	giriv
-𒅲	jeli3
-𒅲	jili3
-𒅲	jiriv
-𒅲	mel2
-𒅲	mele2
-𒅲	meli2
-𒅲	mili2
-𒅲	mu7
-𒅲	mumunv
-𒅲	munv
-𒅲	sug7
-𒅲	tu6
-𒅲	uf7
-𒅲	zug4
-𒅲	zuhv
-𒅲𒅲	mummun
-𒅲𒅲	mumun
-𒅳	puudu
-𒅴	em4
-𒅴	eme
-𒅴	uli
-𒅵	medu
-𒅵	mefa
-𒅶	emengi
-𒅷	imminte
-𒅺	murgu3
-𒅺	urgu2
-𒅻	fumdum
-𒅻	numdu
-𒅻	numdum
-𒅻	numdun
-𒅻	nundu
-𒅻	nundum
-𒅻	nundun
-𒅼	terv
-𒅼	uf14
-𒅽	gilib4
-𒅾	dunv
-𒅾	mangaga
-𒅾	su6
-𒅾	sul3
-𒅾	sum4
-𒅾	sun4
-𒅾	tunv
-𒅿	gukiri
-𒅿	ma8
-𒅿	mu11
-𒆁	tukur2
-𒆁	tukurev
-𒆂	dilib2
-𒆂	fe25
-𒆂	fed14
-𒆂	feg10
-𒆂	figv
-𒆂	filig6
-𒆂	fiq4
-𒆂	giguru3
-𒆂	sigv
-𒆂	silig6
-𒆃	burv
-𒆃	fedv
-𒆃	fegv
-𒆃	fev
-𒆃	fiv
-𒆃	fu12
-𒆃	fud3
-𒆃	fude3
-𒆃	fudu3
-𒆃	fufudi
-𒆃	ufv
-𒆄	emesig
-𒆅	munsubv
-𒆆	zukura
-𒆈	melev
-𒆈	meliv
-𒆈	musug5
-𒆈	tukur3
-𒆈	usug5
-𒆈	uzug5
-𒆉	emma
-𒆉	emmen
-𒆉	emmin
-𒆉	enmen
-𒆉	imma
-𒆉	immen
-𒆉	immin
-𒆉	si19
-𒆉	subv
-𒆉	tuv
-𒆉	za6
-𒆉	zu9
-𒆉𒁇	kaxudbar
-𒆉𒁇	zabar3
-𒆉𒁇	zibar3
-𒆊	gudedde
-𒆋	duriv
-𒆋	ugal
-𒆌	guziv
-𒆍	aganv
-𒆍	aka4
-𒆍	akan2
-𒆍	baba2
-𒆍	babu
-𒆍	gu16
-𒆍	ka2
-𒆍	kan4
-𒆍	kankan
-𒆍	papa2
-𒆍𒀭	babilav
-𒆍𒀭	babilim
-𒆍𒀭	babilima
-𒆍𒀭𒊏	babilim2
-𒆍𒀭𒊏	babilima2
-𒆍𒃲	abul
-𒆍𒃲	abula
-𒆍𒃲	abulla
-𒆏	gab2
-𒆏	gaba2
-𒆏	gabu2
-𒆏	gap2
-𒆏	gub3
-𒆏	gubu3
-𒆏	kab
-𒆏	kap
-𒆏	kapa
-𒆏	qab2
-𒆏	qap2
-𒆏𒁍	gabuv
-𒆏𒍑	ragab3
-𒆐	fid2
-𒆐	gat2
-𒆐	kad2
-𒆐	kat2
-𒆐	qad6
-𒆐	qat6
-𒆑	fed4
-𒆑	gat3
-𒆑	kad3
-𒆑	kat3
-𒆑	kata3
-𒆑	kud6
-𒆑	qat7
-𒆑𒆑	feffed2
-𒆒	fed5
-𒆒	gefhur
-𒆒	gefkad
-𒆒	gifhur
-𒆒	gifkad
-𒆒	had4
-𒆒	kad4
-𒆒	kam3
-𒆒	kara4
-𒆒	karv
-𒆒	kat4
-𒆒	kid5
-𒆒	kim2
-𒆒	pef5
-𒆒	pif5
-𒆒	qat5
-𒆒	unu9
-𒆒𒆒𒆓	feffed3
-𒆓	banfur3
-𒆓	bansur3
-𒆓	kad5
-𒆓	kat5
-𒆓	kid6
-𒆓	kimv
-𒆓	pef6
-𒆓	pif6
-𒆓	qat8
-𒆓𒆓	esir3
-𒆓𒆓	tal5
-𒆓𒆓	til6
-𒆔	esirv
-𒆔𒆔	talv
-𒆔𒆔	tilv
-𒆕	ban4
-𒆕	da3
-𒆕	du3
-𒆕	gag
-𒆕	gak
-𒆕	henbur
-𒆕	ka15
-𒆕	kak
-𒆕	kal3
-𒆕	kaq
-𒆕	ki7
-𒆕	qa6
-𒆕	qaq
-𒆕	qi6
-𒆕	re12
-𒆕	ri12
-𒆕	ru2
-𒆕	tu20
-𒆕	usanv
-𒆕	zarv
-𒆕𒄑	fitav
-𒆕𒋻	kufu2
-𒆕𒋻	kuksu2
-𒆗	alad2
-𒆗	baftum
-𒆗	curcub2
-𒆗	dan
-𒆗	dana3
-𒆗	dannu
-𒆗	dun6
-𒆗	efav
-𒆗	esi
-𒆗	esig
-𒆗	exlu
-𒆗	fedu
-𒆗	gal9
-𒆗	kal
-𒆗	kala
-𒆗	kalag
-𒆗	kalaga
-𒆗	kalga
-𒆗	la6
-𒆗	lab
-𒆗	lala2
-𒆗	lama3
-𒆗	lamar
-𒆗	lamassu
-𒆗	lamma
-𒆗	lammar
-𒆗	lap
-𒆗	lib2
-𒆗	lip2
-𒆗	mirv
-𒆗	nir6
-𒆗	qal4
-𒆗	rab4
-𒆗	reb
-𒆗	rib
-𒆗	rip
-𒆗	rub
-𒆗	sa14
-𒆗	sag8
-𒆗	seg15
-𒆗	si21
-𒆗	sig15
-𒆗	silim2
-𒆗	silima2
-𒆗	subv
-𒆗	sun7
-𒆗	sunav
-𒆗	tan
-𒆗	tana
-𒆗	urrub2
-𒆗	ursub2
-𒆗	xan
-𒆗	zi8
-𒆗	zurzub2
-𒆗𒂔	birdu
-𒆗𒂔	farap
-𒆘	alad
-𒆙	liri7
-𒆙	liru7
-𒆙	lirum7
-𒆚	erif7
-𒆚	kam2
-𒆚	udul7
-𒆚	utul7
-𒆛	gam3
-𒆛	kam4
-𒆛	kimv
-𒆜	bu2
-𒆜	buf
-𒆜	dana2
-𒆜	danna2
-𒆜	ef8
-𒆜	fubtumv
-𒆜	if2
-𒆜	ir7
-𒆜	kaf2
-𒆜	kas
-𒆜	kasa
-𒆜	kaskal
-𒆜	kaz0
-𒆜	raf
-𒆜	ras
-𒆜	rin6
-𒆜𒁍	dana
-𒆜𒁍	danna
-𒆜𒂵	gaef2
-𒆜𒂵	gaif2
-𒆜𒂵	garaf4
-𒆜𒄴	kifi15
-𒆜𒆳	alba2
-𒆜𒆳	alha
-𒆜𒆳	baliha
-𒆜𒆳	ellat
-𒆜𒆳	ilba2
-𒆜𒆳	ilha
-𒆜𒆳	illat
-𒆜𒆳	illatu
-𒆜𒆸	fubtu
-𒆜𒆸	fubtu3
-𒆜𒆸	fubtum3
-𒆜𒇥	fubtu5
-𒆜𒇥	fubtum5
-𒆜𒌚	iti3
-𒆜𒐋	zikura
-𒆝	fubtu6
-𒆝	fubtum6
-𒆞	fubtu7
-𒆞	fubtum7
-𒆟	gir11
-𒆟	giri11
-𒆟	girid
-𒆟	her
-𒆟	hir
-𒆟	kef2
-𒆟	kefda
-𒆟	kefe2
-𒆟	kefi2
-𒆟	kif2
-𒆟	kifi2
-𒆟	kiri7
-𒆟	kirid
-𒆟	kiris
-𒆟	kirit
-𒆠	ammav
-𒆠	ercetu
-𒆠	gagar
-𒆠	ge5
-𒆠	gi5
-𒆠	gu14
-𒆠	jifbunv
-𒆠	ke
-𒆠	ki
-𒆠	ku11
-𒆠	qaqqaru
-𒆠	qe2
-𒆠	qi2
-𒆠	sasv
-𒆠	ubdav
-𒆠𒀀	pef10
-𒆠𒀀	pif10
-𒆠𒀭𒅎	kutra
-𒆠𒀭𒅎	qutra
-𒆠𒀭𒋀𒆠	munzer
-𒆠𒀭𒋀𒆠	munzur
-𒆠𒀭𒋀𒆠	musur
-𒆠𒀭𒌓	fakira2
-𒆠𒀭𒌓	fakirv
-𒆠𒀸𒀸	absin
-𒆠𒀸𒀸	gisbun
-𒆠𒁁	garafav
-𒆠𒁉	gefbun2
-𒆠𒁉	jefbun2
-𒆠𒁉	jifbun2
-𒆠𒁉𒃻	fubun
-𒆠𒁉𒃻	gefbun
-𒆠𒁉𒃻	gifbun
-𒆠𒁉𒃻	gizbun
-𒆠𒁉𒃻	jefbun
-𒆠𒁉𒃻	jifbum
-𒆠𒁉𒃻	jifbun
-𒆠𒁉𒆕	ga
-𒆠𒁉𒉌	kibini
-𒆠𒁺𒆕	fiten
-𒆠𒂊𒉈𒁲	efemen
-𒆠𒂊𒉈𒁲	efemin
-𒆠𒂊𒉈𒁲𒀭𒈹	efemen2
-𒆠𒂊𒉈𒁲𒀭𒈹	efemin2
-𒆠𒂗𒆕	bur11
-𒆠𒂗𒆕	buru11
-𒆠𒂗𒆕	mur6
-𒆠𒂗𒆕	muru6
-𒆠𒂗𒆕	murum6
-𒆠𒃲	sur6
-𒆠𒅁	dudu
-𒆠𒅁	effeb
-𒆠𒅁	uftuh
-𒆠𒅗𒇽	engarv
-𒆠𒆕	sur7
-𒆠𒆗	bad4
-𒆠𒆗	dubad
-𒆠𒆗	garaf5
-𒆠𒆗	hirim
-𒆠𒆗	hirin
-𒆠𒆗	kankal
-𒆠𒆗	karaf2
-𒆠𒆗	kikla
-𒆠𒆗	kislah3
-𒆠𒆗	sas
-𒆠𒆗	uludim
-𒆠𒆗	uludin
-𒆠𒆗	ulutim
-𒆠𒆗	ulutin
-𒆠𒆗𒁁	garaf2
-𒆠𒆗𒁁	karafv
-𒆠𒆗𒁁𒅂	garafv
-𒆠𒆗𒁁𒅂	karafv
-𒆠𒆘	garaf2
-𒆠𒆘	karaf
-𒆠𒆠	kukku3
-𒆠𒆠	utte
-𒆠𒆠	utu4
-𒆠𒆠	uxe
-𒆠𒆪𒊕	zarahv
-𒆠𒇲	uttu6
-𒆠𒇲	uxu6
-𒆠𒇴	ba
-𒆠𒇴	fakaka
-𒆠𒇴	fakanka
-𒆠𒇴	ganba
-𒆠𒇴	malba
-𒆠𒇻𒂠	ugnimv
-𒆠𒈗	fitenv
-𒆠𒈫	kimin
-𒆠𒈫	u7
-𒆠𒈽	kukku4
-𒆠𒈾𒀊𒌈	futumv
-𒆠𒉈	abni2
-𒆠𒉈	dinig
-𒆠𒉈	gibil3
-𒆠𒉈	gunni
-𒆠𒉈	izi2
-𒆠𒉈	kuflug
-𒆠𒉈	mel3
-𒆠𒉈	meli
-𒆠𒉈	munu2
-𒆠𒉈	ne5
-𒆠𒉈	nemur
-𒆠𒉈	nimur
-𒆠𒉈	zi7
-𒆠𒉈𒀭𒈹	digbir
-𒆠𒊔	kifiv
-𒆠𒊕	egi3
-𒆠𒊕	igi3
-𒆠𒊕𒁺	sulummar
-𒆠𒊕𒁺	sulumv
-𒆠𒊕𒊩	igira2
-𒆠𒊕𒊩	igiru
-𒆠𒊕𒊩	zarahv
-𒆠𒋀𒆕	kissa
-𒆠𒋢𒇻𒂠𒃻	ugnim
-𒆠𒋢𒇻𒂠𒃻	umman
-𒆠𒋢𒇻𒂠𒃻	ummanu
-𒆠𒋢𒇻𒂠𒃻𒆠	ugnimv
-𒆠𒋢𒇻𒂠𒃻𒊏	ugnimv
-𒆠𒋢𒇻𒃻	ugnimv
-𒆠𒋢𒇻𒆠𒃻	ugnimv
-𒆠𒋢𒇻𒇥𒃻	ugnimv
-𒆠𒋢𒇻𒋗𒃻	ugnimv
-𒆠𒋢𒍝𒇻𒂠	ugnimv
-𒆠𒌓	kislah
-𒆠𒌓	kizlah
-𒆠𒌓𒀀	kilahha
-𒆠𒍇	dagan
-𒆠𒍇	daggan
-𒆠𒍇	dakan
-𒆠𒍇	dakkan
-𒆠𒍇	suku4
-𒆡	habrud2
-𒆡	habruda2
-𒆢	habrud
-𒆢	habruda
-𒆢	hanburuda
-𒆢	harv
-𒆣	kislah2
-𒆤	bur6
-𒆤	buru6
-𒆤	cah2
-𒆤	fah3
-𒆤	fih2
-𒆤	ge2
-𒆤	gi2
-𒆤	gid
-𒆤	git
-𒆤	gub5
-𒆤	gup5
-𒆤	ke4
-𒆤	ket
-𒆤	ki4
-𒆤	kid
-𒆤	kit
-𒆤	kix
-𒆤	kub4
-𒆤	kup4
-𒆤	lel2
-𒆤	lil2
-𒆤	lila2
-𒆤	muru12
-𒆤	qi5
-𒆤	qid
-𒆤	qit
-𒆤	sah
-𒆤	seh2
-𒆤	sih2
-𒆤	suh4
-𒆤𒁆	tigiv
-𒆤𒈤	amuru
-𒆤𒋙𒈣	muruv
-𒆥	gur10
-𒆥	ken
-𒆥	kig2
-𒆥	kij2
-𒆥	kimv
-𒆥	kin
-𒆥	kinga
-𒆥	kun10
-𒆥	qe
-𒆥	qi
-𒆥	qin
-𒆥	sag11
-𒆥	saga11
-𒆥	seg18
-𒆥	sig18
-𒆥	siga18
-𒆥𒆥	kenke
-𒆦	bur6
-𒆦	dag4
-𒆦	kisal
-𒆦	lel4
-𒆦	par4
-𒆧	kef
-𒆧	kic
-𒆧	kif
-𒆧	kifev
-𒆧	kifi
-𒆧	kis
-𒆧	qif
-𒆧	qis
-𒆨	kifim5
-𒆨	kisim5
-𒆩	gingira
-𒆪	be5
-𒆪	bed3
-𒆪	bet3
-𒆪	bi7
-𒆪	bid3
-𒆪	bit3
-𒆪	bu7
-𒆪	bulv
-𒆪	dab5
-𒆪	daba5
-𒆪	deb2
-𒆪	dib2
-𒆪	duf
-𒆪	fe10
-𒆪	fed6
-𒆪	fi5
-𒆪	gu5
-𒆪	gud7
-𒆪	guz3
-𒆪	huv
-𒆪	ku
-𒆪	kud3
-𒆪	kuz3
-𒆪	nu10
-𒆪	qu2
-𒆪	sahv
-𒆪	su5
-𒆪	suf
-𒆪	suh5
-𒆪	sur11
-𒆪	tibv
-𒆪	tuf
-𒆪	tufu
-𒆪	tukul
-𒆪	tukula
-𒆪	tum5
-𒆪	tuma
-𒆪	ugu4
-𒆪	xuf
-𒆪	zap2
-𒆪𒀭	medda
-𒆪𒀭	meddu
-𒆪𒀭	mexa
-𒆪𒀭	mexu
-𒆪𒀭	midda
-𒆪𒀭	middu
-𒆪𒀭	mitta
-𒆪𒀭	mittu
-𒆪𒀭	mitum
-𒆪𒀭	mixa
-𒆪𒀭	mixu
-𒆪𒀭	mixxu
-𒆪𒃻	guza
-𒆪𒃻	guzza
-𒆪𒄒	darav
-𒆪𒄒	dariv
-𒆪𒄒	daruv
-𒆪𒄒	duruv
-𒆪𒅂	medda2
-𒆪𒅂	meddu2
-𒆪𒅂	mexa2
-𒆪𒅂	mexu2
-𒆪𒅂	midda2
-𒆪𒅂	middu2
-𒆪𒅂	mitta2
-𒆪𒅂	mittu2
-𒆪𒅂	mitum2
-𒆪𒅂	mixa2
-𒆪𒅂	mixu2
-𒆪𒆠𒊕	zarahv
-𒆪𒆪	durunav
-𒆪𒆪	durunv
-𒆪𒆪	eh3
-𒆪𒆪𒆪	ehehhe
-𒆪𒆪𒆪	ehv
-𒆪𒉡	bula
-𒆫	merimer5
-𒆫	merimeri5
-𒆫	mermer5
-𒆫	mermeri5
-𒆬	ku3
-𒆬	kug
-𒆬	kuk
-𒆬	qu5
-𒆬𒀭	asag
-𒆬𒀭	asav
-𒆬𒀭	azag
-𒆬𒀭	azak
-𒆬𒄀	gufkin
-𒆬𒄀	ku3sig17
-𒆬𒌓	ku3babbar
-𒆭	hu2
-𒆭	ku4
-𒆭	kur9
-𒆭	lilv
-𒆯	bandilifa
-𒆯	bube
-𒆯	dabafin
-𒆯	daban
-𒆯	efdav
-𒆯	efqa
-𒆯	fandilimma
-𒆯	fendilima
-𒆯	findilib
-𒆯	findilimma
-𒆯	gaml
-𒆯	guruf2
-𒆯	gurufda
-𒆯	gurufta
-𒆯	gurufti
-𒆯	gurusa
-𒆯	hirin2
-𒆯	kakkala
-𒆯	kakkuda
-𒆯	kakkufa
-𒆯	kakkula
-𒆯	ku7
-𒆯	kud5
-𒆯	kuf6
-𒆯	kukkuda
-𒆯	kukkufa
-𒆯	kukula
-𒆯	kuruf
-𒆯	kurufda
-𒆯	tubafin
-𒆯𒆯	ku7ku7
-𒆯𒆯	kukku
-𒆰	fabalbal
-𒆰	gu9
-𒆰	gul2
-𒆰	ku9
-𒆰	kul
-𒆰	kula
-𒆰	kulu
-𒆰	nu5
-𒆰	nujun
-𒆰	numu
-𒆰	numun
-𒆰	numund
-𒆰	qul
-𒆰	til8
-𒆰	zar4
-𒆰	zarav
-𒆰	zer
-𒆰	zir
-𒆰	ziri
-𒆱	tilv
-𒆲	ku14
-𒆲	kun
-𒆲	kunu
-𒆲	megidav
-𒆲	nunnam
-𒆲	qun
-𒆳	amma
-𒆳	anubu
-𒆳	fad
-𒆳	fada
-𒆳	fadi
-𒆳	fadu
-𒆳	fahan
-𒆳	fat
-𒆳	fata
-𒆳	fax
-𒆳	ge21
-𒆳	gen3
-𒆳	gin3
-𒆳	gina3
-𒆳	gur16
-𒆳	kin3
-𒆳	kur
-𒆳	lad
-𒆳	lat
-𒆳	lata
-𒆳	lax
-𒆳	mad
-𒆳	mak0
-𒆳	mat
-𒆳	max
-𒆳	nad
-𒆳	nat
-𒆳	nata
-𒆳	qur2
-𒆳	rafu
-𒆳	raman
-𒆳	ramanu
-𒆳	rammanu
-𒆳	razu
-𒆳	sad
-𒆳	sat
-𒆳	sata
-𒆳	zizanu
-𒆳𒈽𒍝𒆠	namru
-𒆳𒋛𒀀𒂵	nenin
-𒆳𒋾	parsa
-𒆴	gudibir2
-𒆴	lamhu
-𒆵	kuf9
-𒆵	kufu2
-𒆵	uh3
-𒆶	hirinv
-𒆷	fika
-𒆷	fikv
-𒆷	la
-𒆸	ella2
-𒆸	ellag
-𒆸	ellaj
-𒆸	gil2
-𒆸	gili2
-𒆸	gir8
-𒆸	girenv
-𒆸	giri8
-𒆸	girim
-𒆸	girin
-𒆸	gud8
-𒆸	gur4
-𒆸	gurun3
-𒆸	hab
-𒆸	haba
-𒆸	hap
-𒆸	illag
-𒆸	kel
-𒆸	kele
-𒆸	kil
-𒆸	kili
-𒆸	kilib
-𒆸	kir3
-𒆸	kur4
-𒆸	kuru4
-𒆸	kuv
-𒆸	lagab
-𒆸	lugud2
-𒆸	ni10
-𒆸	nigi2
-𒆸	nigin2
-𒆸	niji2
-𒆸	nijin2
-𒆸	nimen2
-𒆸	nin4
-𒆸	qel
-𒆸	qer3
-𒆸	qil
-𒆸	qir3
-𒆸	re3
-𒆸	rem
-𒆸	reme
-𒆸	ri3
-𒆸	rim
-𒆸	rin
-𒆸	sim4
-𒆸	surv
-𒆸	suv
-𒆸	tuku6
-𒆸	tukulv
-𒆸	tukur
-𒆸	tur6
-𒆸𒆸	banv
-𒆸𒆸	garadin5
-𒆸𒆸	ifhara3
-𒆸𒆸	karadin5
-𒆸𒆸	kel3
-𒆸𒆸	kil3
-𒆸𒆸	kilav
-𒆸𒆸	kili3
-𒆸𒆸	kilib3
-𒆸𒆸	kiluv
-𒆸𒆸	kin4
-𒆸𒆸	ni6
-𒆸𒆸	nigginaku
-𒆸𒆸	niggiv
-𒆸𒆸	nigi
-𒆸𒆸	nigin
-𒆸𒆸	nijin
-𒆸𒆸	nimenv
-𒆸𒆸	nin3
-𒆸𒆸	nini
-𒆸𒆸	ninni2
-𒆸𒆸	rin3
-𒆸𒌋𒆕	mud4
-𒆹	a,a3
-𒆹	a9
-𒆹	abbar
-𒆹	abbarav
-𒆹	ablal2
-𒆹	afte2
-𒆹	aia4
-𒆹	ambar
-𒆹	ambara
-𒆹	anbar
-𒆹	as4
-𒆹	aslum
-𒆹	aya4
-𒆹	bugin
-𒆹	bunij
-𒆹	bunin
-𒆹	elamkuf4
-𒆹	ellamkuf4
-𒆹	engurv
-𒆹	fuk3
-𒆹	gunin2
-𒆹	idv
-𒆹	iv
-𒆹	kunin2
-𒆹	nammav
-𒆹	nammuv
-𒆹	puginv
-𒆹	sug
-𒆹	sugiv
-𒆹	suk
-𒆹	suq
-𒆹	umun11
-𒆹	zikumv
-𒆹	zug
-𒆹	zuk
-𒆹	zuq
-𒆹𒈝	as4lum
-𒆹𒈝	suluhu4
-𒆹𒈝	sulumhi4
-𒆹𒈝	zuluhu4
-𒆹𒋻	inda2
-𒆺	edakua2
-𒆻	agar3
-𒆼	ablal
-𒆼	kinbur
-𒆽	gala4
-𒆽	kala4
-𒆾	ama6
-𒇀	gigir
-𒇀	gigira
-𒇀	pu6
-𒇀	tul8
-𒇁	kunin3
-𒇂	gala11
-𒇂	kala10
-𒇂	sidug
-𒇂	sidugga
-𒇃	bara5
-𒇃	para5
-𒇄	sidug2
-𒇄	siduga2
-𒇄	sidugga2
-𒇅	abbarv
-𒇅	aftev
-𒇅	ambarv
-𒇅	aslumv
-𒇅	asv
-𒇅	ayav
-𒇅	bugin2
-𒇅	bunij2
-𒇅	bunin2
-𒇅	delen3
-𒇅	delena3
-𒇅	dilim5
-𒇅	dilin3
-𒇅	dilina3
-𒇅	duruna4
-𒇅	ellamkufv
-𒇅	guninv
-𒇅	immindu2
-𒇅	inda4
-𒇅	kuninv
-𒇅	ninda4
-𒇅	nindu
-𒇅	ninindu
-𒇅	sugv
-𒇅	tinur3
-𒇅	umunv
-𒇅	zugv
-𒇆	,u3
-𒇆	dabv
-𒇆	dib5
-𒇆	fara4
-𒇆	furim3
-𒇆	furu3
-𒇆	furum3
-𒇆	furun3
-𒇆	gana5
-𒇆	ganam5
-𒇆	u,3
-𒇆	ua
-𒇆	wav
-𒇆𒇻𒄭𒀀	usduha
-𒇆𒇻𒄭𒀀	uzduha
-𒇇	dibv
-𒇇	ferba
-𒇇	furim
-𒇇	furu
-𒇇	furum
-𒇇	furun
-𒇇	gana4
-𒇇	ganam4
-𒇇	gayayu
-𒇇	lahar
-𒇇	lahrav
-𒇇	lahru
-𒇇	lahrum
-𒇇	u8
-𒇇	ua
-𒇇	us5
-𒇇	uz5
-𒇇	wav
-𒇇𒀀	u,a
-𒇇𒀀	u,i
-𒇇𒀀	u,u
-𒇈	elamkuf3
-𒇈	ellamkuf3
-𒇉	angur
-𒇉	bunig3
-𒇉	bunij3
-𒇉	engur
-𒇉	ev
-𒇉	gilugu
-𒇉	gur22
-𒇉	i8
-𒇉	id3
-𒇉	lammu6
-𒇉	namma
-𒇉	nammu
-𒇉	zikum
-𒇉	zikumuv
-𒇉𒀀	iv
-𒇊	umun6
-𒇋	agar2
-𒇋	bara7
-𒇋	fara2
-𒇋	immav
-𒇋	para7
-𒇌	bun
-𒇌	delen
-𒇌	delena
-𒇌	dilim
-𒇌	dilim3
-𒇌	dilin
-𒇌	dilina
-𒇌	duruna2
-𒇌	elamkuf
-𒇌	ellamkuf
-𒇌	ilamma
-𒇌	illamma
-𒇌	immindu
-𒇌	inda5
-𒇌	ninda3
-𒇌	nindu2
-𒇌	ninindu2
-𒇌	tinur
-𒇌	tinuru
-𒇌	tunur
-𒇍	ellamkufv
-𒇎	elamkufv
-𒇎	ellamkufv
-𒇏	gala5
-𒇏	kala5
-𒇐	ablalv
-𒇐	gukin
-𒇐	udda
-𒇑	dagrim
-𒇑	dagrin
-𒇑	garim
-𒇑	garin
-𒇑	jarim
-𒇑	jarin
-𒇑	tagrimv
-𒇑	tagrinv
-𒇒	esir2
-𒇒	fukumv
-𒇒	kunin
-𒇓	esirha
-𒇓	esirhia
-𒇔	niginv
-𒇕	gigir3
-𒇖	akan3
-𒇖	akkan3
-𒇖	elamkuf2
-𒇖	ellamkuf2
-𒇗	bara9
-𒇗	irib2
-𒇗	para9
-𒇙	bara6
-𒇙	men4
-𒇙	para6
-𒇚	muffagana
-𒇛	udub
-𒇜	ferimsur
-𒇜	ferinsur
-𒇝	mev
-𒇝	sagduduv
-𒇞	me9
-𒇞	muffagana2
-𒇞	sagdudu
-𒇟	fu5
-𒇟	fuf5
-𒇠	fu6
-𒇠	fuf6
-𒇡	bu14
-𒇡	bul5
-𒇡	buru16
-𒇡	car
-𒇡	cara
-𒇡	ferim2
-𒇡	sar6
-𒇡	sur8
-𒇡	zal2
-𒇡	zar
-𒇡	zara
-𒇡	zarih
-𒇡	zur4
-𒇢	sidugav
-𒇣	bara8
-𒇣	fara3
-𒇣	furu2
-𒇣	furun2
-𒇣	ninmuf
-𒇣	para8
-𒇤	fedur
-𒇥	bu4
-𒇥	bu6
-𒇥	dul2
-𒇥	gala3
-𒇥	gigir2
-𒇥	gigira2
-𒇥	hab2
-𒇥	hap2
-𒇥	kala3
-𒇥	pu2
-𒇥	tukurv
-𒇥	tul2
-𒇥	ub4
-𒇥	xul
-𒇦	ablal3
-𒇦	amah
-𒇦	bugin4
-𒇦	bunin4
-𒇦	humuh
-𒇦	umah
-𒇦	umuh
-𒇦	umun5
-𒇧	bu5
-𒇧	bul
-𒇧	bur10
-𒇧	buruv
-𒇧	nenna2
-𒇧	nenni2
-𒇧	ninna2
-𒇧	ninni4
-𒇧	ninnim4
-𒇧	ninnuv
-𒇧	nussu
-𒇧	pul
-𒇧	tu13
-𒇧	tug4
-𒇧	tuk4
-𒇧	tuku4
-𒇧	zansur
-𒇧𒇧	bu5bu5
-𒇧𒇧	bubbu
-𒇧𒇧	bubuv
-𒇧𒇧	nenna
-𒇧𒇧	nenni
-𒇧𒇧	nin7
-𒇧𒇧	ninna
-𒇧𒇧	ninnu2
-𒇧𒇧	tutke
-𒇧𒇧	tutki
-𒇧𒇧	tutku
-𒇨	ufera
-𒇨	uferi
-𒇨	ugra
-𒇨	ugri
-𒇩	umun12
-𒇩	umuna12
-𒇪	nigin11
-𒇪	nimenv
-𒇫	buruv
-𒇫	gurun4
-𒇫	guruv
-𒇬	lagal
-𒇬	lagar
-𒇬	nagal
-𒇭	su7
-𒇭	sug8
-𒇭	sul4
-𒇭	sur12
-𒇭	sura12
-𒇮	bun
-𒇮	lugud4
-𒇮	suhirim
-𒇮	suhirin
-𒇯	du6
-𒇯	dul6
-𒇯	til2
-𒇯	tu21
-𒇯	tul5
-𒇯	xul3
-𒇯𒁺	e11
-𒇯𒁺	ed3
-𒇯𒁺	gigir4
-𒇯𒁽	e12
-𒇯𒁽	ed4
-𒇰	fumunda
-𒇰	fumunv
-𒇰	sumunda
-𒇱	lahfu
-𒇲	furuv
-𒇲	furv
-𒇲	la2
-𒇲	lal
-𒇲	luv
-𒇲	sur5
-𒇲	suru5
-𒇲	zur5
-𒇲	zuru5
-𒇲𒆕	la,u7
-𒇲𒆕	lal,u7
-𒇲𒆸	fur5
-𒇲𒆸	nanga2
-𒇲𒆸	nigin7
-𒇲𒆸	nimem3
-𒇲𒆸	surv
-𒇲𒆸	ufar4
-𒇲𒆸	ufur4
-𒇲𒆸	usar4
-𒇲𒆸	usur4
-𒇲𒉌	la,u6
-𒇲𒉌	lal,u6
-𒇲𒊬	nanga4
-𒇲𒊬	nigin9
-𒇲𒊬	nijin9
-𒇲𒊬	nimen5
-𒇲𒊬	ufar2
-𒇲𒊬	ufur2
-𒇲𒊬	usar2
-𒇳	kurnun
-𒇳	la,u
-𒇳	la5
-𒇳	lal,u
-𒇳	lal2
-𒇳	lalla
-𒇳	lallal
-𒇳	papnun
-𒇳𒀀	la,u5
-𒇳𒀀	lal,u5
-𒇳𒁺	uku2
-𒇳𒁺	ukur3
-𒇳𒁺𒁺	uku5
-𒇳𒁺𒁺	ukur4
-𒇳𒄬	halba4
-𒇳𒄬	halbi4
-𒇳𒄬	halbu4
-𒇳𒄬	halpiav
-𒇳𒄬	halpiv
-𒇳𒆕	la,u4
-𒇳𒆕	lal,u4
-𒇳𒆸	fur6
-𒇳𒆸	nanga
-𒇳𒆸	nigin5
-𒇳𒆸	nijin5
-𒇳𒆸	nimen
-𒇳𒆸	ufar3
-𒇳𒆸	ufur3
-𒇳𒆸	usar3
-𒇳𒉌	la,u3
-𒇳𒉌	lal,u3
-𒇳𒊬	fur4
-𒇳𒊬	nanga3
-𒇳𒊬	nigin8
-𒇳𒊬	nijin8
-𒇳𒊬	nimen4
-𒇳𒊬	ufar
-𒇳𒊬	ufur
-𒇳𒊬	usar
-𒇳𒊬	usur
-𒇳𒌆	surv
-𒇳𒌆	ufurv
-𒇳𒌋	la,uv
-𒇳𒍇	halba5
-𒇳𒍇	halbi5
-𒇳𒍇	halbu5
-𒇳𒍇	halpi
-𒇳𒍇	halpia
-𒇳𒍇	halpiav
-𒇴	efv
-𒇴	la12
-𒇴	lam
-𒇴	lama
-𒇴	lammav
-𒇴	lim3
-𒇴	lugv
-𒇴𒊕	fubav
-𒇵	arad3
-𒇵	ef22
-𒇵	efuv
-𒇵	if11
-𒇵	lam7
-𒇶	arata
-𒇶	aratta
-𒇶	araxa
-𒇶	furipak2
-𒇶	furippak2
-𒇶	furupak2
-𒇶	furuppak2
-𒇷	en3
-𒇷	gub2
-𒇷	gup2
-𒇷	le
-𒇷	li
-𒇷	ni8
-𒇷	nu9
-𒇸	il9
-𒇸	kurv
-𒇸	lil
-𒇸	sukuv
-𒇹	4difcvb
-𒇹	4difvb
-𒇹	arba
-𒇹	arrap
-𒇹	erba
-𒇹	erbe
-𒇹	lam4
-𒇹	lammu2
-𒇹	lim2
-𒇹	limmu2
-𒇹	limu2
-𒇺	del2
-𒇺	dili2
-𒇺	dilim2
-𒇺	li12
-𒇺	lif
-𒇺	lih4
-𒇺	lis
-𒇺	liz
-𒇺	mal4
-𒇻	eze
-𒇻	lu
-𒇻	lug
-𒇻	nu12
-𒇻	si6
-𒇻	udu
-𒇻𒂠𒃻𒆠	ugnimv
-𒇻𒆠𒆕	zarah2
-𒇻𒋢	fimafki
-𒇻𒋢𒀀	fimafki2
-𒇼	ad3
-𒇼	adda2
-𒇽	addav
-𒇽	duv
-𒇽	fa11
-𒇽	fagav
-𒇽	fajav
-𒇽	giriv
-𒇽	lu2
-𒇽	na6
-𒇽	ruh2
-𒇽𒁹	gal10
-𒇽𒁹	gala10
-𒇽𒂗	daparav
-𒇽𒇽	adaminv
-𒇽𒇽	gigamv
-𒇽𒇽	inbirv
-𒇽𒈨𒂗	daparu
-𒇽𒈨𒂗	saparu
-𒇾	dubal5
-𒇿	ad6
-𒇿	adav
-𒇿	adda
-𒇿	at6
-𒈀	erev
-𒈀	erv
-𒈀𒇲	efela
-𒈀𒇲	efelal
-𒈀𒇲	id
-𒈀𒇲	irv
-𒈁	er13
-𒈁	ere13
-𒈁	eri13
-𒈁	ir13
-𒈂	faga
-𒈂	faja
-𒈂	fe29
-𒈂	hef5
-𒈃	kama5
-𒈄	af
-𒈅	dubal3
-𒈇	zanabal2
-𒈈	dubal6
-𒈈	gurud2
-𒈉	zanabal
-𒈊	dinig3
-𒈊	eflug
-𒈊	har3
-𒈊	hara3
-𒈊	teflug
-𒈋	dinig2
-𒈌	du14
-𒈍	tallu
-𒈎	zanabal3
-𒈏	af
-𒈐	aflag7
-𒈐	azalag7
-𒈐	azlag7
-𒈐	dubal7
-𒈑	lil8
-𒈒	adamen
-𒈓	adamin
-𒈓	enbir
-𒈓	gigam
-𒈓	inbir
-𒈓	pagrav
-𒈓	urbigu3
-𒈓	urbingu3
-𒈔	daparav
-𒈔	kapara3
-𒈔	karafv
-𒈔	pagra3
-𒈕	ad
-𒈕	adv
-𒈕	dimv
-𒈕	ri9
-𒈕	rin5
-𒈕	ug8
-𒈕𒈾	arinav
-𒈖	gadv
-𒈖	gar5
-𒈖	gudv
-𒈖	gug2
-𒈖	kuk2
-𒈖	lu3
-𒈗	bifeba
-𒈗	bifebi
-𒈗	far3
-𒈗	farav
-𒈗	farra
-𒈗	farru
-𒈗	farrum
-𒈗	fugur
-𒈗	hanif2
-𒈗	kaffeba
-𒈗	kaffebi
-𒈗	lillan
-𒈗	lugal
-𒈗	lugala
-𒈗	nurili
-𒈗	nurra
-𒈗	rab3
-𒈗	sag4
-𒈗	saj4
-𒈗𒃵	dimv
-𒈗𒃶	dim9
-𒈗𒄰	dim11
-𒈘	adamen2
-𒈘	adamin2
-𒈘	dadrum
-𒈘	gug5
-𒈘	kukuv
-𒈙	adamenv
-𒈙	ev
-𒈙	gug5
-𒈚	dim3
-𒈛	fukal
-𒈛	fukkal
-𒈛	huluh
-𒈛	lah3
-𒈛	laha3
-𒈛	lih3
-𒈛	luh
-𒈛	luhu
-𒈛	nah
-𒈛	rah
-𒈛	rih
-𒈛	ruh
-𒈛	subur2
-𒈛	sugal7
-𒈛	sukal
-𒈛	sukkal
-𒈜	bah3
-𒈜	buh
-𒈜	dugav
-𒈜	dunga2
-𒈜	fatam
-𒈜	fattam
-𒈜	faxam
-𒈜	fe11
-𒈜	ilumer3
-𒈜	ka5
-𒈜	kufum2
-𒈜	lab2
-𒈜	leb
-𒈜	lep
-𒈜	lib
-𒈜	libi
-𒈜	lip
-𒈜	lu5
-𒈜	lub
-𒈜	lugv
-𒈜	lul
-𒈜	lulu
-𒈜	lup
-𒈜	nar
-𒈜	nari
-𒈜	pah
-𒈜	pan2
-𒈜	pih
-𒈜	puh
-𒈜	sar7
-𒈜	sulug
-𒈜	zulug
-𒈜𒀀	ka10
-𒈜𒁆	tegi2
-𒈜𒁆	tigi2
-𒈜𒁆	tigu2
-𒈝	eger5
-𒈝	egir5
-𒈝	ejir5
-𒈝	gamv
-𒈝	gu15
-𒈝	gud6
-𒈝	gum2
-𒈝	gumu
-𒈝	gun5
-𒈝	guz
-𒈝	hu5
-𒈝	hum
-𒈝	humu
-𒈝	hus
-𒈝	huz
-𒈝	kuc2
-𒈝	kujv
-𒈝	kunv
-𒈝	kus2
-𒈝	lamv
-𒈝	lu4
-𒈝	lum
-𒈝	luma
-𒈝	lumu
-𒈝	nim4
-𒈝	nu4
-𒈝	num2
-𒈝	qum3
-𒈝𒈝	gugumu
-𒈝𒈝	luhum
-𒈞	gum2gum2
-𒈞	gumgum
-𒈞𒁽	gum2gum2kaf4
-𒈞𒋙	guhfu2
-𒈞𒋙	gum2gum2fu2
-𒈞𒋙	gumgumfu
-𒈟	lugud3
-𒈠	ma
-𒈠	pef3
-𒈠	peffe
-𒈠	wa6
-𒈡	firv
-𒈢	durba
-𒈢	hafhur
-𒈣	huv
-𒈣	ma2
-𒈣𒅊	sur10
-𒈣𒅊	sura10
-𒈣𒅊	surru2
-𒈣𒅊	zur3
-𒈣𒆕	delluv
-𒈣𒆕	dilurv
-𒈣𒆕	dirgulv
-𒈣𒆕	targulv
-𒈣𒈮	dellu
-𒈣𒈮	dergul
-𒈣𒈮	dilu
-𒈣𒈮	dilur
-𒈣𒈮	dimgul
-𒈣𒈮	dirgul
-𒈣𒈮	durgul
-𒈣𒈮	targul
-𒈤	al6
-𒈤	futur
-𒈤	mah
-𒈤	maha
-𒈤	meh
-𒈤	mih
-𒈥	gar7
-𒈥	jar7
-𒈥	mar
-𒈥	mara
-𒈥	war2
-𒈥𒌅	amurrum
-𒈦	12dif
-𒈦	12difc
-𒈦	ba7
-𒈦	baf
-𒈦	ma7
-𒈦	mac
-𒈦	maf
-𒈦	mafa
-𒈦	mao
-𒈦	mas
-𒈦	naf
-𒈦	sa9
-𒈦	til9
-𒈦	waf
-𒈦	zipah
-𒈦𒂗𒆕	mafda2
-𒈦𒄘𒃼	dal2
-𒈦𒄘𒃼	dalla
-𒈦𒆕	mafda
-𒈦𒆕𒂗	mafda3
-𒈦𒈫	mafmin
-𒈦𒈫	sagmin
-𒈦𒈫	sajmin
-𒈦𒉺	maf3
-𒈦𒌋	gidim2
-𒈦𒌋	giguru2
-𒈦𒌋𒌋	mafmin
-𒈦𒌋𒌋	sagman
-𒈦𒌋𒌋	sagmin
-𒈦𒌋𒌋	sajgidim
-𒈦𒌋𒌋	sajman
-𒈦𒌋𒌋	sajmin
-𒈧	kun8
-𒈧	maf2
-𒈧	mafaku
-𒈧	maz0
-𒈧	maz2
-𒈨	ba13
-𒈨	def4
-𒈨	dif4
-𒈨	fab4
-𒈨	feb
-𒈨	fep
-𒈨	fib
-𒈨	fip
-𒈨	galv
-𒈨	gav
-𒈨	gev
-𒈨	ifib
-𒈨	isib
-𒈨	ma6
-𒈨	me
-𒈨	mef2
-𒈨	men2
-𒈨	mi3
-𒈨	sep
-𒈨	sib
-𒈨	sip
-𒈨	tuba
-𒈨𒀭𒊺𒉀	kurku
-𒈨𒉣𒋳	gafamv
-𒈨𒌍	ef17
-𒈨𒌍	mef
-𒈨𒌍	mes3
-𒈨𒌍	mif2
-𒈨𒌍	wif
-𒈩	dubv
-𒈩	kifib
-𒈩	mef3
-𒈩	mes
-𒈩	mesa
-𒈩	mesi
-𒈩	mez
-𒈩	mic
-𒈩	mif
-𒈩	mis
-𒈩	red
-𒈩	ret
-𒈩	rid
-𒈩	rit
-𒈩	rix
-𒈩𒊒	rig11
-𒈪	cil2
-𒈪	dugud2
-𒈪	ga12
-𒈪	ge6
-𒈪	gi6
-𒈪	gig2
-𒈪	giggi
-𒈪	gigi2
-𒈪	gikki
-𒈪	je6
-𒈪	ji6
-𒈪	ku10
-𒈪	ku10ku10
-𒈪	kukku5
-𒈪	kuku5
-𒈪	me2
-𒈪	mi
-𒈪	muf9
-𒈪	mufi
-𒈪	mufu
-𒈪	sil4
-𒈪	suv
-𒈪	wi4
-𒈪𒈪	kukku2
-𒈪𒈪	kukkug2
-𒈪𒈾𒀊𒌋𒄞	futumv
-𒈪𒉭	ge17
-𒈪𒉭	gi17
-𒈪𒉭	gib3
-𒈪𒉭	gig
-𒈪𒉭	kij
-𒈪𒉭	kik
-𒈪𒉭	qiq
-𒈪𒉭	simv
-𒈫	2dif
-𒈫	2difc
-𒈫	fin2
-𒈫	fina
-𒈫	menv
-𒈫	min
-𒈫	mina
-𒈬	fad2
-𒈬	fu10
-𒈬	fum3
-𒈬	fumu
-𒈬	gu10
-𒈬	i14
-𒈬	ia5
-𒈬	ju10
-𒈬	mehida
-𒈬	mehidi
-𒈬	mehidu
-𒈬	mu
-𒈬	muhaldim
-𒈬	muhaldima
-𒈬	suh7
-𒈬	tah3
-𒈬	tuh3
-𒈬	wu4
-𒈬𒁍	mudra6
-𒈬𒁍	mudru6
-𒈬𒁍	munzerv
-𒈬𒈨𒌋𒌋𒌋	fumati
-𒈬𒈨𒌋𒌋𒌋	fuwati
-𒈬𒍑𒌆𒉿	muftu2
-𒈬𒍑𒌆𒉿	muftug2
-𒈭	dah
-𒈭	tah
-𒈭	taha
-𒈭	tuh2
-𒈭	xah
-𒈮	buk
-𒈮	fuk2
-𒈮	gaggim
-𒈮	gagim
-𒈮	gakim
-𒈮	guggim
-𒈮	gugim
-𒈮	gukim
-𒈮	mug
-𒈮	muga
-𒈮	muguv
-𒈮	muk
-𒈮	muq
-𒈮	puk
-𒈮	uttu4
-𒈮	wuk
-𒈯	uttu4
-𒈯	uxu4
-𒈯	zadim
-𒈰	fub4
-𒈰	munfub
-𒈰	munsub
-𒈰	musub
-𒈰	sub5
-𒈰	sumur3
-𒈱	eger6
-𒈱	egir6
-𒈱	ejir6
-𒈱	lumv
-𒈱	mur7
-𒈱	mur8
-𒈱	murgu2
-𒈲	cer
-𒈲	cir
-𒈲	cur2
-𒈲	fahan2
-𒈲	fer10
-𒈲	ferah
-𒈲	fir10
-𒈲	fubav
-𒈲	imdudu
-𒈲	irhan
-𒈲	muf
-𒈲	mus
-𒈲	muz
-𒈲	nerah
-𒈲	nirah
-𒈲	sahan
-𒈲	uludi
-𒈲	uluki
-𒈲	wuf
-𒈲	zer3
-𒈲	zir3
-𒈲𒊭	fubav
-𒈳	fev
-𒈵	fev
-𒈶𒀀𒈾	arinav
-𒈷	arinav
-𒈸	kunigara4
-𒈸	mufdama2
-𒈸	mufkuv
-𒈸	mufv
-𒈸	re8
-𒈸	ri8
-𒈸	rin4
-𒈸𒀀𒈾	arina
-𒈸𒀀𒈾	erina8
-𒈸𒀀𒈾	irina
-𒈹	ennin
-𒈹	fe23
-𒈹	fed12
-𒈹	fuba4
-𒈹	gafaananna
-𒈹	iftar
-𒈹	inana
-𒈹	inanna
-𒈹	inini
-𒈹	innana
-𒈹	innin
-𒈹	mim2
-𒈹	muf3
-𒈹	mufku
-𒈹	nin2
-𒈹	ninni6
-𒈹	sar5
-𒈹	se27
-𒈹	sed6
-𒈹	sedi6
-𒈹	suba4
-𒈹	suh10
-𒈹	suku6
-𒈹	sukud3
-𒈹	sukuf
-𒈹	sus2
-𒈹	susbu4
-𒈹	suz2
-𒈹	zanaru
-𒈹	zannaru
-𒈹𒀊	sugal5
-𒈹𒀊	zabala5
-𒈹𒀊	zabalam5
-𒈹𒀕	sugal3
-𒈹𒀕	zabala3
-𒈹𒀕	zabalam3
-𒈹𒀕𒍝	zabalav
-𒈹𒁍	susbu3
-𒈹𒁍	suzbu3
-𒈹𒁲	amagiv
-𒈹𒁲	fe17
-𒈹𒁲	fed10
-𒈹𒁲	halbav
-𒈹𒁲	halbiv
-𒈹𒁲	mabiv
-𒈹𒁲	mammiv
-𒈹𒁲	se25
-𒈹𒁲	sed4
-𒈹𒁲	sedi4
-𒈹𒂞	fufin
-𒈹𒂞	fufina
-𒈹𒂞	fufinak
-𒈹𒂞	fufum
-𒈹𒂞	infufinak
-𒈹𒂞	susan
-𒈹𒍝	fuba3
-𒈹𒍝	namri
-𒈹𒍝	suba3
-𒈹𒍝	subv
-𒈹𒍝𒀕	sugal4
-𒈹𒍝𒀕	zabala4
-𒈹𒍝𒀕	zabalam4
-𒈽	fe24
-𒈽	fed13
-𒈽	fufinakv
-𒈽	fuh
-𒈽	fukv
-𒈽	fusbu
-𒈽	muf2
-𒈽	se28
-𒈽	sed7
-𒈽	sedi7
-𒈽	sih4
-𒈽	su10
-𒈽	sufbu
-𒈽	suh
-𒈽	suku5
-𒈽	sukud2
-𒈽	sus
-𒈽	susbu2
-𒈽	suz
-𒈽	suzbu2
-𒈽	tifpak
-𒈽𒁍	susbu
-𒈽𒁍	suzbu
-𒈽𒋠𒇴	fufuv
-𒈾	aniku
-𒈾	na
-𒈾	ne6
-𒈾	nu8
-𒈾𒊒	hurim
-𒈾𒊒	hurin
-𒈿	daramv
-𒈿	fev
-𒈿	na2
-𒈿	nad3
-𒈿	ne7
-𒈿	nu2
-𒈿	nud
-𒈿	timuav
-𒉀	eref2
-𒉀	erif2
-𒉀	hilib2
-𒉀	naga
-𒉀	naja
-𒉀	nak2
-𒉀	nama
-𒉀	nanga6
-𒉀	nidaba2
-𒉀	nisaba2
-𒉀	te3
-𒉀	teme
-𒉀	tu22
-𒉀	ugav
-𒉁	teme2
-𒉂	tu23
-𒉃	dalhamun7
-𒉃	hamun
-𒉄	alla
-𒉄	bulug4
-𒉄	e10
-𒉄	haia
-𒉄	haya
-𒉄	ildumv
-𒉄	illa
-𒉄	lamga
-𒉄	nagar
-𒉄	nagara
-𒉄	niminv
-𒉄𒁍	ildu3
-𒉄𒁍	ildum3
-𒉄𒁍	ilduma3
-𒉄𒁍	ildumma3
-𒉄𒍞	tugul
-𒉄𒍞	tuhul
-𒉆	bir5
-𒉆	biv
-𒉆	fam4
-𒉆	fen3
-𒉆	fim2
-𒉆	na7
-𒉆	nam
-𒉆	oim2
-𒉆	pir6
-𒉆	si13
-𒉆	sim
-𒉆	sin2
-𒉆𒂗	pala2
-𒉆𒈗	pala
-𒉆𒊩𒌆	pala3
-𒉆𒋢	rug2
-𒉇	nam2
-𒉈	bar7
-𒉈	barav
-𒉈	be7
-𒉈	bel
-𒉈	bi2
-𒉈	bil
-𒉈	bila
-𒉈	bili
-𒉈	bir9
-𒉈	cah
-𒉈	ceh2
-𒉈	de3
-𒉈	di7
-𒉈	didalv
-𒉈	du17
-𒉈	farv
-𒉈	fe6
-𒉈	feg6
-𒉈	fej6
-𒉈	femv
-𒉈	ge9
-𒉈	gi9
-𒉈	gibil4
-𒉈	gir10
-𒉈	gum3
-𒉈	ibbiv
-𒉈	izi
-𒉈	izu
-𒉈	ku16
-𒉈	kum2
-𒉈	kun9
-𒉈	lam2
-𒉈	lama2
-𒉈	le9
-𒉈	lem4
-𒉈	li9
-𒉈	lim4
-𒉈	ne
-𒉈	ni5
-𒉈	nunv
-𒉈	pe5
-𒉈	pel
-𒉈	pi5
-𒉈	pil
-𒉈	qum2
-𒉈	te4
-𒉈	ti9
-𒉈	xe3
-𒉈	xi5
-𒉈	zah
-𒉈	ziv
-𒉈𒄀	env
-𒉈𒄀	gibil6
-𒉈𒄀	gir18
-𒉈𒄀	gira3
-𒉈𒄀	girra
-𒉈𒊒	erim2
-𒉈𒊒	erima2
-𒉈𒊒	erin7
-𒉈𒊒	nerim
-𒉈𒊒	neru
-𒉈𒊒	rim3
-𒉈𒊒	rum2
-𒉈𒋛𒀀	dubv
-𒉈𒋛𒀀	ganzer2
-𒉈𒋛𒀀	ganzir2
-𒉈𒋛𒀀	udub3
-𒉈𒋜	lisi
-𒉈𒋜	lisin
-𒉉	ef13
-𒉉	enten
-𒉉	entena
-𒉊	ef12
-𒉊	emef2
-𒉋	bel2
-𒉋	bi5
-𒉋	bil2
-𒉋	ge10
-𒉋	gi10
-𒉋	gibil
-𒉋	gibila
-𒉋	ne8
-𒉋	pel2
-𒉋	pil2
-𒉌	,a5
-𒉌	be3
-𒉌	bu16
-𒉌	cal
-𒉌	dev
-𒉌	dig
-𒉌	digi
-𒉌	dik
-𒉌	diq
-𒉌	fal3
-𒉌	famnu
-𒉌	far8
-𒉌	gamar
-𒉌	gub4
-𒉌	gur13
-𒉌	hav
-𒉌	i3
-𒉌	ia3
-𒉌	iliv
-𒉌	le2
-𒉌	li2
-𒉌	libv
-𒉌	lid2
-𒉌	mu5
-𒉌	ne2
-𒉌	ni
-𒉌	sal3
-𒉌	sar3
-𒉌	suf2
-𒉌	sul2
-𒉌	tik2
-𒉌	tiq2
-𒉌	uv
-𒉌	ya3
-𒉌	zagga
-𒉌	zaja
-𒉌	zal
-𒉌	zala
-𒉌	zalli
-𒉌	zanga
-𒉌	zar2
-𒉌𒄑	par4
-𒉌𒄑	para4
-𒉌𒇻	libv
-𒉌𒉌	ili
-𒉌𒌇	delmun
-𒉌𒌇	dilmun
-𒉌𒌇	dilmuna
-𒉌𒌇	telmun
-𒉌𒌇	tilmun
-𒉌𒌓	abnu
-𒉌𒌓	atumv
-𒉌𒌓	bar4
-𒉌𒌓	dag3
-𒉌𒌓	dak3
-𒉌𒌓	daq3
-𒉌𒌓	i4
-𒉌𒌓	ia4
-𒉌𒌓	na4
-𒉌𒌓	tak3
-𒉌𒌓	taq3
-𒉌𒌓	ya4
-𒉌𒌓	za2
-𒉌𒌓𒂗	enna
-𒉌𒌓𒅎	enaqa
-𒉌𒌓𒆠	atum
-𒉎	me10
-𒉎	ni2
-𒉏	alamav
-𒉏	deh3
-𒉏	dehi3
-𒉏	dih3
-𒉏	dihi3
-𒉏	elam
-𒉏	elama
-𒉏	elamu
-𒉏	enim2
-𒉏	nam3
-𒉏	nem
-𒉏	ni7
-𒉏	nim
-𒉏	nima
-𒉏	nu3
-𒉏	num
-𒉏	rum3
-𒉏	tehe3
-𒉏	tehi3
-𒉏	tu8
-𒉏	tum4
-𒉏	tumu4
-𒉐	kuv
-𒉐	tu25
-𒉐	tum3
-𒉐	tumu3
-𒉑	kir7
-𒉑	tum11
-𒉒	gur9
-𒉒	inda
-𒉒	nida2
-𒉒	ninda2
-𒉓	fam3
-𒉓	fan
-𒉓	samv
-𒉓	san3
-𒉓	sav
-𒉔	indagarav
-𒉕	sav
-𒉖	indagara
-𒉖	indagra
-𒉗	nindamekar
-𒉘	ag2
-𒉘	aga2
-𒉘	aj2
-𒉘	aka2
-𒉘	am2
-𒉘	eg3
-𒉘	ej3
-𒉘	em3
-𒉘	ig3
-𒉘	ij3
-𒉘	im3
-𒉘	ram
-𒉘	rama
-𒉘	ugv
-𒉚	agv
-𒉚	fam2
-𒉚	sa10
-𒉚	sam2
-𒉚𒀀	famv
-𒉚𒀀	samv
-𒉚𒀀	sav
-𒉚𒀀𒀭	famv
-𒉚𒀀𒀭	samv
-𒉚𒀀𒀭	sav
-𒉛	famv
-𒉛	samv
-𒉛	sav
-𒉜	sav
-𒉝	sav
-𒉞	muru11
-𒉞	murum11
-𒉞	ubudil
-𒉞	ubudili
-𒉞	ufbar6
-𒉞	ufbur6
-𒉞	ugudil
-𒉞	ugudili
-𒉞	ur7
-𒉞	uru6
-𒉞	urum
-𒉟	suhuf2
-𒉠	mur2
-𒉠	muri
-𒉠	muru2
-𒉠	murub4
-𒉠	nesag
-𒉠	nesaj
-𒉠	nisag
-𒉠	nisaj
-𒉠	sag5
-𒉠	saj5
-𒉠	sav
-𒉠	zag3
-𒉠	zaj3
-𒉠	zav
-𒉡	fir5
-𒉡	la3
-𒉡	nu
-𒉡	sarv
-𒉡	sir5
-𒉡	surv
-𒉡	ul2
-𒉢	duri
-𒉢	enfab
-𒉢	gefnu
-𒉢	gifnu
-𒉢	jefnuv
-𒉢	nu11
-𒉢	numv
-𒉢	nurv
-𒉢	pil6
-𒉢	sakarv
-𒉢	sudv
-𒉢𒁓	bur4
-𒉢𒁓	buru4
-𒉢𒁓	gasv
-𒉢𒁓	ugav
-𒉢𒁓𒆷	lagaf
-𒉢𒁓𒆷	lagafa
-𒉢𒁓𒆷	lagas
-𒉢𒁓𒆷	lagasa
-𒉢𒄑	jefnu
-𒉢𒄑	jifnu
-𒉢𒅕	buru15
-𒉢𒅕	gefnu2
-𒉢𒅕	gifnu2
-𒉢𒅕	jefnu2
-𒉢𒅕	jifnu2
-𒉢𒅕	sirru
-𒉣	abv
-𒉣	agargarav
-𒉣	cil
-𒉣	dabav
-𒉣	dabv
-𒉣	erida
-𒉣	eridu
-𒉣	eridug
-𒉣	eriduga
-𒉣	gar6
-𒉣	gara6
-𒉣	li11
-𒉣	nu6
-𒉣	nujv
-𒉣	nun
-𒉣	nuna
-𒉣	nunun
-𒉣	rabv
-𒉣	ri
-𒉣	sil2
-𒉣	za4
-𒉣	zalv
-𒉣	zel
-𒉣	zil
-𒉣𒇬	filamv
-𒉣𒇬	furumv
-𒉣𒇬	immalv
-𒉣𒇬	malv
-𒉣𒇬	surum
-𒉣𒇬	tur3
-𒉣𒈨	abgal
-𒉣𒈨𒁺	abrig
-𒉣𒈨𒋳	gafam
-𒉣𒈨𒋳	gaffu
-𒉣𒊺	kifi12
-𒉣𒊺	zi
-𒉤	gagav
-𒉤	galgav
-𒉤	jalgav
-𒉦	arhuf2
-𒉦	arhus2
-𒉦	fallam
-𒉦	filam
-𒉦	filav
-𒉦	immal2
-𒉦	uf5
-𒉧	akarv
-𒉨	rig
-𒉩	agargara
-𒉩	garv
-𒉩	nappilu
-𒉩𒆠	gur19
-𒉩𒆠	guru19
-𒉩𒆠	gurud
-𒉩𒆠	kur11
-𒉩𒆠	kuru11
-𒉩𒆠	kurud
-𒉩𒆠	kuruda
-𒉩𒆠	nunpe
-𒉩𒆠	zilpe
-𒉩𒊺	zi
-𒉪	fer7
-𒉪	nar3
-𒉪	narav
-𒉪	nenerv
-𒉪	ner
-𒉪	ninir
-𒉪	nir
-𒉪	nira
-𒉪	nur
-𒉪	ri5
-𒉪	tirv
-𒉫	adamen4
-𒉫	adamin4
-𒉫	eribura
-𒉫	fed3
-𒉫	feffed
-𒉫	fid3
-𒉫	iribura
-𒉫	liri6
-𒉫	liru6
-𒉫	lirum6
-𒉫	urgilim
-𒉬	akar
-𒉬	ega2
-𒉭	di
-𒉭	gida
-𒉭	huburv
-𒉭	mudv
-𒉭	nunu
-𒉭	nunus
-𒉭	nunuz
-𒉭	nus
-𒉭	nuz
-𒉭	pel5
-𒉭	sug9
-𒉭𒀖	nisagga
-𒉭𒁶	nigi3
-𒉭𒆨	nisaga
-𒉮	fakan5
-𒉮	saman5
-𒉮	usan3
-𒉮	usan3sur5
-𒉮	usanduv
-𒉮	usansuruv
-𒉮	usun
-𒉮	uzunv
-𒉯	harav
-𒉯	hubur
-𒉯	mud3
-𒉯	pihu2
-𒉰	lahtan5
-𒉱	usagv
-𒉱	usanv
-𒉲	pihu6
-𒉳	mud8
-𒉴	lahtan
-𒉴	lahtav
-𒉴	mudv
-𒉴	usagv
-𒉵	lahtan4
-𒉶	lahtan2
-𒉷	harubv
-𒉸	harav
-𒉹	lahtan3
-𒉺	addirv
-𒉺	ari3
-𒉺	aru
-𒉺	ba2
-𒉺	dur6
-𒉺	duru6
-𒉺	endur
-𒉺	fag3
-𒉺	fullat2
-𒉺	geftara
-𒉺	gidar
-𒉺	gidirv
-𒉺	gidri
-𒉺	gidru
-𒉺	gifturu
-𒉺	hac2
-𒉺	had
-𒉺	hanif3
-𒉺	has2
-𒉺	hat
-𒉺	hata
-𒉺	hax
-𒉺	haz2
-𒉺	hendur
-𒉺	hud
-𒉺	jedar
-𒉺	jedru
-𒉺	jefturu
-𒉺	jidri
-𒉺	jidru
-𒉺	kumv
-𒉺	kun2
-𒉺	lar
-𒉺	lu9
-𒉺	lug2
-𒉺	luj2
-𒉺	lun
-𒉺	maf4
-𒉺	midra
-𒉺	mu6
-𒉺	mua
-𒉺	muati
-𒉺	muatu
-𒉺	mudru
-𒉺	munsubv
-𒉺	muwa
-𒉺	muwati
-𒉺	muya
-𒉺	muyati
-𒉺	pa
-𒉺	sag3
-𒉺	sak3
-𒉺	seg3
-𒉺	si29
-𒉺	sig3
-𒉺	sigga2
-𒉺	siqqav
-𒉺	sullat2
-𒉺	ugula
-𒉺	ugulu
-𒉺	uv
-𒉺	zag2
-𒉺	zak2
-𒉺	zaq2
-𒉺𒀠	fabra
-𒉺𒀠	fapra
-𒉺𒀭	billuda
-𒉺𒀭	billudu
-𒉺𒀭	biluda
-𒉺𒀭	garza
-𒉺𒀭	garzu
-𒉺𒀭	jarza
-𒉺𒀭	jarzu
-𒉺𒀭	kuf4
-𒉺𒁖	gabar
-𒉺𒁖	kabar
-𒉺𒁖	kapar
-𒉺𒁖	nagada
-𒉺𒁖	rig10
-𒉺𒁖	ririg
-𒉺𒁖	udul11
-𒉺𒁖	udul9
-𒉺𒁖	utul11
-𒉺𒁖	utul9
-𒉺𒁺	mafkim3
-𒉺𒁼	mafkim2
-𒉺𒁽	barim
-𒉺𒁽	mafkim
-𒉺𒁽	parim
-𒉺𒂅	hursag
-𒉺𒂅	hursaj
-𒉺𒂍	fabra2
-𒉺𒂍	fapra2
-𒉺𒂷	luga
-𒉺𒂷	luja
-𒉺𒃶	sag2
-𒉺𒃶	seg11
-𒉺𒃶	sig11
-𒉺𒃶	sikiv
-𒉺𒄀	zigv
-𒉺𒄝	munsubv
-𒉺𒄸	rig8
-𒉺𒄸𒁺	rig7
-𒉺𒅁	fab
-𒉺𒅁	faba
-𒉺𒅁	fap
-𒉺𒅁	fib3
-𒉺𒅁	fip3
-𒉺𒅁	fub3
-𒉺𒅁	fup3
-𒉺𒅁	hamanzer
-𒉺𒅁	sab
-𒉺𒅁	sap
-𒉺𒅁	sip4
-𒉺𒅁	sipa2
-𒉺𒆕	hudbu
-𒉺𒆕	hutpu
-𒉺𒇻	fab5
-𒉺𒇻	fap5
-𒉺𒇻	nufka2
-𒉺𒇻	nufku2
-𒉺𒇻	nuska2
-𒉺𒇻	nusku2
-𒉺𒇻	re,e
-𒉺𒇻	re,i
-𒉺𒇻	re,u
-𒉺𒇻	sap3
-𒉺𒇻	sib2
-𒉺𒇻	siba
-𒉺𒇻	sibad
-𒉺𒇻	sip2
-𒉺𒇻	sipa
-𒉺𒇻	sipad
-𒉺𒇻	zip3
-𒉺𒈗	garza2
-𒉺𒈗	girza
-𒉺𒈗	jarza2
-𒉺𒈨𒌋𒌋𒌋	ari5
-𒉺𒉣𒇬	udulv
-𒉺𒊷	erida2
-𒉺𒊷	erimv
-𒉺𒊷	fanga7
-𒉺𒊷	gangud
-𒉺𒊷	tidimv
-𒉺𒊺	ifin
-𒉺𒊺	isin
-𒉺𒋢	tertu
-𒉺𒋤𒂖	sugv
-𒉺𒋼	en5
-𒉺𒋼	ninv
-𒉺𒋼𒋛	ensag
-𒉺𒋼𒋛	ensi2
-𒉺𒋼𒋛	ensik
-𒉺𒋼𒋛𒃻	ensiv
-𒉺𒌆	enfada
-𒉺𒌆	enfadu
-𒉺𒌆	nufka
-𒉺𒌆	nuska
-𒉺𒌆	nusku
-𒉺𒌇𒁺	rigv
-𒉺𒍇	suliliv
-𒉺𒍇	zililiv
-𒉺𒍇	zilulu
-𒉺𒍜	dud
-𒉺𒍜	duda
-𒉺𒍜	duduv
-𒉺𒍜	dunda
-𒉺𒍜	tud2
-𒉺𒍜	tudu
-𒉺𒍜	tunda
-𒉻	bad2
-𒉻	bat2
-𒉻	bu15
-𒉻	fug
-𒉻	fuk
-𒉻	fuku
-𒉻	fukun3
-𒉻	fukur2
-𒉻	fuq
-𒉻	futug
-𒉻	kur6
-𒉻	kurum6
-𒉻	kurummav
-𒉻	pad
-𒉻	pada
-𒉻	pat
-𒉻	pata
-𒉻	pav
-𒉻	pax
-𒉻𒀭𒈹	nidba
-𒉻𒀭𒈹	nindaba
-𒉻𒀭𒈹	ninni7
-𒉻𒀭𒈹	ninnim7
-𒉻𒀭𒈽	nindabav
-𒉻𒈹	nidba2
-𒉻𒈹	nindabav
-𒉻𒈹	ninnimv
-𒉻𒈹	ninniv
-𒉼	ba10
-𒉼	ban
-𒉼	bana
-𒉼	pan
-𒉼	pana
-𒉼	tir5
-𒉽	aha3
-𒉽	ba14
-𒉽	bab
-𒉽	bap
-𒉽	gur12
-𒉽	kur2
-𒉽	kuru2
-𒉽	munuv
-𒉽	pa4
-𒉽	pab
-𒉽	pap
-𒉽	qur4
-𒉽𒂊	pa5
-𒉽𒂊	pad5
-𒉽𒄬	puf2
-𒉽𒅊	isima
-𒉽𒅊	isimu
-𒉽𒅊	isimud
-𒉽𒅊	papugur2
-𒉽𒅊𒉣𒈨	isimu4
-𒉽𒅊𒉣𒈨	isimud4
-𒉽𒅖	pa6
-𒉽𒅖	pad6
-𒉽𒉽	aman
-𒉽𒉽	bu10
-𒉽𒉽	bulug3
-𒉽𒉽	buluj3
-𒉽𒉽	bulunv
-𒉽𒉽	bur13
-𒉽𒉽	dim4
-𒉽𒉽	munu4
-𒉽𒉽	pur13
-𒉽𒊺𒉽	munu5
-𒉾	ge19
-𒉾	gilili
-𒉾	gilim2
-𒉾	gilin
-𒉾	ka6
-𒉾	kif5
-𒉾	kifi5
-𒉾	kifib2
-𒉾	kilim
-𒉾	kilin
-𒉾	kuf10
-𒉾	nika
-𒉾	pef2
-𒉾	pif2
-𒉿	a3
-𒉿	am7
-𒉿	aw
-𒉿	bav
-𒉿	be6
-𒉿	bi3
-𒉿	buv
-𒉿	dav
-𒉿	ev
-𒉿	ew
-𒉿	gefdu
-𒉿	geftu
-𒉿	geftug
-𒉿	geftunuv
-𒉿	geltan
-𒉿	gifdu
-𒉿	giftu
-𒉿	giftug
-𒉿	giftunuv
-𒉿	i16
-𒉿	ia8
-𒉿	iu2
-𒉿	iw
-𒉿	jefdu
-𒉿	jeftu
-𒉿	jeftug
-𒉿	jestug
-𒉿	jifdu
-𒉿	jiftu
-𒉿	jiftug
-𒉿	jistug
-𒉿	ma9
-𒉿	me8
-𒉿	meftunuv
-𒉿	mi5
-𒉿	miftunuv
-𒉿	muftu
-𒉿	muftug
-𒉿	neda
-𒉿	pa12
-𒉿	pe
-𒉿	pi
-𒉿	ta7
-𒉿	tal2
-𒉿	tala2
-𒉿	til7
-𒉿	u17
-𒉿	uftu
-𒉿	uftug
-𒉿	uw
-𒉿	wa
-𒉿	we
-𒉿	wi
-𒉿	wu
-𒉿	ya
-𒉿	ye
-𒉿	yi
-𒉿	yu
-𒉿𒄑𒌆	jeftuv
-𒊀	wa4
-𒊄	we2
-𒊅	wi2
-𒊇	wu2
-𒊈	wu3
-𒊉	taltal
-𒊊	ne3
-𒊊	nemurv
-𒊊	nisku
-𒊊	niskum
-𒊊	pil7
-𒊊	pirig
-𒊊	piriga
-𒊊	pirij
-𒊊	pirija
-𒊊	ug2
-𒊊	uj2
-𒊊𒀕𒃲	nergal
-𒊊𒀕𒃲	nerigal
-𒊊𒊊	didanu
-𒊊𒊊	didanum
-𒊊𒊊	didnu
-𒊊𒊊	didnum
-𒊊𒊊	tidanu
-𒊊𒊊	tidanum
-𒊊𒊊	tidnim
-𒊊𒊊	tidnu
-𒊊𒌉	nemurv
-𒊊𒌉	nimurv
-𒊋	nib
-𒊌	pirig3
-𒊌	pirij3
-𒊌	u21
-𒊌	udv
-𒊌	ug
-𒊌	uk
-𒊌	uku4
-𒊌	uq
-𒊍	ac
-𒊍	as
-𒊍	asa
-𒊍	az
-𒊍	aza
-𒊍	uc4
-𒊍	ugv
-𒊍	us4
-𒊍	uz4
-𒊎	tidnum
-𒊏	ra
-𒊏	rah2
-𒊏𒊏	kutu2
-𒊐	rab
-𒊐	raba
-𒊐	rap
-𒊐𒃲	gufur2
-𒊐𒃲	jufur2
-𒊐𒃲	ur13
-𒊐𒃶	dim8
-𒊐𒄰	dim10
-𒊐𒈤	jufurv
-𒊐𒌉𒌉	jufurv
-𒊑	bagv
-𒊑	bakv
-𒊑	dal
-𒊑	dala
-𒊑	de5
-𒊑	degv
-𒊑	di5
-𒊑	ef11
-𒊑	fa7
-𒊑	huv
-𒊑	re
-𒊑	ri
-𒊑	rig5
-𒊑	tal
-𒊑	tala
-𒊑	xal
-𒊒	fib2
-𒊒	fub
-𒊒	fuba5
-𒊒	fup
-𒊒	fuv
-𒊒	gefba
-𒊒	gefbu
-𒊒	gefpa
-𒊒	gefpu
-𒊒	ilar
-𒊒	illar
-𒊒	illulu
-𒊒	illur
-𒊒	illuru
-𒊒	jefba
-𒊒	jefbu
-𒊒	jefpa
-𒊒	jefpu
-𒊒	ru
-𒊒	sub7
-𒊒𒉈	rimv
-𒊓	fa10
-𒊓	gid3
-𒊓	oa
-𒊓	sa
-𒊓𒄵𒆕	ellandu
-𒊔	kef4
-𒊔	kefe4
-𒊔	kifi4
-𒊕	dul7
-𒊕	dunga
-𒊕	fa24
-𒊕	fag
-𒊕	fak
-𒊕	faq
-𒊕	fegv
-𒊕	ref
-𒊕	refu
-𒊕	res
-𒊕	rif
-𒊕	ris
-𒊕	sa12
-𒊕	sag
-𒊕	saga
-𒊕	saggar
-𒊕	saj
-𒊕	saja
-𒊕	sajjar
-𒊕	sak
-𒊕	samv
-𒊕	san
-𒊕	saq
-𒊕	sur14
-𒊕	zug3
-𒊕𒀭	tirigi
-𒊕𒂅	fasuk
-𒊕𒂡	durme
-𒊕𒉺𒆸	zarah
-𒊕𒊩	eru2
-𒊕𒊩	erum2
-𒊖	kabv
-𒊗	muhhu
-𒊗	sagdu
-𒊗	sajdu
-𒊘	uru10
-𒊘	urum3
-𒊙	hulumv
-𒊚	muh2
-𒊚	muhhu
-𒊚𒃮	xv
-𒊛	gukin
-𒊜	hulum2
-𒊜	muhhu
-𒊝	kan3
-𒊝	kana3
-𒊞	dilib4
-𒊟	dilib6
-𒊟	eru3
-𒊟	erum3
-𒊠	dilib3
-𒊢	usag
-𒊢	usug3
-𒊢	uzug3
-𒊢	zug3
-𒊣	muh3
-𒊤	lib5
-𒊥	gud2
-𒊥	guda3
-𒊥	gudu2
-𒊦	dilib5
-𒊧	sagminv
-𒊧	sajminv
-𒊨	calmu
-𒊨	dilv
-𒊨	dul3
-𒊨	fur2
-𒊨	kuf2
-𒊨	kufu4
-𒊨	muh4
-𒊨	muhhu
-𒊨	our2
-𒊨	sumur
-𒊨	sur2
-𒊨	ugu5
-𒊩	f
-𒊩	fa12
-𒊩	fal
-𒊩	fel4
-𒊩	gal4
-𒊩	gambiv
-𒊩	jal4
-𒊩	kal4
-𒊩	lagarv
-𒊩	mam2
-𒊩	man2
-𒊩	mem
-𒊩	mev
-𒊩	mi2
-𒊩	mim
-𒊩	min2
-𒊩	mu10
-𒊩	mug2
-𒊩	muk0
-𒊩	muk3
-𒊩	munus
-𒊩	munuz
-𒊩	murub
-𒊩	nunusv
-𒊩	rag
-𒊩	rak
-𒊩	raq
-𒊩	sal
-𒊩	sala
-𒊩𒀠	eme7
-𒊩𒀠	sukkal3
-𒊩𒀲	eme3
-𒊩𒀴𒁮	murubv
-𒊩𒀴𒁮	nitadamv
-𒊩𒀾𒃼	af2gar3
-𒊩𒁇	rak0
-𒊩𒂗	emev
-𒊩𒂠	ege2
-𒊩𒂠	eger3
-𒊩𒂠	egi2
-𒊩𒂠	egir3
-𒊩𒂠	ninv
-𒊩𒃢	kir11
-𒊩𒃢	mirv
-𒊩𒄸	eme5
-𒊩𒄸	emerah
-𒊩𒄸	lagar3
-𒊩𒄸	sukkal2
-𒊩𒆪	e13
-𒊩𒆪	nen9
-𒊩𒆪	nin9
-𒊩𒆳	amat
-𒊩𒆳	amtu
-𒊩𒆳	ge12
-𒊩𒆳	gem3
-𒊩𒆳	geme2
-𒊩𒆳	gi12
-𒊩𒆳	gim3
-𒊩𒆳	gin5
-𒊩𒆵	kufuv
-𒊩𒆵	kufv
-𒊩𒆵	kuyav
-𒊩𒆷	gal4la
-𒊩𒆷	gala2
-𒊩𒆷	galla2
-𒊩𒆷	kala2
-𒊩𒆸	emeziv
-𒊩𒆸	murubv
-𒊩𒇬	emef
-𒊩𒇬	emezi
-𒊩𒇬	eziv
-𒊩𒇬	garimv
-𒊩𒇬	garinv
-𒊩𒇬	murub2
-𒊩𒇬	umahv
-𒊩𒇬	usuh
-𒊩𒈠	mam3
-𒊩𒈠	mim4
-𒊩𒈠	mimma
-𒊩𒈨	lagar2
-𒊩𒈨	lukur
-𒊩𒋠	nin10
-𒊩𒋰𒆲	megidav
-𒊩𒋺	kid8
-𒊩𒌆	e5
-𒊩𒌆	eref
-𒊩𒌆	erif
-𒊩𒌆	in5
-𒊩𒌆	min4
-𒊩𒌆	nen
-𒊩𒌆	ni4
-𒊩𒌆	nim2
-𒊩𒌆	nin
-𒊩𒌆	nina3
-𒊩𒌆𒉽𒅊𒉣𒈨𒂬	nenkum
-𒊩𒌆𒉽𒅊𒉣𒈨𒂬	ninkum
-𒊩𒌇	dilmunv
-𒊩𒌓	eribv
-𒊩𒌓𒂔	muru5
-𒊩𒌓𒂔	murum5
-𒊩𒌨	nig
-𒊩𒌨	nij
-𒊩𒌨	nik
-𒊩𒌨	niq
-𒊩𒍑	gidlam4
-𒊩𒍑	gitlam4
-𒊩𒍑	jidlam4
-𒊩𒍑	nidalam4
-𒊩𒍑	nidlam4
-𒊩𒍑	nintah3
-𒊩𒍑	nita3
-𒊩𒍑	nitadam4
-𒊩𒍑	nitah3
-𒊩𒍑	nitalam4
-𒊩𒍑	nitlam4
-𒊩𒍑𒁮	gidlam
-𒊩𒍑𒁮	gitlam
-𒊩𒍑𒁮	jidlam
-𒊩𒍑𒁮	jitlam
-𒊩𒍑𒁮	mada
-𒊩𒍑𒁮	mudnav
-𒊩𒍑𒁮	murub5
-𒊩𒍑𒁮	nidalam
-𒊩𒍑𒁮	nidlam
-𒊩𒍑𒁮	nitadam
-𒊩𒍑𒁮	nitalam
-𒊩𒍑𒁮	nitlam
-𒊩𒍑𒁲	gambi
-𒊩𒍑𒁲	gammu
-𒊩𒍑𒁲	gamu
-𒊩𒍑𒁲	munussa
-𒊩𒍑𒁲	mussa
-𒊫	saja2
-𒊫	sanga2
-𒊬	fa8
-𒊬	fakar
-𒊬	far
-𒊬	fara7
-𒊬	fer9
-𒊬	fir9
-𒊬	kiri6
-𒊬	ma4
-𒊬	mu2
-𒊬	mud6
-𒊬	nifa
-𒊬	nisav
-𒊬	nisig
-𒊬	nisiv
-𒊬	nissa
-𒊬	oar
-𒊬	sahar2
-𒊬	sakar
-𒊬	sar
-𒊬	sara
-𒊬	sariv
-𒊬	se15
-𒊬	si15
-𒊬	sigv
-𒊬𒊬	sarsa
-𒊭	ara
-𒊭	en8
-𒊭	fa
-𒊭	li5
-𒊭	na5
-𒊭	sa20
-𒊭	zur8
-𒊮	didala
-𒊮	fa3
-𒊮	fab2
-𒊮	fag4
-𒊮	falambi
-𒊮	lib3
-𒊮	lip3
-𒊮	pefv
-𒊮	sa19
-𒊮𒀀	kadrav
-𒊮𒁹	lidda2
-𒊮𒁹	lidv
-𒊮𒄀	anzalub
-𒊮𒄀	buglu
-𒊮𒄀	hanzalub
-𒊮𒄀	puglu
-𒊮𒄑𒊬	falambiv
-𒊮𒆸	ifhara2
-𒊮𒈫𒁲	tibula3
-𒊮𒈫𒁲	tigidla3
-𒊮𒈫𒆜	tibula2
-𒊮𒈫𒆜	tigidla2
-𒊮𒈫𒋻	tibula
-𒊮𒈫𒋻	tigidlav
-𒊮𒊬	lambi
-𒊮𒋻	tigidla
-𒊯	ber7
-𒊯	bir7
-𒊯	ifkila
-𒊯	ifkili
-𒊯	ifla
-𒊯	ifli
-𒊯	kiri4
-𒊯	pef4
-𒊯	pif4
-𒊯	sur4
-𒊰	habburudav
-𒊰	habrud3
-𒊰	habruda3
-𒊰	nanam2
-𒊲	nanam
-𒊲	nenim
-𒊲	ninim
-𒊳	fav
-𒊳	gudu5
-𒊴	pef13
-𒊵	habburudav
-𒊵	habrud4
-𒊵	habruda4
-𒊶	ber6
-𒊶	bir6
-𒊷	a10
-𒊷	fa6
-𒊷	fag5
-𒊷	gefimmar
-𒊷	gefnimbar
-𒊷	gifimmar
-𒊷	had3
-𒊷	hud4
-𒊷	jefimmar
-𒊷	jefnimbar
-𒊷	jifimmar
-𒊷	jifnimbar
-𒊷	nimbar
-𒊷	pa9
-𒊷	sa6
-𒊷	sag9
-𒊷	seg6
-𒊷	sig6
-𒊷𒌉	suhufv
-𒊸	fab0
-𒊸	fab6
-𒊸	fap0
-𒊸	fap6
-𒊹	1far2
-𒊹	1far2c
-𒊹	1fargal
-𒊹	1fargalc
-𒊹	far2
-𒊹	far2c
-𒊹	fara6
-𒊹	fargal
-𒊹	sar2
-𒊹	sara2
-𒊹	sare2
-𒊺	afnan2
-𒊺	fe
-𒊺	niga
-𒊺	nigan
-𒊺	nigu
-𒊺	nigv
-𒊺	sagv
-𒊺	u20
-𒊺𒁑	munu6
-𒊺𒄷𒌉	bibad
-𒊺𒄷𒌉	bibe
-𒊺𒅆𒌉	isinv
-𒊺𒆕	henbur2
-𒊺𒆥	gurv
-𒊺𒆥	kinv
-𒊺𒆥	sagav
-𒊺𒆥	sigv
-𒊺𒆥𒆥	gurv
-𒊺𒆥𒆥	sagav
-𒊺𒈗	fesag
-𒊺𒉀	nidaba
-𒊺𒉀	nisaba
-𒊺𒉀	tuv
-𒊺𒉇	fufv
-𒊺𒉽𒉽	munuv
-𒊺𒊺𒆥	gurv
-𒊺𒊺𒉪	afnan
-𒊺𒊺𒉪	afnana
-𒊺𒊺𒉪	ezennav
-𒊺𒊺𒉪	ezim2
-𒊺𒊺𒉪	ezin2
-𒊺𒊺𒉪	ezina2
-𒊺𒊺𒉪	ezinu2
-𒊺𒋀	femuf
-𒊺𒋦	ubiv
-𒊻	bazbazv
-𒊻	uc
-𒊻	uf10
-𒊻	us
-𒊻	uz
-𒊻	uza
-𒊻	uzu3
-𒊼	garadin2
-𒊼	karadin2
-𒊽	garadin3
-𒊽	karadin3
-𒊾	feg9
-𒊾	fega9
-𒊾	fegga
-𒊾	fej9
-𒊾	fenbar
-𒊾	fenv
-𒊾	kifi6
-𒊾	sa21
-𒊾	seg14
-𒊾	segga
-𒊾	sig14
-𒊾	sigga
-𒊾𒁇	sabar
-𒊿	dur10
-𒊿	fen
-𒊿	fin
-𒊿	fun
-𒊿	rik4
-𒊿	rug
-𒊿	ruk
-𒊿	ruq
-𒊿	ruqu
-𒊿	san2
-𒊿	sun6
-𒊿	zin
-𒋀	ah2
-𒋀	aha2
-𒋀	ahi
-𒋀	fac
-𒋀	faf
-𒋀	fas
-𒋀	fe16
-𒋀	fec
-𒋀	fef
-𒋀	fes
-𒋀	fic
-𒋀	fif
-𒋀	fiz
-𒋀	muf5
-𒋀	mun4
-𒋀	nan
-𒋀	sas
-𒋀	ses
-𒋀	sif
-𒋀	sis
-𒋀	zahv
-𒋀	zav
-𒋀𒀊	ura16
-𒋀𒀊	uram2
-𒋀𒀊	uri5
-𒋀𒀊	urim5
-𒋀𒀊	uru15
-𒋀𒀊	urum6
-𒋀𒀕	ura15
-𒋀𒀕	uram
-𒋀𒀕	uri2
-𒋀𒀕	urim2
-𒋀𒀕	uru14
-𒋀𒀕	urum5
-𒋀𒄷𒄷	urinv
-𒋀𒅁	dugv
-𒋀𒅁	duv
-𒋀𒆠	nan2
-𒋀𒆠	nanna
-𒋁	fe8
-𒋁	fef2
-𒋁	fif2
-𒋂	feflam
-𒋃	ag3
-𒋃	aj3
-𒋃	ak3
-𒋃	aka3
-𒋃	alal2
-𒋃	alamu2
-𒋃	almu2
-𒋃	bisag2
-𒋃	bisaj2
-𒋃	bisan2
-𒋃	dilib
-𒋃	dim12
-𒋃	elal2
-𒋃	fanga
-𒋃	fe14
-𒋃	fed
-𒋃	fet
-𒋃	fid
-𒋃	fit
-𒋃	fita5
-𒋃	fiti
-𒋃	fitim2
-𒋃	fix
-𒋃	fub6
-𒋃	fud4
-𒋃	fudum
-𒋃	futumv
-𒋃	gir13
-𒋃	gud9
-𒋃	ka9
-𒋃	kas7
-𒋃	kid4
-𒋃	kiri8
-𒋃	la10
-𒋃	lag
-𒋃	lak
-𒋃	laka
-𒋃	laq
-𒋃	lik2
-𒋃	liq2
-𒋃	mer4
-𒋃	nesag2
-𒋃	nesaj2
-𒋃	nisag2
-𒋃	nisaj2
-𒋃	pa8
-𒋃	pisag2
-𒋃	pisaj2
-𒋃	pisan2
-𒋃	sagga
-𒋃	saja8
-𒋃	sajja
-𒋃	sanga
-𒋃	sangu
-𒋃	sid2
-𒋃	sila11
-𒋃	silag
-𒋃	silaj
-𒋃	sinv
-𒋃	sit2
-𒋃	subv
-𒋃	te6
-𒋃	tu14
-𒋃	tuba3
-𒋃	ubisag
-𒋃	umbisag
-𒋃	umbisaj
-𒋃	uttu2
-𒋃	uxu2
-𒋃	zadri
-𒋃	zadru
-𒋃	zandar
-𒋃	zandara
-𒋃𒊒	rigv
-𒋄	alal
-𒋄	alalmu
-𒋄	alamu
-𒋄	alav
-𒋄	almu
-𒋄	bisag3
-𒋄	bisaj3
-𒋄	bisan3
-𒋄	bizeg3
-𒋄	bizem3
-𒋄	elal
-𒋄	hubhub
-𒋄	kirbanu
-𒋄	mezeg
-𒋄	mezej
-𒋄	mezem
-𒋄	mizeg
-𒋄	mizem
-𒋄	pisag3
-𒋄	pisaj3
-𒋄	pisan3
-𒋄	ubisag2
-𒋄	umbisag2
-𒋄	umbisaj2
-𒋅	hubhub2
-𒋆	asila2
-𒋆	asilal2
-𒋆	asilla2
-𒋆	bappir2
-𒋆	bappira2
-𒋆	fem
-𒋆	fembi2
-𒋆	fembizi
-𒋆	fembizid
-𒋆	fembulugv
-𒋆	fi6
-𒋆	fim
-𒋆	fimbi2
-𒋆	fimbizi
-𒋆	lumgi
-𒋆	lunga
-𒋆	mud5
-𒋆	mulugv
-𒋆	ningi
-𒋆	nugv
-𒋆	nungi
-𒋆	reg
-𒋆	rek
-𒋆	req
-𒋆	rig
-𒋆	rik
-𒋆	riq
-𒋆	sem
-𒋆	sim
-𒋆	siraf
-𒋆	sirif
-𒋆	siris
-𒋆	su20
-𒋆𒀭𒈦	ligidba2
-𒋆𒀭𒊩𒌆𒅁	ligidba
-𒋆𒁄	fembulugv
-𒋇	dumgal
-𒋇	lumgi2
-𒋇	lunga2
-𒋇	ningi2
-𒋇	nungi2
-𒋇	siraf2
-𒋇	siris2
-𒋈	fembulug4
-𒋈	fimbulug4
-𒋉	fembulug5
-𒋉	femmug
-𒋉	fimbulug5
-𒋉	fimmug
-𒋊	nug2
-𒋋	bappir
-𒋋	bappira
-𒋋	birv
-𒋋	finv
-𒋋	lumgi3
-𒋋	lunga3
-𒋋	ningi3
-𒋋	nungi3
-𒋋	siraf3
-𒋋	siris3
-𒋌	fembulug3
-𒋌	fimbulug3
-𒋍	fembi
-𒋍	fimbi
-𒋎	fembulugv
-𒋏	faqa2
-𒋏	faqu2
-𒋏	fuquv
-𒋐	fimbulug2
-𒋐	nug
-𒋑	femefal
-𒋑	femfala
-𒋑	femmifla
-𒋑	fimefal
-𒋑	fimeffal
-𒋑	fimmefla
-𒋒	finig
-𒋓	af7
-𒋓	as5
-𒋓	fer
-𒋓	fir
-𒋓	fur3
-𒋓	gasav
-𒋓	sil8
-𒋓	sir4
-𒋓	siru
-𒋓	sirum
-𒋓𒄄	af7gi4
-𒋓𒄄	afgi
-𒋔𒋡	jizzal2
-𒋕	numma
-𒋖	efda3
-𒋖	fita
-𒋖	lidda
-𒋖	mev
-𒋖	nuv
-𒋖𒄑𒌆	efda2
-𒋖𒄑𒌆	eftav
-𒋖𒄑𒌆	i9
-𒋗	1fu
-𒋗	1fuc
-𒋗	fu
-𒋗	kat7
-𒋗	qad
-𒋗	qat
-𒋗	qata
-𒋗	sagiv
-𒋗𒀭	giri20
-𒋗𒁁	udu2
-𒋗𒁁	uf16
-𒋗𒁁	zapah
-𒋗𒁁	zipah2
-𒋗𒁍	dubul
-𒋗𒁍	dulu
-𒋗𒁍	ul7
-𒋗𒁲𒌋𒌋𒌋	fahab2
-𒋗𒁲𒌋𒌋𒌋	fuhub4
-𒋗𒁲𒌋𒌋𒌋	sahab2
-𒋗𒁲𒌋𒌋𒌋	suhub4
-𒋗𒁶	girah
-𒋗𒁹	fahab
-𒋗𒁹	sahab
-𒋗𒁹	suhub3
-𒋗𒂞𒈨	furmenv
-𒋗𒂵	suhub5
-𒋗𒃶	pef8
-𒋗𒃸	durunv
-𒋗𒃸	fukra
-𒋗𒃸	funigin
-𒋗𒃻𒌉𒇲	tukum
-𒋗𒃻𒌉𒇲	tukun
-𒋗𒃻𒌉𒇲𒁉	tukumbi
-𒋗𒃻𒌉𒇲𒁉	tukunbi
-𒋗𒄀	fugi
-𒋗𒄃	fugi
-𒋗𒄩	fukudv
-𒋗𒆒	pef14
-𒋗𒆗	fugbar
-𒋗𒆗	fugmaf
-𒋗𒆗	fukbar
-𒋗𒆗	liri
-𒋗𒆗	liru
-𒋗𒆗	lirum
-𒋗𒆸	tinurv
-𒋗𒆸𒈾	delen2
-𒋗𒆸𒈾	delena2
-𒋗𒆸𒈾	dilim4
-𒋗𒆸𒈾	dilin2
-𒋗𒆸𒈾	dilina2
-𒋗𒆸𒈾	durun3
-𒋗𒆸𒈾	duruna3
-𒋗𒆸𒈾	tinur2
-𒋗𒇽	giri19
-𒋗𒈗	giri21
-𒋗𒈜	suslug
-𒋗𒈨𒂞	furmen
-𒋗𒈨𒂞	furmin
-𒋗𒈫	qa4
-𒋗𒈫	qad2
-𒋗𒈫	qat2
-𒋗𒈫𒈨𒌋𒌋𒌋	qati
-𒋗𒉀	tu5
-𒋗𒉽𒉽	gefbu2
-𒋗𒉽𒉽	gefpu2
-𒋗𒉽𒉽	jefbav
-𒋗𒉽𒉽	jefbu2
-𒋗𒉽𒉽	jefpu2
-𒋗𒋛𒁲	sahabv
-𒋗𒌋	fuu
-𒋘	lilv
-𒋙	effa2
-𒋙	fu2
-𒋙	fubartin
-𒋙	fudul
-𒋙	fudulu
-𒋙	fudun
-𒋙	fuf2
-𒋙	futul
-𒋙	gala6
-𒋙𒀭	en2
-𒋙𒀭	fe9
-𒋙𒀭	fuhub
-𒋙𒀭	gibil7
-𒋙𒀭	gibir2
-𒋙𒀭	ifi2
-𒋙𒀭	kibir3
-𒋙𒀭	kunga2
-𒋙𒀭	kungi2
-𒋙𒀭	suhul
-𒋙𒀭	sulgar
-𒋙𒀭𒄲	kef3
-𒋙𒀭𒄲	kefi3
-𒋙𒀭𒄲	kifi3
-𒋙𒀯	fuhub
-𒋙𒀯	ifi2
-𒋙𒀯	kunga
-𒋙𒀯	kungi
-𒋙𒀯	suhub
-𒋙𒀯	suhul
-𒋙𒀯	sulgar
-𒋙𒀾	gibil2
-𒋙𒀾	gibir
-𒋙𒀾	kibir2
-𒋙𒁁	zipahv
-𒋙𒉀	feg8
-𒋙𒉀	kifi14
-𒋙𒉀	sa17
-𒋙𒉀	sigav
-𒋙𒉈	lal6
-𒋙𒉈	lil5
-𒋙𒉈	ne4
-𒋙𒌋𒌋𒌋	lal5
-𒋙𒌋𒌋𒌋	lil3
-𒋙𒌪	fudul3
-𒋙𒌪	fudun3
-𒋙𒌪	futul3
-𒋚	ceh
-𒋚	fah
-𒋚	faha
-𒋚	feh
-𒋚	fih
-𒋚	fubar
-𒋚	fubur
-𒋚	fubura
-𒋚	fuh2
-𒋚	sah2
-𒋚	sih
-𒋚	subar
-𒋚	subir
-𒋚	subur
-𒋚	zeh2
-𒋚	zih2
-𒋛	ci3
-𒋛	fe2
-𒋛	fi2
-𒋛	huv
-𒋛	oe
-𒋛	oi
-𒋛	se
-𒋛	seg9
-𒋛	si
-𒋛	sig9
-𒋛𒀀	dir
-𒋛𒀀	diri
-𒋛𒀀	dirig
-𒋛𒀀	du26
-𒋛𒀀	mal2
-𒋛𒀀	nindar
-𒋛𒀀	sa5
-𒋛𒀀	siv
-𒋛𒀀	ter4
-𒋛𒀀	tir4
-𒋛𒀀	uf15
-𒋛𒀀	ufub
-𒋛𒀀	xer
-𒋛𒀀	xir
-𒋛𒀀𒁔	sabu
-𒋜	gunuv
-𒋜	oi2
-𒋜	ou2
-𒋜	sa11
-𒋜	si4
-𒋜	su4
-𒋜	usan4
-𒋜𒀀	su9
-𒋝	bek
-𒋝	big
-𒋝	bik
-𒋝	epig
-𒋝	fag6
-𒋝	fak6
-𒋝	fej
-𒋝	fek
-𒋝	fev
-𒋝	fi3
-𒋝	fig
-𒋝	fik
-𒋝	fiq
-𒋝	ipig
-𒋝	oe2
-𒋝	oi3
-𒋝	pik
-𒋝	piq
-𒋝	se11
-𒋝	seg
-𒋝	sek
-𒋝	si11
-𒋝	sig
-𒋝	siga
-𒋝	sik
-𒋝	siq
-𒋝	zig2
-𒋝	zik2
-𒋝	ziq2
-𒋝𒈬𒁍	mudrav
-𒋝𒈬𒁍	munzerv
-𒋞	bar5
-𒋞	eger6
-𒋞	egir6
-𒋞	fe27
-𒋞	feb4
-𒋞	fed16
-𒋞	feg12
-𒋞	gar8
-𒋞	gara8
-𒋞	jar8
-𒋞	kulla
-𒋞	kulluv
-𒋞	murgu
-𒋞	seg4
-𒋞	sig4
-𒋞𒅂	banda5
-𒋞𒅂	uru9
-𒋞𒅂	urumv
-𒋞𒋞𒋙	lahhufuv
-𒋟	fikahara
-𒋟	guhfu
-𒋟	hiv
-𒋟	lahhufu
-𒋠	fek2
-𒋠	feq2
-𒋠	fik2
-𒋠	fiq2
-𒋠	seg2
-𒋠	sig2
-𒋠	sik2
-𒋠	siki
-𒋠𒀸	dibv
-𒋠𒀸	furimv
-𒋠𒀸	furumv
-𒋠𒀸	furunv
-𒋠𒀸	furuv
-𒋠𒀸	ganamv
-𒋠𒀸	ganav
-𒋠𒀸	gayayuv
-𒋠𒀸	laharv
-𒋠𒀸	lahruv
-𒋠𒀸	mudru4
-𒋠𒀸	mudrum4
-𒋠𒀸	usv
-𒋠𒀸	uv
-𒋠𒀸	wav
-𒋠𒁍	mudra5
-𒋠𒁍	mudru5
-𒋠𒁍	suluhu2
-𒋠𒁍	sulumhi2
-𒋠𒁍	zuluhu2
-𒋠𒁍	zulumhi2
-𒋠𒇴	adkin
-𒋠𒇴	af6
-𒋠𒇴	fikin3
-𒋠𒇴	sikin
-𒋠𒇴	udkinv
-𒋠𒇴𒋦	af5
-𒋠𒇴𒋦	munfub2
-𒋠𒇴𒋦	munsub2
-𒋠𒇴𒋦	musub2
-𒋠𒇴𒋦	muzer
-𒋠𒇴𒋦	muzir
-𒋠𒈬𒁍	sagmunzer
-𒋠𒈬𒁍	sagmunzir
-𒋠𒉺𒅁	hamanzerv
-𒋠𒉺𒅁	hamanzirv
-𒋠𒋤	suluhu
-𒋠𒋤	sulumhi
-𒋠𒋤	zuluhu
-𒋠𒋤	zulumhi
-𒋠𒋦	munsubv
-𒋡	fal2
-𒋡	ga5
-𒋡	ka4
-𒋡	qa
-𒋡	qu
-𒋡	sal4
-𒋡	sala4
-𒋡	sil3
-𒋡	sila3
-𒋡𒋗𒃮	fagia
-𒋡𒋗𒃮	sagi
-𒋢	fu11
-𒋢	furuppakv
-𒋢	guf
-𒋢	kuf
-𒋢	kus
-𒋢	kuz
-𒋢	ou
-𒋢	su
-𒋢	sudv
-𒋢	sug6
-𒋢	sum3
-𒋢𒀀	aktum2
-𒋢𒆠𒇻𒂠𒆠	ugnimv
-𒋢𒆳	sudv
-𒋢𒆳𒊒	furipak
-𒋢𒆳𒊒	furippak
-𒋢𒆳𒊒	furupak
-𒋢𒆳𒊒	furuppag
-𒋢𒆳𒊒	furuppak
-𒋢𒆳𒊒	sud3
-𒋣	e6
-𒋣𒀀	e6a
-𒋤	fir8
-𒋤	fud
-𒋤	fut
-𒋤	fuv
-𒋤	fux
-𒋤	fuz
-𒋤	ou3
-𒋤	sar4
-𒋤	ser
-𒋤	sir
-𒋤	siv
-𒋤	su3
-𒋤	sud
-𒋤	sug4
-𒋤	zir0
-𒋤	zir4
-𒋤	zu6
-𒋤𒉺𒂖	sugv
-𒋥	adarv
-𒋥	fidav
-𒋥	fita3
-𒋥	fitanv
-𒋥	fufu
-𒋥	ildag
-𒋥	ra4
-𒋥	rad
-𒋥	rat
-𒋥	rata
-𒋥	rax
-𒋥	rit2
-𒋥	rud
-𒋥	rux
-𒋥	sud2
-𒋥	susu
-𒋥	susv
-𒋥	zusu
-𒋦	suh2
-𒋦	suhur
-𒋦	sumur2
-𒋦	ubi2
-𒋦	ugab
-𒋧	ari6
-𒋧	fe19
-𒋧	fum2
-𒋧	fumu2
-𒋧	fun4
-𒋧	oum2
-𒋧	sar8
-𒋧	se3
-𒋧	seg10
-𒋧	si3
-𒋧	sig10
-𒋧	sik10
-𒋧	sim2
-𒋧	su12
-𒋧	sum
-𒋧	sumu
-𒋧	sun3
-𒋧	zar3
-𒋧	zej
-𒋨	sumaf
-𒋨	ufbar4
-𒋨	ufbur4
-𒋨𒈦	ufbarv
-𒋨𒈨	gudu11
-𒋨𒈨	gudug2
-𒋨𒈨	luhfav
-𒋩	fur
-𒋩	our
-𒋩	sur
-𒋩	sura
-𒋩	xir3
-𒋪	sur9
-𒋪	sura9
-𒋪	surru
-𒋪	zur2
-𒋫	da2
-𒋫	ta
-𒋫	xa2
-𒋭	alammuf
-𒋭	alamuf
-𒋭	lal3
-𒋭	ru8
-𒋮	gansisv
-𒋯	gansis
-𒋯	ganzerv
-𒋯	kabta
-𒋰	dab2
-𒋰	dap2
-𒋰	dapa2
-𒋰	min6
-𒋰	tab
-𒋰	taba
-𒋰	tap
-𒋰	tapa
-𒋰	xab
-𒋰	xap
-𒋰𒀸	ef21
-𒋰𒆲	megida2
-𒋰𒆲	megidda2
-𒋰𒋰𒀸	ia7
-𒋰𒋰𒋰	af4
-𒋰𒋰𒋰𒀸	imin2
-𒋰𒋰𒋰𒀸	imina2
-𒋰𒋰𒋰𒀸	umun8
-𒋰𒋰𒋰𒋰	ussa2
-𒋰𒋰𒋰𒋰	ussu2
-𒋰𒋰𒋰𒋰𒀸	ilimmu2
-𒋰𒋾	megida
-𒋰𒋾	megidda
-𒋱	ubifaga
-𒋱	ubinigga
-𒋲	buruv
-𒋲	burv
-𒋲	gurinv
-𒋲	gurunv
-𒋲	kurunv
-𒋳	da6
-𒋳	daq6
-𒋳	fan2
-𒋳	ferid
-𒋳	ferim
-𒋳	fu14
-𒋳	fuf4
-𒋳	fum
-𒋳	fumu3
-𒋳	guruf4
-𒋳	oum
-𒋳	sub6
-𒋳	subu
-𒋳	suhv
-𒋳	sum6
-𒋳	suv
-𒋳	ta3
-𒋳	tag
-𒋳	taga
-𒋳	tak
-𒋳	taka
-𒋳	taq
-𒋳	tibir
-𒋳	tuku5
-𒋳	uttuv
-𒋳	zil2
-𒋳𒃵𒈨	fumgamme
-𒋳𒋳	ziz5
-𒋳𒌆	ferav
-𒋳𒌆	ferimv
-𒋵	silig4
-𒋵	tibir5
-𒋶	tibirv
-𒋷	tibir2
-𒋸	silig3
-𒋸	tibir4
-𒋸	uttu
-𒋸	utuv
-𒋸	uxu
-𒋹	silig2
-𒋹	tibir3
-𒋺	azad2
-𒋺	da13
-𒋺	dad
-𒋺	dat
-𒋺	erbura
-𒋺	furu6
-𒋺	furum6
-𒋺	fuv
-𒋺	gid6
-𒋺	gudibir
-𒋺	gudv
-𒋺	irbura
-𒋺	kamv
-𒋺	kid2
-𒋺	kit2
-𒋺	ta6
-𒋺	tad
-𒋺	tag4
-𒋺	tak4
-𒋺	taka4
-𒋺	tat
-𒋺	tukv
-𒋺	urv
-𒋺	xat
-𒋺𒀩	zermufkuv
-𒋺𒋺	dadda
-𒋺𒋺	tatge
-𒋻	dar6
-𒋻	far7
-𒋻	fel
-𒋻	fil
-𒋻	gud4
-𒋻	hac
-𒋻	haf
-𒋻	has
-𒋻	haz
-𒋻	hiz
-𒋻	hus2
-𒋻	ku5
-𒋻	kud
-𒋻	kudma
-𒋻	kuksu
-𒋻	kur5
-𒋻	kuru5
-𒋻	kurum5
-𒋻	kut
-𒋻	kutu
-𒋻	qadmav
-𒋻	qadmu
-𒋻	qud
-𒋻	qudma
-𒋻	qudmu
-𒋻	qumv
-𒋻	qut
-𒋻	qutu
-𒋻	sel
-𒋻	sil
-𒋻	sila
-𒋻	siv
-𒋻	sulu
-𒋻	tar
-𒋻	tara
-𒋻	tav
-𒋻	ter2
-𒋻	tir2
-𒋻	ursagsim
-𒋻	ursajsim
-𒋻	xar
-𒋻	xir2
-𒋻	zil0
-𒋻	zil3
-𒋼	de4
-𒋼	di12
-𒋼	gal5
-𒋼	gallav
-𒋼	gul3
-𒋼	mul2
-𒋼	te
-𒋼	teg3
-𒋼	tej3
-𒋼	temen
-𒋼	temennav
-𒋼	temv
-𒋼	ten
-𒋼	ti7
-𒋼	unuv
-𒋼	xe4
-𒋼	xi4
-𒋼𒀀	gar14
-𒋼𒀀	ka11
-𒋼𒀀	kar
-𒋼𒀀	kara
-𒋼𒀀	kir8
-𒋼𒀀	qar2
-𒋼𒀊	unu6
-𒋼𒀊	unug3
-𒋼𒀕	unu2
-𒋼𒀕	unug2
-𒋼𒇲	gal5la
-𒋼𒇲	galla
-𒋼𒇲	galu
-𒋼𒇲	gulla
-𒋼𒈨	mete
-𒋼𒈹	unuv
-𒋽	gar13
-𒋽	gur8
-𒋽	gura8
-𒋽	guru8
-𒋽	qurv
-𒋽	ru10
-𒋽	tev
-𒋽	ur12
-𒋽	uru5
-𒋽𒀕	unu7
-𒋽𒀕	unug4
-𒋾	de9
-𒋾	di3
-𒋾	te9
-𒋾	tej4
-𒋾	ti
-𒋾	tibnu
-𒋾	tig4
-𒋾	tij4
-𒋾	til3
-𒋾	tila3
-𒋾	xe6
-𒋾	xi3
-𒋿	tana
-𒋿	tibnu
-𒌀	fum4
-𒌀	fumun
-𒌀	sumun
-𒌀	sun
-𒌀	suna
-𒌀	tel
-𒌀	til
-𒌀	uf2
-𒌀	ug7
-𒌁	dir4
-𒌁	ezina3
-𒌁	ezinu3
-𒌁	fabu
-𒌁	fe15
-𒌁	gamun2
-𒌁	ninni8
-𒌁	panav
-𒌁	qifat
-𒌁	ter
-𒌁	tir
-𒌁	xer5
-𒌁	xir5
-𒌂	ezinav
-𒌂	ezinuv
-𒌃	garadin6
-𒌃	karadin6
-𒌃	nenni5
-𒌃	ninni5
-𒌃𒆸	garadin4
-𒌃𒆸𒆸	garadin4
-𒌃𒆸𒆸	karadin4
-𒌄	garadin
-𒌄	karadin
-𒌅	du2
-𒌅	dud2
-𒌅	dur11
-𒌅	hu2
-𒌅	huduf
-𒌅	namfefe
-𒌅	tu
-𒌅	tud
-𒌅	tum12
-𒌅	tur5
-𒌅	xu2
-𒌆	aflag2
-𒌆	azalag2
-𒌆	azlag2
-𒌆	dul5
-𒌆	i6
-𒌆	mu4
-𒌆	mur10
-𒌆	tafkarin
-𒌆	taskarin
-𒌆	te5
-𒌆	tifkarin
-𒌆	tifkarini
-𒌆	tu9
-𒌆	tubav
-𒌆	tug2
-𒌆	tuk2
-𒌆	tuku2
-𒌆	uf4
-𒌆	umuf
-𒌆𒁽	tugir
-𒌆𒌓	aflag
-𒌆𒌓	azalag
-𒌆𒌓	azlag
-𒌇	du12
-𒌇	duk2
-𒌇	raf2
-𒌇	tu12
-𒌇	tug
-𒌇	tuk
-𒌇	tuku
-𒌇	tuq
-𒌇𒌇	duddu
-𒌇𒌇	duttu
-𒌈	dam3
-𒌈	du4
-𒌈	dum
-𒌈	eb2
-𒌈	eger4
-𒌈	egir4
-𒌈	ep2
-𒌈	gefkadv
-𒌈	gifkadv
-𒌈	ib2
-𒌈	ip2
-𒌈	jefkadv
-𒌈	jifkadv
-𒌈	ri
-𒌈	suri
-𒌈	tam4
-𒌈	tim2
-𒌈	tu4
-𒌈	tum
-𒌈	xu4
-𒌈	xum
-𒌉	ban3
-𒌉	banda3
-𒌉	damu
-𒌉	di4
-𒌉	du13
-𒌉	dumu
-𒌉	dumv
-𒌉	fak7
-𒌉	fir6
-𒌉	ibila4
-𒌉	maru
-𒌉	pef7
-𒌉	suhufv
-𒌉	tu19
-𒌉	tul4
-𒌉	tur
-𒌉	tura
-𒌉	turu
-𒌉	xur3
-𒌉	zerv
-𒌉𒀴	ibila2
-𒌉𒁹	gena
-𒌉𒁹	genan
-𒌉𒁹	genna
-𒌉𒁹	gina
-𒌉𒁹	ginan
-𒌉𒁹	ginna
-𒌉𒁹	hibis
-𒌉𒁹	hibiz
-𒌉𒁹	ibilav
-𒌉𒂠	dumugi7
-𒌉𒂠	kuj5
-𒌉𒂠	kun5
-𒌉𒊕	ibila3
-𒌉𒊩𒌉𒌉	murumv
-𒌉𒌉	devdev
-𒌉𒌉	di4di4
-𒌉𒌉	du13du13
-𒌉𒌉	tilv
-𒌉𒌉	turtur
-𒌉𒍑	ibila
-𒌊	zazana
-𒌊	zazna
-𒌊	zezna
-𒌊	zizna
-𒌊	zizv
-𒌋	1bur3
-𒌋	1bur3c
-𒌋	1u
-𒌋	1uc
-𒌋	a6
-𒌋	barv
-𒌋	bu12
-𒌋	bur3
-𒌋	bur3c
-𒌋	buru3
-𒌋	burudv
-𒌋	buzur
-𒌋	fil3
-𒌋	fu4
-𒌋	fuf
-𒌋	ge14
-𒌋	gefburv
-𒌋	gibiru
-𒌋	giburu
-𒌋	giguru
-𒌋	guru12
-𒌋	ha3
-𒌋	hu3
-𒌋	puzur
-𒌋	u
-𒌋	ubuv
-𒌋	uc
-𒌋	ufur5
-𒌋	umun
-𒌋	un2
-𒌋	utahv
-𒌋	utuv
-𒌋𒀜	gir4
-𒌋𒀜	isi3
-𒌋𒀜	isim3
-𒌋𒀜	isimu3
-𒌋𒀜	kir13
-𒌋𒀜	kiriv
-𒌋𒁯	afdar
-𒌋𒁯	muf7
-𒌋𒁯	ugun
-𒌋𒁯	ugun3
-𒌋𒁯	ugunu
-𒌋𒁴	gakkul3
-𒌋𒁴	kakkul3
-𒌋𒁴	mun6
-𒌋𒁵	gakkul
-𒌋𒁵	kakkul
-𒌋𒁵	mun5
-𒌋𒂔	bahar3
-𒌋𒂙	efgarv
-𒌋𒂙	efgiri
-𒌋𒂙	efkiri
-𒌋𒂙	fibir
-𒌋𒂙	ganu
-𒌋𒂙	girv
-𒌋𒂙	kir12
-𒌋𒂙	kirruv
-𒌋𒂙	sibir
-𒌋𒂙	ufbar5
-𒌋𒂙	ufbur5
-𒌋𒂵	dimna
-𒌋𒂵	sagv
-𒌋𒂵	u14
-𒌋𒂵	ud6
-𒌋𒂵	ulv
-𒌋𒂵	ut6
-𒌋𒂵	utah
-𒌋𒂵	utu2
-𒌋𒂵	zagv
-𒌋𒂵	zahan2
-𒌋𒂵𒄭	zahan
-𒌋𒃶	fagan
-𒌋𒃶	fajan
-𒌋𒃶	fakan
-𒌋𒃶	faman2
-𒌋𒃶	saman4
-𒌋𒄥	nergalv
-𒌋𒄥	ugur
-𒌋𒅗	ele
-𒌋𒅗	eli
-𒌋𒅗	mah3
-𒌋𒅗	muh
-𒌋𒅗	ugu
-𒌋𒅗	ugun3
-𒌋𒆤	fagv
-𒌋𒆤	fakv
-𒌋𒆤	fita4
-𒌋𒆤	fudul6
-𒌋𒆤	futul6
-𒌋𒆤	niginv
-𒌋𒈦𒆏	gira
-𒌋𒈬	udul8
-𒌋𒈬	udun
-𒌋𒈬	umun10
-𒌋𒈬	utul8
-𒌋𒈬	utun
-𒌋𒊊	kifi10
-𒌋𒊊	kuf5
-𒌋𒊊	kufu
-𒌋𒊊	kufum4
-𒌋𒊕	sagdul
-𒌋𒊕	sagfu
-𒌋𒊕	sagtufv
-𒌋𒊕	sajfu
-𒌋𒊕	uguv
-𒌋𒊬	baharv
-𒌋𒊬	bakiru
-𒌋𒊬	bakirum
-𒌋𒊬	mahar2
-𒌋𒊭	sagv
-𒌋𒊭	urum7
-𒌋𒊭	usagv
-𒌋𒊭	zav
-𒌋𒌆	dul
-𒌋𒌆	fudul2
-𒌋𒌆	fudun2
-𒌋𒌆	futul2
-𒌋𒌆	tul
-𒌋𒌋	2bur3
-𒌋𒌋	2bur3c
-𒌋𒌋	2u
-𒌋𒌋	2uc
-𒌋𒌋	amna2
-𒌋𒌋	buzur2
-𒌋𒌋	famaf2
-𒌋𒌋	far4
-𒌋𒌋	farru2
-𒌋𒌋	fufana2
-𒌋𒌋	fufanaku
-𒌋𒌋	gefv
-𒌋𒌋	gifv
-𒌋𒌋	mam
-𒌋𒌋	man
-𒌋𒌋	mana
-𒌋𒌋	mefv
-𒌋𒌋	men5
-𒌋𒌋	mim3
-𒌋𒌋	min3
-𒌋𒌋	mina3
-𒌋𒌋	naf
-𒌋𒌋	nef
-𒌋𒌋	nes
-𒌋𒌋	nif
-𒌋𒌋	nis
-𒌋𒌋	niz
-𒌋𒌋	puzur2
-𒌋𒌋	tab4
-𒌋𒌋	utu3
-𒌋𒌋	wan
-𒌋𒌋𒌋𒐋	bangafv
-𒌋𒌓	fu16
-𒌋𒌓	nigin4
-𒌋𒌓	nim3
-𒌋𒌓	ningin4
-𒌋𒌓	ufu2
-𒌋𒌓	uzu5
-𒌋𒌓𒆤	ni9
-𒌋𒌓𒆤	nig6
-𒌋𒌓𒆤	nigar
-𒌋𒌓𒆤	nigin3
-𒌋𒌓𒆤	nij6
-𒌋𒌓𒆤	nijar
-𒌋𒌓𒆤	nijin3
-𒌋𒌓𒆤	nimgin3
-𒌋𒌓𒆤	ningin3
-𒌋𒌪	futulv
-𒌋𒍠	buzur3
-𒌋𒍠	puzur3
-𒌋𒐊	udilia
-𒌋𒐊	uia
-𒌋𒐊	uya
-𒌌	du7
-𒌌	mul4
-𒌌	rav
-𒌌	ru5
-𒌌	ul
-𒌌	ula
-𒌌	ullu
-𒌌	ullu3
-𒌌	ulu
-𒌌	ur6
-𒌍	3bur3
-𒌍	3bur3c
-𒌍	3u
-𒌍	3uc
-𒌍	ba3
-𒌍	batu
-𒌍	cin
-𒌍	ef
-𒌍	efa2
-𒌍	efe
-𒌍	es2
-𒌍	fib0
-𒌍	fip0
-𒌍	if3
-𒌍	is5
-𒌍	nan3
-𒌍	sin
-𒌍	uf18
-𒌍	ufu3
-𒌎	garadin10
-𒌎	karadin10
-𒌏	garadin9
-𒌏	karadin9
-𒌐	bargi
-𒌐	mafgi
-𒌑	ba6
-𒌑	bu11
-𒌑	fam
-𒌑	hazabur
-𒌑	kazab
-𒌑	kazabu
-𒌑	kazabur
-𒌑	kazbi
-𒌑	kazbu
-𒌑	kefv
-𒌑	kilibu
-𒌑	kuf3
-𒌑	kufumv
-𒌑	kuzbi
-𒌑	kuzbu
-𒌑	mafammi
-𒌑	maffam
-𒌑	matfammi
-𒌑	pu11
-𒌑	sam
-𒌑	tefbi
-𒌑	u2
-𒌑	ugav
-𒌑	wa3
-𒌑	wuv
-𒌑𒄉	ad5
-𒌑𒄉	adda3
-𒌑𒄉	addu2
-𒌑𒄉	axu
-𒌑𒄉	kif16
-𒌑𒄉	kifa
-𒌑𒄉	kifeg
-𒌑𒄉	kifek
-𒌑𒄉	kifi16
-𒌑𒄉	kifig
-𒌑𒄉	kifik
-𒌑𒄑𒈪	dimmuf
-𒌑𒄑𒈪	dimuf
-𒌑𒄑𒊬	muthum
-𒌑𒅗	musug2
-𒌑𒅗	muzug2
-𒌑𒅗	usug2
-𒌑𒅗	uzug2
-𒌑𒆠𒋧𒂵	gud3
-𒌑𒆳𒉌𒌇𒆠	musug4
-𒌑𒆳𒉌𒌇𒆠	muzug4
-𒌑𒆳𒉌𒌇𒆠	usug4
-𒌑𒆳𒉌𒌇𒆠	uzug4
-𒌑𒆳𒊏	fembirida
-𒌑𒆳𒊏	fimbirida
-𒌑𒆳𒍝𒈽𒆠	namri
-𒌑𒆳𒍝𒈽𒆠	namru
-𒌑𒉀𒂵	uga
-𒌑𒊓	didav
-𒌑𒊓	pihuv
-𒌑𒊓𒅗𒆕	pihuv
-𒌑𒊕	muzug
-𒌑𒊕	uzug3
-𒌑𒌫	ufbarv
-𒌑𒍝𒈹	fubav
-𒌑𒍝𒈹	fubuv
-𒌒	ar2
-𒌒	ara2
-𒌒	ub
-𒌒	uba
-𒌒	ubda
-𒌒	ubu2
-𒌒	up
-𒌒	warv
-𒌒𒈨	ummav
-𒌒𒊑	zamin
-𒌓	a12
-𒌓	ah3
-𒌓	al5
-𒌓	amna
-𒌓	ara7
-𒌓	ayav
-𒌓	bab2
-𒌓	babar
-𒌓	babbar
-𒌓	bar6
-𒌓	barav
-𒌓	bef12
-𒌓	ber2
-𒌓	bir2
-𒌓	citu
-𒌓	da7
-𒌓	dag2
-𒌓	dam2
-𒌓	e8
-𒌓	famaf
-𒌓	farag
-𒌓	gal8
-𒌓	ha5
-𒌓	had2
-𒌓	hada2
-𒌓	haf3
-𒌓	hef
-𒌓	hif
-𒌓	his
-𒌓	hud2
-𒌓	kum4
-𒌓	la7
-𒌓	lah
-𒌓	lih
-𒌓	luhv
-𒌓	macit
-𒌓	par
-𒌓	para
-𒌓	pef12
-𒌓	per
-𒌓	pir
-𒌓	pirig2
-𒌓	pirij2
-𒌓	ra3
-𒌓	sa16
-𒌓	salah
-𒌓	siki2
-𒌓	ta5
-𒌓	tam
-𒌓	tu2
-𒌓	u4
-𒌓	ud
-𒌓	ug4
-𒌓	ul6
-𒌓	um2
-𒌓	un5
-𒌓	ut
-𒌓	uta
-𒌓	utu
-𒌓	ux
-𒌓	wacit
-𒌓	xam2
-𒌓	zalag
-𒌓	zalaga
-𒌓	zalah
-𒌓	zalaqav
-𒌓	zalav
-𒌓𒀀	pef9
-𒌓𒀊	ararama2
-𒌓𒀊	ararma2
-𒌓𒀊	larsa2
-𒌓𒀊	larsam2
-𒌓𒀕	arar
-𒌓𒀕	ararama
-𒌓𒀕	ararma
-𒌓𒀕	larsa
-𒌓𒀕	larsam
-𒌓𒀭𒋀𒆠	id4
-𒌓𒀭𒋀𒆠	it4
-𒌓𒀭𒋀𒆠	itav
-𒌓𒀭𒋀𒆠	iti6
-𒌓𒀭𒋀𒆠	itudv
-𒌓𒀭𒌓	ferrida
-𒌓𒁺	ara4
-𒌓𒁺	e3
-𒌓𒁺	ed2
-𒌓𒁺	edav
-𒌓𒁺	i10
-𒌓𒁺	saguf
-𒌓𒁺	sagus
-𒌓𒁺𒁍	a12ra2bu
-𒌓𒃶	gidi6
-𒌓𒄒𒉣	buranun
-𒌓𒄒𒉣	buranuna
-𒌓𒄒𒉣	buranunu
-𒌓𒄒𒉣	burunun
-𒌓𒄒𒉣	burununa
-𒌓𒄒𒉣	sippar
-𒌓𒄒𒉣	zimbir
-𒌓𒄯	kaz9
-𒌓𒄷𒄭𒉣	abbununna
-𒌓𒄷𒄭𒉣	abbununnu
-𒌓𒄷𒄭𒉣	ibbanunna
-𒌓𒅗𒁇	sipar
-𒌓𒅗𒁇	zabar
-𒌓𒅗𒁇	zibar
-𒌓𒆤	niginv
-𒌓𒈣𒀏	sirara4
-𒌓𒈣𒀏𒆠𒋳	sirara6
-𒌓𒈣𒀏𒋓	sirara2
-𒌓𒈣𒀏𒋳	sirara3
-𒌓𒉌	abnu
-𒌓𒉌	atumv
-𒌓𒉌	nav
-𒌓𒉌	yav
-𒌓𒉌	zav
-𒌓𒉣	adab
-𒌓𒉣	adaba
-𒌓𒉣	arab
-𒌓𒉣	darengal
-𒌓𒉣	durungal
-𒌓𒉣	isurungal
-𒌓𒉣	suruengal
-𒌓𒉣	surugal
-𒌓𒉣	surungal
-𒌓𒉣	turungal
-𒌓𒉣	usab
-𒌓𒊩𒄸	algamef
-𒌓𒊩𒄸	algames
-𒌓𒊩𒄸	algamis
-𒌓𒊬	faragv
-𒌓𒊬	farav
-𒌓𒊬	u4sakar
-𒌓𒋀𒆠	idv
-𒌓𒋀𒆠	itiv
-𒌓𒌓	babar2
-𒌓𒌓	babbar2
-𒌓𒌓	dadag
-𒌓𒌓	hahad
-𒌓𒌓	hahhadv
-𒌓𒌓	huhud
-𒌓𒌓	larag2
-𒌓𒌓𒀝	larag
-𒌔	ah6
-𒌔	akfak
-𒌔	garu
-𒌔	huya
-𒌔	kef18
-𒌔	kefi18
-𒌔	kua2
-𒌔	kufav
-𒌔	kufu3
-𒌔	kuia
-𒌔	kuwa2
-𒌔	kuya2
-𒌔	u,4
-𒌔	uh2
-𒌔	uhu2
-𒌕	itudv
-𒌖	itima2
-𒌖	utima2
-𒌗	a13
-𒌗	arhu
-𒌗	du16
-𒌗	id8
-𒌗	iti
-𒌗	itid
-𒌗	itu
-𒌗	itud
-𒌗	u22
-𒌗𒀭𒋀𒆠	iti7
-𒌘	murubv
-𒌘	muruv
-𒌘	murv
-𒌘	nesajv
-𒌘	nisajv
-𒌘	sajv
-𒌘	zajv
-𒌙	muru13
-𒌙	murub6
-𒌙	murv
-𒌙	nesag3
-𒌙	nisag3
-𒌙	sagv
-𒌚	itudv
-𒌚𒆤	ni11
-𒌚𒆤	nigin10
-𒌚𒆵	akfak3
-𒌛	iti2
-𒌛	itid2
-𒌛	itu2
-𒌛	itud2
-𒌜	fedu
-𒌜	fedu2
-𒌜	gidim4
-𒌜	rabicu
-𒌜	udug
-𒌜	uduv
-𒌜	utug
-𒌝	deh2
-𒌝	dehi2
-𒌝	dih2
-𒌝	dihi2
-𒌝	fumugv
-𒌝	samag
-𒌝	sumug
-𒌝	teh2
-𒌝	tehi2
-𒌝	u16
-𒌝	um
-𒌝	umu
-𒌝𒆸	samagv
-𒌝𒆸	sumugv
-𒌝𒈨	eme2
-𒌝𒈨	emeda
-𒌝𒈨	ummeda
-𒌞	samag5
-𒌞	sumug5
-𒌟	emeda3
-𒌟	ummeda2
-𒌠	samag2
-𒌠	sumug2
-𒌡	samag3
-𒌡	sumug3
-𒌡𒆸	samag4
-𒌡𒆸	sumug4
-𒌢	sigv
-𒌢	umbin
-𒌣	simug
-𒌣	umum
-𒌣	umun2
-𒌤	abzuv
-𒌤	da9
-𒌤	de2
-𒌤	di8
-𒌤	dim6
-𒌤	du19
-𒌤	mum
-𒌤	mun2
-𒌤	ninagal
-𒌤	si7
-𒌤	siu
-𒌤	xe5
-𒌥	dev
-𒌦	kalam
-𒌦	kalama
-𒌦	kanaj
-𒌦	kanam
-𒌦	u12
-𒌦	ug3
-𒌦	uga3
-𒌦	uj3
-𒌦	uku3
-𒌦	umv
-𒌦	un
-𒌦	unu4
-𒌧	kalamv
-𒌨	a8
-𒌨	aia3
-𒌨	aya3
-𒌨	daf
-𒌨	das
-𒌨	def3
-𒌨	dulv
-𒌨	fuzi
-𒌨	kalbu
-𒌨	leq
-𒌨	li7
-𒌨	lig
-𒌨	lik
-𒌨	liki
-𒌨	liq
-𒌨	lu6
-𒌨	nigv
-𒌨	ru7
-𒌨	surv
-𒌨	tac
-𒌨	taf
-𒌨	tafa
-𒌨	tan8
-𒌨	tas
-𒌨	taz
-𒌨	tef2
-𒌨	tes2
-𒌨	tic2
-𒌨	tif2
-𒌨	tis2
-𒌨	tiz2
-𒌨	ur
-𒌨	ura
-𒌨	uru13
-𒌨	xaf
-𒌨𒈤	nefa
-𒌩	liri8
-𒌩	liru8
-𒌩	lirum8
-𒌩	urbigu
-𒌩	urbingu
-𒌩	urur
-𒌪	dul9
-𒌪	fudul4
-𒌪	fudul5
-𒌪	fudun5
-𒌪	futul5
-𒌪	futun5
-𒌪	tul7
-𒌫	ur2
-𒌫	uru8
-𒌬	urum9
-𒌯	eren8
-𒌯	erim7
-𒌯	erin9
-𒌯	urum4
-𒌯	uruv
-𒌰	ufbar
-𒌰	ufbur
-𒌱	ufbar7
-𒌱	ufbur7
-𒌱	urum8
-𒌲	muru4
-𒌲	murum4
-𒌲	ufbar3
-𒌲	ufbur3
-𒌲	ur9
-𒌲	uru7
-𒌲	urum2
-𒌳	ar
-𒌴	gur15
-𒌴	ur4
-𒌴	ura4
-𒌵	ari
-𒌵	kinda2
-𒌵	tila
-𒌵	tilla
-𒌵	ur10
-𒌵	uri
-𒌵	uru19
-𒌶	uri3
-𒌶	urimv
-𒌶	urin
-𒌶	uru3
-𒌶	urun
-𒌷	al8
-𒌷	ala
-𒌷	ale
-𒌷	ali
-𒌷	alu
-𒌷	er4
-𒌷	ere
-𒌷	eri
-𒌷	figv
-𒌷	ir4
-𒌷	iri
-𒌷	lu8
-𒌷	re2
-𒌷	ri2
-𒌷	ru9
-𒌷	u19
-𒌷	ulu4
-𒌷	uru
-𒌷𒈨𒌋𒌋𒌋	ala2
-𒌸	ararim
-𒌸	arv
-𒌸	nagv
-𒌸	ru14
-𒌸	uru18
-𒌸	urua
-𒌺	barimv
-𒌺	kin5
-𒌺	ukken
-𒌺	ukkin
-𒌺	unken
-𒌺	unkin
-𒌼	fakir3
-𒌼	fakira3
-𒌼	fikira3
-𒌽	araliv
-𒌽	urugalv
-𒌾	ru11
-𒌾	ubv
-𒌾	uru11
-𒌾	urub
-𒌾	urutamga
-𒌿	erim3
-𒌿	erimmav
-𒌿	erin3
-𒌿	irimmav
-𒍀	fakir
-𒍀	fakira
-𒍀	fakiri
-𒍀	fegv
-𒍀	figv
-𒍀	furumv
-𒍀	gur5
-𒍀	guru5
-𒍀	guruf3
-𒍀	kur12
-𒍁	irifeb
-𒍁	urufeb
-𒍁	urufib
-𒍂	asal
-𒍂	asar
-𒍂	asara
-𒍂	asari
-𒍂	asaru
-𒍂	asav
-𒍂	banfurv
-𒍂	filig
-𒍂	ifhuru2
-𒍂	ilumer2
-𒍂	nurili
-𒍂	silig
-𒍃	bunv
-𒍇	gal3
-𒍇	gifgal
-𒍇	jifgal
-𒍇	lu7
-𒍇	qal3
-𒍇	suk3
-𒍇	u18
-𒍇	ul12
-𒍇	ulu3
-𒍇	uru17
-𒍇	zik3
-𒍉	fegv
-𒍉	figv
-𒍋	feg5
-𒍋	fig5
-𒍋	sigv
-𒍋𒍋	feffeg
-𒍍	ararimv
-𒍍	erarimv
-𒍍	erim6
-𒍍	erin6
-𒍍	eriv
-𒍍	ru4
-𒍍	uru2
-𒍍	urufibv
-𒍍	urumv
-𒍍	ururim
-𒍍	urutamga2
-𒍎	banfur
-𒍎	banfura
-𒍎	bansur
-𒍎	filig5
-𒍎	panfur
-𒍎	silig5
-𒍏	da5
-𒍏	dab6
-𒍏	fen2
-𒍏	mebulug
-𒍏	menbulug
-𒍏	minbulug
-𒍏	urud
-𒍏	uruda
-𒍏	urudu
-𒍐	samagv
-𒍐	sumugv
-𒍐𒆸	samagv
-𒍐𒆸	sumugv
-𒍐𒌋	samagv
-𒍑	gef3
-𒍑	gif3
-𒍑	gurufv
-𒍑	if10
-𒍑	jef3
-𒍑	jif3
-𒍑	mefv
-𒍑	mifv
-𒍑	ned
-𒍑	net
-𒍑	nex
-𒍑	nid
-𒍑	ninta
-𒍑	nintah
-𒍑	nintahu
-𒍑	nit
-𒍑	nita
-𒍑	nitah
-𒍑	nitahu
-𒍑	nittav
-𒍑	nix
-𒍑	uc2
-𒍑	uf
-𒍑	unu8
-𒍑	uo
-𒍑	us2
-𒍑	usa2
-𒍑	usu2
-𒍑	uz2
-𒍑𒁇	uttu5
-𒍑𒁇	uxu5
-𒍑𒁍𒁕	arahv
-𒍑𒁮	gidlam2
-𒍑𒁮	gitlam2
-𒍑𒁮	jidlam2
-𒍑𒁮	jitlam2
-𒍑𒁮	madav
-𒍑𒁮	nidalam2
-𒍑𒁮	nidlam2
-𒍑𒁮	nitadam2
-𒍑𒁮	nitalam2
-𒍑𒁮	nitlam2
-𒍑𒂵	bunga
-𒍑𒂵	bungu
-𒍑𒆪	gala
-𒍑𒆪	galv
-𒍑𒆪	nitav
-𒍑𒊓	dida2
-𒍑𒊓	pihu5
-𒍑𒊩𒁮	gidlam3
-𒍑𒊩𒁮	gitlam3
-𒍑𒊩𒁮	jidlam3
-𒍑𒊩𒁮	jitlam3
-𒍑𒊩𒁮	nidalam3
-𒍑𒊩𒁮	nidlam3
-𒍑𒊩𒁮	nitalam3
-𒍑𒊩𒁮	nitlam3
-𒍑𒌆𒉿	uftu2
-𒍑𒌆𒉿	uftug2
-𒍒	kaf3
-𒍒	kisi
-𒍓	galav
-𒍔	gefv
-𒍕	dan6
-𒍕	tan6
-𒍖	ufv
-𒍗	addav
-𒍘	ufumv
-𒍙	utudi
-𒍙	utuki
-𒍚	surv
-𒍚	ud5
-𒍚	uda5
-𒍚	us3
-𒍚	ut5
-𒍚	uz3
-𒍚	uza3
-𒍚	uzud
-𒍚𒆜	guana
-𒍛	mev
-𒍛	qablu
-𒍜	fer4
-𒍜	feru
-𒍜	fir4
-𒍜	firam
-𒍜	firim
-𒍜	firu
-𒍜	firum
-𒍜	usuv
-𒍜	uzu
-𒍝	ca
-𒍝	sa3
-𒍝	za
-𒍝	zagga2
-𒍝𒀭𒈽	fubav
-𒍝𒀭𒈽	zannaruv
-𒍝𒂆	nir2
-𒍝𒂇	nir7
-𒍝𒄢	gagv
-𒍝𒄢	gug
-𒍝𒄢	guq
-𒍝𒅁	nir5
-𒍝𒆳	geftaev
-𒍝𒆳	gifta,e2
-𒍝𒆳	gifta,i2
-𒍝𒆳	nira2
-𒍝𒆳𒀀	zagindur
-𒍝𒈹	fub8
-𒍝𒈹	fuba2
-𒍝𒈹	fubuv
-𒍝𒈹	halbav
-𒍝𒈹	suba2
-𒍝𒈹	zanaru2
-𒍝𒈹	zannaru2
-𒍝𒈹𒀕	sugal2
-𒍝𒈹𒀕	zabala2
-𒍝𒈹𒀕	zabalam2
-𒍝𒈽	fub7
-𒍝𒈽	fuba
-𒍝𒈽	halba3
-𒍝𒈽	halbi3
-𒍝𒈽	halbu3
-𒍝𒈽	suba
-𒍝𒈽	zannaru
-𒍝𒈽𒀕	panu
-𒍝𒈽𒀕	sugal
-𒍝𒈽𒀕	unu11
-𒍝𒈽𒀕	zabala
-𒍝𒈽𒀕	zabalam
-𒍝𒈽𒂞	fufuv
-𒍝𒉏	nir3
-𒍝𒉏	nira3
-𒍝𒋢	nir4
-𒍞	ad4
-𒍞	addav
-𒍞	addu4
-𒍟	geftae
-𒍟	gifta,e
-𒍟	gifta,i
-𒍟	giftae
-𒍟	jeftae
-𒍠	bute
-𒍠	buti
-𒍠	butu
-𒍠	cak
-𒍠	en7
-𒍠	puta
-𒍠	pute
-𒍠	puti
-𒍠	putu
-𒍠	sak6
-𒍠	sav
-𒍠	za3
-𒍠	zag
-𒍠	zak
-𒍠	zaq
-𒍠	zik0
-𒍠𒀭	usug
-𒍠𒀭	uzug
-𒍠𒂵	budu
-𒍠𒄩	budu
-𒍠𒄩	effad
-𒍠𒄩	efsad
-𒍠𒄩	enku
-𒍠𒄩	enkud
-𒍠𒄩	essad
-𒍡	zamv
-𒍢	ce
-𒍢	ci
-𒍢	se20
-𒍢	si20
-𒍢	ze2
-𒍢	zi2
-𒍣	ce2
-𒍣	ci2
-𒍣	se2
-𒍣	si2
-𒍣	ze
-𒍣	zi
-𒍣	zid
-𒍣	zig3
-𒍣𒈨𒌋𒌋𒌋	ballatu
-𒍤𒀀	afkiv
-𒍤𒀀	fubv
-𒍤𒀀	fumun
-𒍤𒀀	ginv
-𒍤𒀀	gugv
-𒍤𒀀	lamahufv
-𒍤𒀀	mudv
-𒍤𒀀	numunv
-𒍤𒀀	suluhu3
-𒍤𒀀	sulumhi3
-𒍤𒀀	zukum
-𒍤𒀀	zuluhu3
-𒍤𒀀	zulumhi3
-𒍤𒂠	fub5
-𒍤𒆸	afki
-𒍤𒆸	fub5
-𒍤𒆸	fumun
-𒍤𒆸	gin4
-𒍤𒆸	gug4
-𒍤𒆸	lamahuf
-𒍤𒆸	mud7
-𒍤𒆸	numun2
-𒍤𒆸	suluhu3
-𒍤𒆸	sulumhi3
-𒍤𒆸	zukum
-𒍤𒆸	zuluhu3
-𒍤𒆸	zulumhi3
-𒍥	guruv
-𒍥	gurv
-𒍥	karav
-𒍥	karv
-𒍥	kiriv
-𒍥	zi3
-𒍥	zid2
-𒍥	zuv
-𒍥𒈖	titabv
-𒍦	cib
-𒍦	cibi
-𒍦	cip
-𒍦	fib4
-𒍦	kad6
-𒍦	sib3
-𒍦	sip3
-𒍦	sum5
-𒍦	zeb
-𒍦	zib
-𒍦	zip
-𒍦	zub2
-𒍧	bag4
-𒍧	sumv
-𒍨	cib2
-𒍨	haf2
-𒍨	hef2
-𒍨	hif2
-𒍨	zaq4
-𒍨	zeb2
-𒍨	zib2
-𒍨	zig
-𒍨	zik
-𒍨	ziq
-𒍨	ziqi
-𒍩	ziz2
-𒍪	cu2
-𒍪	ka14
-𒍪	ki6
-𒍪	su2
-𒍪	zav
-𒍪	zu
-𒍪𒀊	absu
-𒍪𒀊	abzu
-𒍫	zu5
-𒍬	azu
-𒍬	ufbar2
-𒍬	ufbur2
-𒍬	uzu2
-𒍭	zabar2
-𒍭	zubur
-𒍮	cim
-𒍮	cu
-𒍮	cum
-𒍮	fu15
-𒍮	garig
-𒍮	gazum2
-𒍮	haf4
-𒍮	hal2
-𒍮	ri4
-𒍮	rig2
-𒍮	rij2
-𒍮	rik2
-𒍮	rimv
-𒍮	riq2
-𒍮	sim5
-𒍮	su14
-𒍮	sum2
-𒍮	zu3
-𒍮	zum
-𒐀	2af
-𒐀	2afc
-𒐀	2iku
-𒐁	3af
-𒐁	3afc
-𒐁	3iku
-𒐂	4af
-𒐂	4afc
-𒐂	4iku
-𒐃	5af
-𒐃	5afc
-𒐃	5iku
-𒐄	6af
-𒐄	6afc
-𒐅	7af
-𒐅	7afc
-𒐆	8af
-𒐆	8afc
-𒐇	9af
-𒐇	9afc
-𒐈	3dif
-𒐈	3difc
-𒐉	4barig
-𒐉	4bariga
-𒐉	4barigac
-𒐉	4barigc
-𒐉	4dif
-𒐉	4difc
-𒐉	limmu5
-𒐉	limu5
-𒐉	limv
-𒐉	nigidalimmu
-𒐉	nilimmu
-𒐊	5dif
-𒐊	5difc
-𒐊	i2
-𒐊	ia2
-𒐋	6dif
-𒐋	6difc
-𒐋	af3
-𒐋	afa3
-𒐋	affa3
-𒐋	defav
-𒐌	7dif
-𒐌	7difc
-𒐍	8dif
-𒐍	8difc
-𒐍	usa
-𒐍	ussu
-𒐎	9difca
-𒐎	9difd
-𒐎	elimmuv
-𒐎	ilimmuv
-𒐎	ilimv
-𒐏	4bur3
-𒐏	4bur3c
-𒐏	4u
-𒐏	4uc
-𒐏	fanabaku2
-𒐏	fanabi2
-𒐏	limmu3
-𒐏	limu3
-𒐏	nimin
-𒐏	nimina
-𒐏	nin5
-𒐏	nina4
-𒐐	5bur3
-𒐐	5bur3c
-𒐐	5u
-𒐐	5uc
-𒐐	illil2
-𒐐	kingusili2
-𒐐	ninniv
-𒐐	ninnu
-𒐐	ninuv
-𒐑	6bur3
-𒐑	6u
-𒐑	6uc
-𒐒	7bur3
-𒐒	7u
-𒐒	7uc
-𒐓	8bur3
-𒐓	8u
-𒐓	8uc
-𒐔	9bur3
-𒐔	9u
-𒐔	9uc
-𒐕	1gef2
-𒐕	1gef2c
-𒐕	gef2
-𒐕	gef2c
-𒐕	gefta
-𒐕	gi3
-𒐕	gif2
-𒐕	jef2
-𒐕	jef2c
-𒐕	jif2
-𒐖	2gef2
-𒐖	2gef2c
-𒐗	3gef2
-𒐗	3gef2c
-𒐘	4gef2
-𒐘	4gef2c
-𒐙	5gef2
-𒐙	5gef2c
-𒐚	6gef2
-𒐚	6gef2c
-𒐛	7gef2
-𒐛	7gef2c
-𒐜	8gef2
-𒐜	8gef2c
-𒐝	9gef2
-𒐝	9gef2c
-𒐞	1gef,u
-𒐞	1gef,uc
-𒐞	1gefu
-𒐞	1gefuc
-𒐞	gef,u
-𒐞	jef,u
-𒐞	jef,uc
-𒐟	2gef,u
-𒐟	2gef,uc
-𒐟	2gefu
-𒐟	2gefuc
-𒐠	3gef,u
-𒐠	3gef,uc
-𒐠	3gefu
-𒐠	3gefuc
-𒐡	4gef,u
-𒐡	4gef,uc
-𒐡	4gefu
-𒐡	4gefuc
-𒐢	5gef,u
-𒐢	5gef,uc
-𒐢	5gefu
-𒐢	5gefuc
-𒐣	2far2
-𒐣	2far2c
-𒐤	3far2
-𒐤	3far2c
-𒐥	3far2cv
-𒐥	3far2v
-𒐦	4far2
-𒐦	4far2c
-𒐧	5far2
-𒐧	5far2c
-𒐨	6far2
-𒐨	6far2c
-𒐩	7far2
-𒐩	7far2c
-𒐪	8far2
-𒐪	8far2c
-𒐫	9far2
-𒐫	9far2c
-𒐬	1far,u
-𒐬	1far,uc
-𒐬	1faru
-𒐬	1faruc
-𒐭	2far,u
-𒐭	2far,uc
-𒐭	2faru
-𒐭	2faruc
-𒐮	3far,u
-𒐮	3far,uc
-𒐮	3faru
-𒐮	3faruc
-𒐯	3far,ucv
-𒐯	3far,uv
-𒐯	3farucv
-𒐯	3faruv
-𒐰	4far,u
-𒐰	4far,uc
-𒐰	4faru
-𒐰	4faruc
-𒐱	5far,u
-𒐱	5far,uc
-𒐱	5faru
-𒐱	5faruc
-𒐲	fargaldif
-𒐳	fargalmin
-𒐴	1bur,u
-𒐴	1bur,uc
-𒐴	bur,u
-𒐴	bur,uc
-𒐵	2bur,u
-𒐵	2bur,uc
-𒐶	3bur,u
-𒐶	3bur,uc
-𒐷	3bur,ucv
-𒐷	3bur,uv
-𒐸	4bur,u
-𒐸	4bur,uc
-𒐹	5bur,u
-𒐹	5bur,uc
-𒐺	3afv
-𒐺	3afvc
-𒐺	ef16
-𒐻	3afcv
-𒐻	3afv
-𒐻	3ikuv
-𒐻	ef21
-𒐼	4difcv
-𒐼	4difv
-𒐼	lammu
-𒐼	limmu
-𒐼	limu
-𒐽	4afv
-𒐽	4afvc
-𒐽	limmu4
-𒐾	4difv
-𒐾	4difvc
-𒐾	limmuv
-𒐿	4difv
-𒐿	4difvc
-𒐿	limmuv
-𒑀	6afv
-𒑀	6afvc
-𒑀	af9
-𒑁	7afv
-𒑁	7afvc
-𒑁	imin3
-𒑂	7difcv
-𒑂	7difv
-𒑂	iminv
-𒑃	7difcvb
-𒑃	7difvb
-𒑃	iminv
-𒑄	8difv
-𒑄	ussu
-𒑅	8afv
-𒑅	8afvc
-𒑅	ussu3
-𒑆	9dif
-𒑆	9difc
-𒑆	ilimmu
-𒑇	9difcva
-𒑇	9difva
-𒑇	ilimmu3
-𒑈	9difcv
-𒑈	9difv
-𒑈	ilimmu4
-𒑉	9difv
-𒑉	9difvc
-𒑉	ilimmuv
-𒑊	2aft
-𒑊	2aftc
-𒑋	3aft
-𒑋	3aftc
-𒑌	4aft
-𒑌	4aftc
-𒑍	5aft
-𒑍	5aftc
-𒑎	6aft
-𒑎	6aftc
-𒑏	1ban2
-𒑏	1ban2c
-𒑏	ban2
-𒑏	ban2c
-𒑏	ban2v
-𒑏	banda2
-𒑏	sutu
-𒑐	2ban2
-𒑐	2ban2c
-𒑐	bamen
-𒑐	bamin
-𒑐	banmin
-𒑑	3ban2
-𒑑	3ban2c
-𒑒	4ban2
-𒑒	4ban2c
-𒑓	4ban2cv
-𒑓	4ban2v
-𒑓	4ban2vc
-𒑔	5ban2
-𒑔	5ban2c
-𒑕	5ban2cv
-𒑕	5ban2v
-𒑕	5ban2vc
-𒑖	2barig
-𒑖	2bariga
-𒑖	2barigac
-𒑖	2barigc
-𒑖	nigidamin
-𒑖	nimin3
-𒑗	3barig
-𒑗	3bariga
-𒑗	3barigac
-𒑗	3barigc
-𒑗	nief
-𒑗	nigidaef
-𒑘	1efe3
-𒑘	1efe3c
-𒑘	efe3c
-𒑙	2efe3
-𒑙	2efe3c
-𒑚	13dif
-𒑚	13difc
-𒑚	fudav
-𒑚	fufana
-𒑚	fuffanv
-𒑛	23dif
-𒑛	23difc
-𒑛	fanaba
-𒑛	fanabi
-𒑛	fanapi
-𒑛	fudaminv
-𒑜	56dif
-𒑜	56difc
-𒑜	kingusila
-𒑜	kingusili
-𒑜	qimku
-𒑝	13difc
-𒑞	23difc
-𒑟	18
-𒑟	noneovereight
-𒑠	14
-𒑠	14iku
-𒑠	noneoverfour
-𒑡	16
-𒑡	noneoversix
-𒑢	14
-𒑢	noneoverfour
+𒀀	,u4	2
+𒀀	a	15
+𒀀	aia2	3
+𒀀	aya2	4
+𒀀	barv	1
+𒀀	bunijv	1
+𒀀	burv	10
+𒀀	dur5	8
+𒀀	duru5	4
+𒀀	e4	10
+𒀀	ea	2
+𒀀	ebir3	3
+𒀀	ef10	14
+𒀀	emv	1
+𒀀	epir3	2
+𒀀	fegv	1
+𒀀	ia10	1
+𒀀	id5	5
+𒀀	ja10	1
+𒀀	me5	7
+𒀀	mu14	2
+𒀀	sedv	1
+𒀀	xur5	1
+𒀀	ya10	2
+𒀀𒀀	ai	1
+𒀀𒀀	aia	4
+𒀀𒀀	aya	5
+𒀀𒀀	aye	1
+𒀀𒀀	ayi	1
+𒀀𒀀	ayu	1
+𒀀𒀀	ayya	1
+𒀀𒀀	ayye	1
+𒀀𒀀	ayyi	1
+𒀀𒀀	ayyu	1
+𒀀𒀀	iya	1
+𒀀𒀀	iyi	1
+𒀀𒀀	iyu	1
+𒀀𒀀	iyya	1
+𒀀𒀀	iyyi	1
+𒀀𒀀	iyyu	1
+𒀀𒀀	yav	1
+𒀀𒀀𒀀	ayayav	1
+𒀀𒀭	a4	12
+𒀀𒀭	am3	6
+𒀀𒀭	fe7	22
+𒀀𒀭	feg3	13
+𒀀𒀭	fej3	5
+𒀀𒀭	femv	1
+𒀀𒁺	ara2	7
+𒀀𒁺	tufe	1
+𒀀𒁺	tuffuru	1
+𒀀𒂔	eribv	1
+𒀀𒂔	eru4	2
+𒀀𒂔	erua	2
+𒀀𒂔	erum4	1
+𒀀𒂔	ummudv	1
+𒀀𒂔	ummuv	1
+𒀀𒂔𒇲	ummu3	2
+𒀀𒂔𒇲	ummud	2
+𒀀𒃼	agar3	4
+𒀀𒃼	ugar	1
+𒀀𒄠	adar	4
+𒀀𒄠	ildagv	1
+𒀀𒄩	kuar2	1
+𒀀𒄩	kuara2	1
+𒀀𒄩	ri	11
+𒀀𒄩	sahv	1
+𒀀𒄩	tuba2	3
+𒀀𒄩	zahv	1
+𒀀𒄩𒀀	sahv	1
+𒀀𒄩𒀀	zahv	1
+𒀀𒄩𒋻𒁺	girim3	1
+𒀀𒄩𒋻𒁺	girima3	1
+𒀀𒄩𒋻𒁺	girimma3	1
+𒀀𒄩𒋻𒁺	girin2	1
+𒀀𒄩𒋻𒁺	nun2	3
+𒀀𒄷𒋛	liq3	1
+𒀀𒅆	ef9	15
+𒀀𒅆	er2	9
+𒀀𒅆	era2	3
+𒀀𒅆	esef	1
+𒀀𒅆	esif3	1
+𒀀𒅆	fefv	1
+𒀀𒅆	ir2	12
+𒀀𒅆	ira2	1
+𒀀𒅆	isif2	2
+𒀀𒅗	uga2	4
+𒀀𒅗	ugu2	5
+𒀀𒆗	ela	1
+𒀀𒆗	ella	2
+𒀀𒆗	illu	1
+𒀀𒆵	akfak2	3
+𒀀𒆸𒆸	enigin	1
+𒀀𒆹	bunijv	1
+𒀀𒆹	buninv	1
+𒀀𒆹	iv	1
+𒀀𒇉	i7	9
+𒀀𒇉	id2	8
+𒀀𒇉	ida2	1
+𒀀𒇉	it2	2
+𒀀𒇉	ita5	2
+𒀀𒇉	iti5	4
+𒀀𒇉	itu5	1
+𒀀𒇉𒁲	id7	3
+𒀀𒇉𒃲	id6	4
+𒀀𒇉𒋙	azadv	1
+𒀀𒇉𒌓𒉣𒆠	darengal	1
+𒀀𒇉𒌓𒉣𒆠	ifuruengal	1
+𒀀𒇉𒌓𒉣𒆠	surengal	1
+𒀀𒇉𒌓𒉣𒆠	surgal	1
+𒀀𒇉𒌓𒉣𒆠	turungal	1
+𒀀𒇒	efer	1
+𒀀𒇒	esir	6
+𒀀𒇒	kuninv	1
+𒀀𒇒	sarv	1
+𒀀𒇒𒈣𒋙𒀀	azad	3
+𒀀𒈕𒈾	arin4na	1
+𒀀𒈕𒈾	arinav	1
+𒀀𒈖	agar5	2
+𒀀𒈖	kunigara5	1
+𒀀𒈝	aslumv	1
+𒀀𒈪𒀀	ega	2
+𒀀𒈲	fev	1
+𒀀𒉺𒁉𒋛𒀀𒂵	samanv	1
+𒀀𒉺𒄐𒉻𒋛𒀀	a,u,u	1
+𒀀𒉺𒄐𒉻𒋛𒀀	addir	2
+𒀀𒉺𒄐𒉻𒋛𒀀	au	1
+𒀀𒉺𒄐𒉻𒋛𒀀	iddir	1
+𒀀𒉺𒄐𒉻𒋛𒀀	samanv	1
+𒀀𒊕	ugu3	4
+𒀀𒊺𒉪	asi	1
+𒀀𒊺𒉪	efa	5
+𒀀𒊺𒉪	efe4	4
+𒀀𒋗𒉀	tu17	10
+𒀀𒋙𒉀	feg4	12
+𒀀𒋝	epigv	1
+𒀀𒋢	aktum	2
+𒀀𒋤	bir8	3
+𒀀𒋤	kafbirv	1
+𒀀𒋻𒀀𒀭	ebla	1
+𒀀𒌅𒃮𒇺	afalv	1
+𒀀𒌅𒃮𒇺	afar2	1
+𒀀𒌅𒃮𒇺	asal2	1
+𒀀𒌅𒃮𒇺	asar2	1
+𒀀𒌅𒃮𒇺	azalv	1
+𒀀𒌉	edamu	1
+𒀀𒌋𒅗	uguv	1
+𒀀𒍝𒀭𒈹	afkudv	1
+𒀀𒍤	afkiv	1
+𒀀𒍤	fubv	1
+𒀀𒍤	fumun	2
+𒀀𒍤	ginv	1
+𒀀𒍤	gugv	1
+𒀀𒍤	lamahufv	1
+𒀀𒍤	mudv	1
+𒀀𒍤	numunv	1
+𒀀𒍤	suluhuv	1
+𒀀𒍤	zukumv	1
+𒀁	aya2aya2	1
+𒀁	edur	1
+𒀁	eduru	2
+𒀂	agam	1
+𒀄	sah7	2
+𒀄	saha7	1
+𒀄	zah3	2
+𒀄	zaha3	1
+𒀅	er6	6
+𒀅	fef3	3
+𒀅	ir6	8
+𒀅	isif3	1
+𒀆	fedu3	1
+𒀇	amuf	1
+𒀇	amufa	1
+𒀇	emuf	1
+𒀈	esag	3
+𒀈	esaj	2
+𒀉	a2	14
+𒀉	ah5	2
+𒀉	ahi2	1
+𒀉	ed	4
+𒀉	et	1
+𒀉	ex	1
+𒀉	id	9
+𒀉	idi2	2
+𒀉	it	3
+𒀉	ix	1
+𒀉	te8	4
+𒀉	ti8	2
+𒀉𒀸	liri5	4
+𒀉𒀸	liru5	4
+𒀉𒀸	lirum5	5
+𒀉𒃣	arhuf7	2
+𒀉𒆗	liri4	5
+𒀉𒆗	liru4	5
+𒀉𒆗	lirum4	6
+𒀉𒆗	uffuv	1
+𒀉𒆗	usu	3
+𒀉𒈹	afkud2	2
+𒀉𒈽	afkud	3
+𒀉𒉺	azag2	1
+𒀉𒊩	arhuf6	3
+𒀉𒌉	arhuf5	4
+𒀉𒌋𒆤	afita	1
+𒀉𒌋𒆤	afte	3
+𒀉𒌓𒁺	ehe	1
+𒀉𒌓𒁺	ehi	1
+𒀉𒍝𒈽	afkudv	1
+𒀊	ab	5
+𒀊	aba	3
+𒀊	abba	2
+𒀊	afv	15
+𒀊	agarinv	1
+𒀊	ap	3
+𒀊	ec3	1
+𒀊	ef3	21
+𒀊	efa3	3
+𒀊	efev	3
+𒀊	eri12	6
+𒀊	es3	2
+𒀊	esa3	1
+𒀊	ez3	1
+𒀊	giraba	2
+𒀊	ic3	1
+𒀊	if7	5
+𒀊	iri12	2
+𒀊	is3	2
+𒀊	iz3	1
+𒀊	unu5	9
+𒀊𒄩𒍠𒃮𒄷	efsadu	1
+𒀊𒄩𒍠𒃮𒄷	essadu	1
+𒀊𒄫	girabav	1
+𒀊𒈹	sugal6	2
+𒀊𒈹	zabala6	2
+𒀊𒈹	zabalam6	1
+𒀊𒉆	absin2	2
+𒀋	abba2	1
+𒀌	agarin	6
+𒀌	ajarin	5
+𒀍	efgal	1
+𒀍	erigal	1
+𒀍	irigal	2
+𒀍	unugi2	1
+𒀍	urugal	3
+𒀎	agarin2	5
+𒀎	ajarin2	4
+𒀏	naffe	1
+𒀏	nanfe	1
+𒀏	nazi	1
+𒀏	nigin6	7
+𒀏	nijin6	4
+𒀏	nina	4
+𒀏	sirara	7
+𒀏	siraran	1
+𒀐	unugi	2
+𒀑	efemen4	2
+𒀑	efemin4	2
+𒀒	niginv	1
+𒀓	ze4	1
+𒀓	zi4	4
+𒀔	erimv	1
+𒀔	gunuv	1
+𒀔	gunv	1
+𒀔	nuv	1
+𒀔	sirarav	1
+𒀔	unugv	1
+𒀔	unuv	1
+𒀔	urugalv	1
+𒀔	urukv	1
+𒀕	ab4	2
+𒀕	aba4	1
+𒀕	eri11	7
+𒀕	erim5	4
+𒀕	erin5	4
+𒀕	gun4	3
+𒀕	guna4	1
+𒀕	gunu4	2
+𒀕	iri11	3
+𒀕	irigal2	1
+𒀕	nu7	8
+𒀕	sirara5	3
+𒀕	unu	13
+𒀕	unug	5
+𒀕	urugal2	2
+𒀕	uruk	2
+𒀕𒈹𒍝	zabalav	1
+𒀖	ab2	4
+𒀖	ap2	2
+𒀖	le8	3
+𒀖	let	1
+𒀖	li8	5
+𒀖	lid	3
+𒀖	lit	1
+𒀖	liti	1
+𒀖	lix	2
+𒀖	lixi	1
+𒀖	rem2	1
+𒀖	reme2	1
+𒀖	rim2	5
+𒀖	rimu2	1
+𒀖𒆪	munuv	1
+𒀖𒆪	nagadv	1
+𒀖𒆪	udul	11
+𒀖𒆪	unu3	11
+𒀖𒆪	unud	1
+𒀖𒆪	utul	12
+𒀖𒇻	udul10	3
+𒀖𒇻	utul10	4
+𒀖𒊮	fagv	1
+𒀖𒊮	femv	1
+𒀖𒊮	girv	1
+𒀖𒊮	kirv	1
+𒀖𒊮	libifv	1
+𒀖𒊮	lipifv	1
+𒀖𒊮	ubv	1
+𒀗	lilis	1
+𒀗	liliz	1
+𒀘	fem5	3
+𒀘	kir6	10
+𒀘	qir6	3
+𒀙	fem4	4
+𒀙	meze	1
+𒀙	ub6	2
+𒀚	fagv	1
+𒀚	fem3	5
+𒀚	gir9	11
+𒀚	kir2	14
+𒀚	kiri9	2
+𒀚	libif	2
+𒀚	lipif	2
+𒀚	ub3	5
+𒀛	fagv	1
+𒀛	fem6	2
+𒀛	girv	1
+𒀛	kirv	1
+𒀛	libifv	1
+𒀛	ub5	3
+𒀛	uba5	1
+𒀜	ab3	3
+𒀜	aba3	2
+𒀜	ad	7
+𒀜	ada	2
+𒀜	ap3	1
+𒀜	at	3
+𒀜	ax	2
+𒀜𒂍	adkidv	1
+𒀜𒂍	akkilv	1
+𒀜𒆤	adkid	2
+𒀜𒆤	akkil2	3
+𒀜𒆪	akkilv	1
+𒀝	a5	11
+𒀝	ag	4
+𒀝	aj	3
+𒀝	ak	3
+𒀝	aka	4
+𒀝	akiv	1
+𒀝	aq	1
+𒀝	aqa	1
+𒀝	fa5	18
+𒀝	ke3	3
+𒀝	ki3	6
+𒀝	kid3	8
+𒀝	me6	6
+𒀝	na3	7
+𒀝	ra6	2
+𒀞	me3	9
+𒀠	al	7
+𒀠	ala3	2
+𒀠	il10	2
+𒀠	mah2	2
+𒀠	maha2	1
+𒀠𒊺	ilv	1
+𒀡	bal3	2
+𒀢	lidim	1
+𒀣	gifbar	1
+𒀣	gifmaf	1
+𒀣	jefmaf	1
+𒀤	hibira	1
+𒀥	dubal	6
+𒀦	bal4	1
+𒀦	dubal2	5
+𒀧	il6	5
+𒀨	fufbar	1
+𒀨	fufmaf	1
+𒀨	hibis2	1
+𒀨	hibiz2	1
+𒀩	al2	6
+𒀩	alag	1
+𒀩	alaj	1
+𒀩	alala	1
+𒀩	alam	1
+𒀩	alan	1
+𒀩	belili	1
+𒀩	bifeba2	2
+𒀩	bifebi2	2
+𒀩	kaffeba2	2
+𒀩	kaffebi2	2
+𒀪	,	1
+𒀪	,a	4
+𒀪	,e	1
+𒀪	,i	2
+𒀪	,u	4
+𒀪	a,	3
+𒀪	ah4	3
+𒀪	e,	3
+𒀪	eh2	3
+𒀪	i,	2
+𒀪	ih2	1
+𒀪	u,	4
+𒀪	uh5	2
+𒀪	umun4	10
+𒀫	amar	1
+𒀫	car2	1
+𒀫	cur	2
+𒀫	curu	1
+𒀫	mar2	3
+𒀫	mara2	1
+𒀫	marad	2
+𒀫	surv	1
+𒀫	zur	6
+𒀫𒁕	marad2	1
+𒀫𒌓	marduk	1
+𒀬	disgur	1
+𒀬	sifkur	2
+𒀬	siskur	2
+𒀬	sizkur	2
+𒀬𒀬	sifkur2	1
+𒀬𒀬	siskur2	1
+𒀬𒀬	sizkur2	1
+𒀭	a11	5
+𒀭	am6	3
+𒀭	an	3
+𒀭	ana2	2
+𒀭	anu	1
+𒀭	ca3	1
+𒀭	d	1
+𒀭	dalhamunv	1
+𒀭	der	1
+𒀭	dibur	1
+𒀭	digir	1
+𒀭	dijir	1
+𒀭	dimer	1
+𒀭	dimir	1
+𒀭	dimmer	1
+𒀭	diner	1
+𒀭	dingir	1
+𒀭	dingira	1
+𒀭	dinir	1
+𒀭	dir3	2
+𒀭	effu2	1
+𒀭	el3	2
+𒀭	fubul	1
+𒀭	il3	8
+𒀭	ila	2
+𒀭	ili	6
+𒀭	ilu	1
+𒀭	le4	4
+𒀭	sa8	15
+𒀭	usanv	1
+𒀭	za5	3
+𒀭𒀀𒇉	ita4	3
+𒀭𒀀𒇉	iti4	5
+𒀭𒀀𒇉	itu4	2
+𒀭𒀭	abv	1
+𒀭𒀭	nab3	2
+𒀭𒀭	namv	1
+𒀭𒀯	fuhubv	1
+𒀭𒀸𒀀𒀭	tilla4	3
+𒀭𒀸𒀭	barzil	1
+𒀭𒀸𒀭	tilla2	5
+𒀭𒀹𒀭	tilla5	2
+𒀭𒁈	kunigara	5
+𒀭𒁹𒀭	tilla3	4
+𒀭𒁺𒀭	affan	1
+𒀭𒄙	usanv	1
+𒀭𒄛	usanv	1
+𒀭𒄷𒈪𒅎	anzuv	1
+𒀭𒄷𒈪𒅎	gunv	1
+𒀭𒅎	kutrav	1
+𒀭𒅎	qutrav	1
+𒀭𒅎𒂂	anzu	3
+𒀭𒅎𒂂	anzud	2
+𒀭𒅎𒈪	anzu2	2
+𒀭𒅎𒈪	anzud2	1
+𒀭𒈨𒌍	ili7	2
+𒀭𒈲	kunigara2	4
+𒀭𒈹𒀊	zabalav	1
+𒀭𒈹𒀕	zabalav	1
+𒀭𒈾	anna	1
+𒀭𒈾	nagga	1
+𒀭𒈾	nanga5	2
+𒀭𒈾	niggi	2
+𒀭𒈾	niggin	1
+𒀭𒉀	nanibgal	2
+𒀭𒊨	cil3	2
+𒀭𒊨	cillu	1
+𒀭𒊩𒌆𒅁	ligidbav	1
+𒀭𒊺𒉀	nanibgal2	1
+𒀭𒋀𒆠	nanna2	1
+𒀭𒌅	kunigara3	3
+𒀭𒍠	uzugv	1
+𒀮	nab	3
+𒀮	nap	2
+𒀮	tillav	1
+𒀯	fuhub2	3
+𒀯	fun2	3
+𒀯	kunga3	1
+𒀯	kungi3	1
+𒀯	mul	4
+𒀯	mulu	2
+𒀯	munv	1
+𒀯	nap2	1
+𒀯	suhub2	4
+𒀰	dalhamun5	4
+𒀱	dalhamun4	5
+𒀲	anfe	3
+𒀲	anfed	1
+𒀲	anfi	1
+𒀲	anfu	3
+𒀲	fakan3	5
+𒀲	sumugan	2
+𒀲𒀭	fakan4	4
+𒀲𒀴	du25	3
+𒀲𒀴	dur3	10
+𒀲𒀴	duru3	6
+𒀲𒀴	fagginv	1
+𒀲𒀴	fakkan6	2
+𒀲𒅆𒂠	dusi2	1
+𒀲𒅆𒂠	dussa2	1
+𒀲𒅆𒂠	dusu2	1
+𒀲𒆳	sisiv	1
+𒀲𒆳𒊏	sisi	2
+𒀲𒉺	anfev	1
+𒀲𒉺	anfuv	1
+𒀲𒉺	fakanv	1
+𒀲𒉺	sumuganv	1
+𒀲𒊩	eme6	4
+𒀲𒍑	durv	1
+𒀳	abfin3	1
+𒀳	absin3	1
+𒀳	apin	1
+𒀳	apina	1
+𒀳	bin	1
+𒀳	engar	2
+𒀳	engara	1
+𒀳	eref4	2
+𒀳	erif4	3
+𒀳	pin	1
+𒀳	uf8	10
+𒀳	ur11	5
+𒀳	uru4	17
+𒀴	arad	3
+𒀴	arda	1
+𒀴	er3	8
+𒀴	erad	1
+𒀴	eri3	8
+𒀴	eru	5
+𒀴	erum	4
+𒀴	fubur2	1
+𒀴	ir3	11
+𒀴	irda	1
+𒀴	ki	8
+𒀴	nintah2	2
+𒀴	nintav	1
+𒀴	nita2	4
+𒀴	nitah2	2
+𒀴	subarrumv	1
+𒀴	suburv	1
+𒀴	urda	2
+𒀴	urdu	2
+𒀴	war3	2
+𒀴	wardu	1
+𒀴𒆪	galav	1
+𒀴𒊏	era	4
+𒀵	arad2	2
+𒀵	er11	3
+𒀵	ge24	4
+𒀵	geme3	1
+𒀵	geref3	1
+𒀵	girif3	2
+𒀵	ir11	4
+𒀵	jeref	2
+𒀵	kiraf	1
+𒀵	nitav	1
+𒀵	urda2	1
+𒀵	urdu2	1
+𒀶	arkab2	2
+𒀶𒅁	arkabv	1
+𒀸	1af	14
+𒀸	1afc	15
+𒀸	1iku	8
+𒀸	ac3	1
+𒀸	af	26
+𒀸	afa	4
+𒀸	afc	16
+𒀸	affa	3
+𒀸	ana3	1
+𒀸	as3	5
+𒀸	az3	1
+𒀸	dal3	2
+𒀸	def2	4
+𒀸	del	3
+𒀸	dele	2
+𒀸	deli	1
+𒀸	dif2	19
+𒀸	dil	3
+𒀸	dili	3
+𒀸	ef18	6
+𒀸	ef20	4
+𒀸	fup2	2
+𒀸	ge15	12
+𒀸	gef4	11
+𒀸	ikuc	1
+𒀸	in6	1
+𒀸	ina	2
+𒀸	liri2	7
+𒀸	liru2	7
+𒀸	lirum2	8
+𒀸	makaf2	1
+𒀸	makkaf2	1
+𒀸	ram2	1
+𒀸	rim5	2
+𒀸	ru3	12
+𒀸	rum	3
+𒀸	sagtag	2
+𒀸	sagtak	2
+𒀸	sajtak	3
+𒀸	salugub	2
+𒀸	santa	3
+𒀸	santag	3
+𒀸	santak	3
+𒀸	simed	1
+𒀸	tal3	4
+𒀸	tef	2
+𒀸	til4	7
+𒀸	xil	2
+𒀸	zuv	1
+𒀸𒀸	didli	1
+𒀸𒀸	man3	1
+𒀸𒀸	min5	3
+𒀸𒀸𒀸	ef6	18
+𒀸𒄱𒄄	afgi	2
+𒀸𒄱𒄄	aski	1
+𒀸𒋩	affur	1
+𒀹	12iku	2
+𒀹	1aft	6
+𒀹	1aftc	6
+𒀹	af11	16
+𒀹	aft	7
+𒀹	def5	1
+𒀹	del4	1
+𒀹	dele4	1
+𒀹	dil4	2
+𒀹	dili4	1
+𒀹	ef18	6
+𒀹	ge23	5
+𒀹	if8	4
+𒀹	sagtag3	1
+𒀹	sagtak3	1
+𒀹	sajtak3	2
+𒀹	santa3	2
+𒀹	santag3	2
+𒀹	santak3	2
+𒀹	ubu	3
+𒀹	upuv	1
+𒀹	uzaglal	1
+𒀻	gafmu	1
+𒀼	ef16	8
+𒀼	fufur	2
+𒀼𒀸	limmu4	3
+𒀼𒀸	limu4	2
+𒀼𒀼	af9	18
+𒀼𒀼𒀸	imin3	2
+𒀼𒀼𒀸	imina3	1
+𒀼𒀼𒀸	umun9	5
+𒀼𒀼𒋰	ussa3	1
+𒀼𒀼𒋰	ussu3	1
+𒀼𒋰	ia9	2
+𒀽	fufur2	1
+𒀽	kad8	1
+𒀾	ac2	2
+𒀾	af2	25
+𒀾	afa2	3
+𒀾	ao	1
+𒀾	as2	6
+𒀾	asa2	2
+𒀾	az2	2
+𒀾	baef	1
+𒀾	banef	1
+𒀾	daf3	2
+𒀾	deffu	1
+𒀾	taf3	1
+𒀾	ud2	5
+𒀾	udeffu	1
+𒀾	ut2	3
+𒀾	utu5	2
+𒀾𒃼	efgar	2
+𒀾𒌋	banlimmu	1
+𒀿	afgab	1
+𒀿	erib	2
+𒀿	figagu	1
+𒀿	fikangu	1
+𒀿	irib	2
+𒁀	ba	15
+𒁀	be4	4
+𒁀	bi6	4
+𒁀	libit	1
+𒁀	pa2	11
+𒁀	wa2	5
+𒁁	ba9	7
+𒁁	bad	6
+𒁁	bada	2
+𒁁	bara4	8
+𒁁	bat	4
+𒁁	bata	1
+𒁁	bax	1
+𒁁	be	7
+𒁁	bi4	6
+𒁁	bid2	2
+𒁁	bit2	2
+𒁁	cic	1
+𒁁	dihi	3
+𒁁	dim7	8
+𒁁	edim	2
+𒁁	ef7	17
+𒁁	idin	2
+𒁁	mat2	2
+𒁁	me4	8
+𒁁	med	1
+𒁁	met	1
+𒁁	mex	1
+𒁁	mit	1
+𒁁	miti	1
+𒁁	mitu	1
+𒁁	mix	1
+𒁁	mud2	8
+𒁁	mut2	1
+𒁁	pad2	5
+𒁁	pat2	1
+𒁁	pav	1
+𒁁	pax2	1
+𒁁	pe3	3
+𒁁	pet2	1
+𒁁	pi3	5
+𒁁	pid2	1
+𒁁	pit2	1
+𒁁	qit3	1
+𒁁	sugin	1
+𒁁	sungin	1
+𒁁	ti5	4
+𒁁	tile	1
+𒁁	ulal	1
+𒁁	xil2	1
+𒁁	zar5	3
+𒁁	zara5	3
+𒁁	zaz	1
+𒁁	zis	1
+𒁁	ziz	6
+𒁁	zu4	6
+𒁁	zuru9	2
+𒁁𒀸	zar6	2
+𒁁𒀸	zara6	2
+𒁁𒀸	zuru10	1
+𒁁𒁁	dabda2	1
+𒁁𒅆𒁁	buruv	1
+𒁁𒅆𒁁	burv	10
+𒁁𒅆𒁁	gurinv	1
+𒁁𒅆𒁁	gurun2	6
+𒁁𒅆𒁁	kurunv	1
+𒁁𒆜	sagmaf	1
+𒁁𒆜	sajmaf	1
+𒁁𒆜	zanbur	1
+𒁁𒇽	adv	1
+𒁁𒈪	adama	1
+𒁁𒈪	adamu	1
+𒁁𒈪	mudgi	1
+𒁁𒌓	lugud	4
+𒁂	bag3	3
+𒁂	bak3	2
+𒁃	allura	1
+𒁃	alurv	1
+𒁃	bahar2	5
+𒁃	lil7	3
+𒁃	lillu	1
+𒁃	muftaptin	1
+𒁃	nunurra	1
+𒁃	nunurru	1
+𒁄	bal	4
+𒁄	bala	1
+𒁄	balak	1
+𒁄	bul3	4
+𒁄	kulv	1
+𒁄	pal	1
+𒁄	pala4	1
+𒁄	pul3	1
+𒁅	minbulugv	1
+𒁆	balag	1
+𒁆	balaj	1
+𒁆	bulug5	1
+𒁆	buluj5	1
+𒁆	bulunv	1
+𒁆	bum2	1
+𒁆	gud10	2
+𒁆	gudu10	3
+𒁆	lumha	2
+𒁆	takav	1
+𒁆𒀀	hurinv	1
+𒁆𒈜	tegi	2
+𒁆𒈜	tigi	3
+𒁆𒈜	tigu	2
+𒁆𒌉	zabitum	1
+𒁇	ba15	2
+𒁇	bar	9
+𒁇	bara	11
+𒁇	bare	1
+𒁇	par2	5
+𒁇	para2	9
+𒁇	sutu	1
+𒁇	war	4
+𒁇𒀭	kunga2	2
+𒁇𒀭	kungi2	2
+𒁇𒂔	bahar4	3
+𒁇𒄷𒆕	nunmeli	1
+𒁈	bar2	8
+𒁈	bara2	10
+𒁈	barag	2
+𒁈	fa23	3
+𒁈	far6	14
+𒁈	fara	8
+𒁈	par6	1
+𒁈	para10	1
+𒁈	parag	1
+𒁈𒉽𒉽	titab2	2
+𒁉	be2	6
+𒁉	bi	9
+𒁉	biz	2
+𒁉	dugv	1
+𒁉	ebirv	1
+𒁉	efemen5	1
+𒁉	efemin5	1
+𒁉	epir2	3
+𒁉	fa21	5
+𒁉	fu13	6
+𒁉	gaf	1
+𒁉	huburv	1
+𒁉	ka8	7
+𒁉	kac2	2
+𒁉	kaf	6
+𒁉	kas2	6
+𒁉	pe2	4
+𒁉	pi2	6
+𒁉	sa18	5
+𒁉	siris4	2
+𒁉	su15	6
+𒁉𒀀𒋤	kafbir	3
+𒁉𒀀𒋤	kafbir8	2
+𒁉𒀀𒋤	ulufinv	1
+𒁉𒀾	kafulufinv	1
+𒁉𒀾𒀀𒀭	kafulufin	4
+𒁉𒀾𒀭	kafulufin3	2
+𒁉𒀾𒀭𒈾	kafulufin2	3
+𒁉𒁯	lungav	1
+𒁉𒁷	kurun	6
+𒁉𒈜	faqa	2
+𒁉𒈜	faqu	3
+𒁉𒈜	faqum	1
+𒁉𒈜	kufum	5
+𒁉𒈪	kurun5	3
+𒁉𒈪	siris5	1
+𒁉𒌑𒊓	dida	3
+𒁉𒌑𒊓	kafdida	2
+𒁉𒌑𒊓	kafpihu	3
+𒁉𒌑𒊓	kafpihu4	1
+𒁉𒍑𒊓	kafdida2	1
+𒁉𒍑𒊓	kafpihu3	2
+𒁋	bappir3	1
+𒁋	bappira3	1
+𒁋	lungav	1
+𒁌	fembi3	1
+𒁌	fimbi3	1
+𒁍	bu	17
+𒁍	bur12	13
+𒁍	dim13	2
+𒁍	dul10	2
+𒁍	dur7	6
+𒁍	fafki	1
+𒁍	fafku	1
+𒁍	fer2	7
+𒁍	fir2	9
+𒁍	fud2	4
+𒁍	gazibu	1
+𒁍	gazimbi	1
+𒁍	gazinbi	1
+𒁍	gazinbu	1
+𒁍	gi27	1
+𒁍	gid2	5
+𒁍	gida2	2
+𒁍	gidi3	2
+𒁍	gidim3	3
+𒁍	gim7	2
+𒁍	git2	1
+𒁍	gix2	1
+𒁍	guz2	2
+𒁍	ildumv	1
+𒁍	kid10	1
+𒁍	kim3	5
+𒁍	kit10	1
+𒁍	madal	1
+𒁍	madla	1
+𒁍	madlu	1
+𒁍	malla	1
+𒁍	mudla	1
+𒁍	mudlu	1
+𒁍	mudra3	4
+𒁍	mudru3	4
+𒁍	mudul	1
+𒁍	mulla	1
+𒁍	mullu	1
+𒁍	nun3	2
+𒁍	pi8	1
+𒁍	pu	6
+𒁍	qid2	2
+𒁍	qit2	2
+𒁍	ra5	3
+𒁍	ser2	2
+𒁍	sir2	4
+𒁍	siv	1
+𒁍	su13	8
+𒁍	sud4	3
+𒁍	suf3	2
+𒁍	sugv	1
+𒁍	surv	1
+𒁍	tur8	1
+𒁎	sirsir	1
+𒁏	gutir	1
+𒁏	kide	1
+𒁐	unu12	2
+𒁑	bu9	9
+𒁑	bulug	5
+𒁑	buluj	3
+𒁑	magar	1
+𒁑	magara	1
+𒁑	mangara	1
+𒁑	muf6	5
+𒁑	nagarv	1
+𒁑	nijinv	1
+𒁑𒉄	minbulugv	1
+𒁒	fembulug	5
+𒁒	fimbulug	5
+𒁒	mebulug2	2
+𒁒	menbulug2	2
+𒁒	minbulug2	2
+𒁓	bur	22
+𒁓	buru	13
+𒁓	limv	1
+𒁓	pur	2
+𒁓	puru	1
+𒁔	bal2	3
+𒁔	bu8	10
+𒁔	bul2	5
+𒁔	bulug2	4
+𒁔	bur2	21
+𒁔	buru2	12
+𒁔	du9	15
+𒁔	dun5	3
+𒁔	fum5	1
+𒁔	pul2	2
+𒁔	su16	5
+𒁔	sun5	4
+𒁔	ufu	3
+𒁔	ufum	2
+𒁔𒁔	bubbur	1
+𒁕	av	1
+𒁕	da	14
+𒁕	div	1
+𒁕	du20	5
+𒁕	idi3	1
+𒁕	le10	1
+𒁕	li10	3
+𒁕	qab3	1
+𒁕	ta2	8
+𒁕	xa	4
+𒁕𒍑	gabrav	1
+𒁕𒍑	ragabv	1
+𒁖	bar3	7
+𒁖	bara3	9
+𒁖	barag2	1
+𒁖	da8	7
+𒁖	dag	6
+𒁖	dak	2
+𒁖	daq	3
+𒁖	ku12	6
+𒁖	lu10	2
+𒁖	par3	4
+𒁖	para3	8
+𒁖	tag2	2
+𒁖	tak2	3
+𒁖	taq2	2
+𒁖	xak	1
+𒁖𒆨	fihumv	1
+𒁗	massa2	1
+𒁘	garim2	2
+𒁘	jarim2	1
+𒁙	faran	2
+𒁚	hara4	3
+𒁚	haru4	1
+𒁚	harv	1
+𒁜	akan	3
+𒁜	akani	1
+𒁜	harav	1
+𒁜	kisim7	2
+𒁜	massa	2
+𒁜	subv	1
+𒁜	ubur	4
+𒁝	kef7	5
+𒁝	kifi7	12
+𒁞	kef8	4
+𒁞	kifi8	11
+𒁞	kirim	1
+𒁞	kisim4	5
+𒁞	kisiv	1
+𒁟	udul5	8
+𒁟	utul5	9
+𒁠	hulum3	2
+𒁠	hunin	1
+𒁡	ubur3	2
+𒁢	ubur4	1
+𒁣	gabar2	1
+𒁣	kabar2	1
+𒁣	pav	1
+𒁤	lahta6	2
+𒁤	lahtan6	1
+𒁥	kisimv	1
+𒁥	ubur2	3
+𒁦	amaf	1
+𒁦	amafa	1
+𒁦	harav	1
+𒁦	kisim3	6
+𒁦	ua4	1
+𒁦	udul3	9
+𒁦	utua2	1
+𒁦	utul3	10
+𒁦	utuwa2	1
+𒁧	hulum	4
+𒁨	furin4	2
+𒁨	furun4	3
+𒁨	ge28	2
+𒁩	rapiku	1
+𒁩	rapiqu	2
+𒁪	kisim2	7
+𒁫	zibin	2
+𒁬	faran2	1
+𒁬	farin	1
+𒁬	furin5	1
+𒁬	furun5	2
+𒁬	hara5	2
+𒁬	harub	2
+𒁬	kef9	3
+𒁬	kifi9	10
+𒁬	kisim	8
+𒁬	zibin2	1
+𒁭	udul6	7
+𒁭	utua	2
+𒁭	utul6	8
+𒁭	utuwa	2
+𒁮	da4	11
+𒁮	dam	4
+𒁮	dama	1
+𒁮	dum3	3
+𒁮	lam3	5
+𒁮	ta4	6
+𒁮	tam2	5
+𒁮	tum10	5
+𒁮	xa4	1
+𒁮	xam	2
+𒁯	daf4	1
+𒁯	dar	5
+𒁯	dav	1
+𒁯	dir2	3
+𒁯	gun3	4
+𒁯	gunu3	3
+𒁯	guv	1
+𒁯	tar2	3
+𒁯	tir3	4
+𒁯	xar2	2
+𒁯	xir4	2
+𒁰	dar3	3
+𒁰	dara3	4
+𒁰	durah	2
+𒁰	tar3	2
+𒁰	tara3	1
+𒁰	tarah	2
+𒁰	xar3	1
+𒁱	dar4	2
+𒁱	dara4	3
+𒁱	durahv	1
+𒁱	gana6	2
+𒁱	ganam6	2
+𒁱	inna	1
+𒁱	lahar2	2
+𒁱	lahrum2	1
+𒁱	mudru4	3
+𒁱	nina2	3
+𒁱	ninnav	1
+𒁱	tarahv	1
+𒁱	u10	22
+𒁱	ua2	2
+𒁲	de	9
+𒁲	di	11
+𒁲	duv	1
+𒁲	fa18	6
+𒁲	ful3	1
+𒁲	oa2	1
+𒁲	sa2	21
+𒁲	sal2	3
+𒁲	salagud	1
+𒁲	salgud	1
+𒁲	salim	1
+𒁲	se8	8
+𒁲	si8	15
+𒁲	silim	2
+𒁲	silima	2
+𒁲	siliv	1
+𒁲	sim3	4
+𒁲	sisav	1
+𒁲	te10	2
+𒁲	ti4	5
+𒁲	xe	6
+𒁲	xi	5
+𒁲𒁲	sadu	1
+𒁳	dab	7
+𒁳	daba	3
+𒁳	dabe	1
+𒁳	dap	2
+𒁳	deb	2
+𒁳	dib	4
+𒁳	dibi	1
+𒁳	dip	1
+𒁳	div	1
+𒁳	dubba	1
+𒁳	dul8	4
+𒁳	nu12	3
+𒁳	teb	1
+𒁳	tep	1
+𒁳	tib	2
+𒁳	tip	1
+𒁳	xab3	2
+𒁳	xap3	1
+𒁳	xeb	1
+𒁳	xep	1
+𒁳	xib	1
+𒁳	xip	1
+𒁴	di11	3
+𒁴	dim	14
+𒁴	dum4	2
+𒁴	mun3	5
+𒁴	tam3	4
+𒁴	tem	2
+𒁴	ti3	6
+𒁴	tim	3
+𒁴	tum8	7
+𒁴	xem	2
+𒁴	xim	2
+𒁵	gakkul2	2
+𒁵	kakkul2	2
+𒁵	mun	7
+𒁵	munu	7
+𒁶	dem2	1
+𒁶	dim2	13
+𒁶	dima2	1
+𒁶	div	1
+𒁶	fidi	1
+𒁶	fidim	1
+𒁶	filamv	1
+𒁶	fitalamv	1
+𒁶	fitim	2
+𒁶	fitlam	1
+𒁶	ge18	9
+𒁶	gem	2
+𒁶	gen7	1
+𒁶	gi18	3
+𒁶	gim	8
+𒁶	gimi	1
+𒁶	gin7	3
+𒁶	ke5	1
+𒁶	ki5	4
+𒁶	kim	7
+𒁶	kin8	2
+𒁶	mufda	1
+𒁶	mufdam	1
+𒁶	mufdama	2
+𒁶	qim	1
+𒁶	tam6	1
+𒁶	xem2	1
+𒁶	xim2	1
+𒁷	dan5	3
+𒁷	den	1
+𒁷	di2	10
+𒁷	din	2
+𒁷	dini	1
+𒁷	gurun8	2
+𒁷	idinv	1
+𒁷	kurun2	5
+𒁷	ten2	2
+𒁷	ti2	7
+𒁷	tilv	1
+𒁷	tim3	1
+𒁷	tin	2
+𒁷	xin	1
+𒁷𒊺𒉪	babilav	1
+𒁷𒊺𒉪	dintir	1
+𒁷𒊺𒉪	gamun	2
+𒁸	sagkurun	1
+𒁹	1barig	4
+𒁹	1bariga	4
+𒁹	1barigac	4
+𒁹	1barigc	4
+𒁹	1dif	17
+𒁹	1difc	18
+𒁹	af10	17
+𒁹	ana	3
+𒁹	anv	1
+𒁹	barigc	5
+𒁹	daf2	3
+𒁹	def	5
+𒁹	dif	20
+𒁹	difa	2
+𒁹	difc	19
+𒁹	duf2	1
+𒁹	ef4	20
+𒁹	fantag	1
+𒁹	fantak	1
+𒁹	gala10	3
+𒁹	ge3	24
+𒁹	gef2	13
+𒁹	gefta	1
+𒁹	gi3	15
+𒁹	gif2	3
+𒁹	if4	8
+𒁹	il4	7
+𒁹	ili6	3
+𒁹	jef2	2
+𒁹	jif2	2
+𒁹	m	1
+𒁹	makaf	2
+𒁹	makkaf	2
+𒁹	muf7	4
+𒁹	nigida	1
+𒁹	sajtak4	1
+𒁹	salubug2	1
+𒁹	salugub2	1
+𒁹	sandak4	1
+𒁹	santa4	1
+𒁹	santag4	1
+𒁹	santak4	1
+𒁹	taf2	2
+𒁹	tal4	3
+𒁹	tif	2
+𒁹	til5	6
+𒁹	tiz	2
+𒁹	uf9	9
+𒁹	xif	1
+𒁹𒁯	afdarv	1
+𒁹𒁯	uvdifgun3	1
+𒁹𒁹𒁹	ef5	19
+𒁹𒁹𒁹	efa5	2
+𒁹𒁹𒁹𒌋𒌋	effaba	1
+𒁹𒁹𒁹𒌋𒌋	effana	1
+𒁹𒁹𒁹𒌋𒌋	iffebu	2
+𒁹𒁹𒁹𒌍	iffebuv	1
+𒁺	ar6	2
+𒁺	ara6	3
+𒁺	aragub	1
+𒁺	de6	4
+𒁺	di6	6
+𒁺	du	23
+𒁺	dulv	1
+𒁺	er10	4
+𒁺	fa4	19
+𒁺	fe13	17
+𒁺	ge13	14
+𒁺	gen	4
+𒁺	gim6	3
+𒁺	gin	9
+𒁺	ginav	1
+𒁺	gir7	13
+𒁺	gub	5
+𒁺	guba	1
+𒁺	gubu	2
+𒁺	gup	3
+𒁺	im6	1
+𒁺	ir10	5
+𒁺	jen	1
+𒁺	jim6	1
+𒁺	jin	1
+𒁺	kaf5	2
+𒁺	kim6	2
+𒁺	kin7	3
+𒁺	kub	2
+𒁺	kup	3
+𒁺	kurv	1
+𒁺	kuv	1
+𒁺	lah6	3
+𒁺	men3	4
+𒁺	miv	1
+𒁺	nav	1
+𒁺	qub	1
+𒁺	qup	2
+𒁺	ra2	6
+𒁺	re6	5
+𒁺	ri6	6
+𒁺	tu3	24
+𒁺	tum2	11
+𒁺	tuma2	1
+𒁺	tumu2	3
+𒁺	ur8	8
+𒁺	xu3	3
+𒁺𒁺	erv	1
+𒁺𒁺	fuv	2
+𒁺𒁺	gidv	1
+𒁺𒁺	lah5	4
+𒁺𒁺	laha5	1
+𒁺𒁺	lalah2	2
+𒁺𒁺	rahv	1
+𒁺𒁺𒁺𒁺	fuv	2
+𒁺𒁺𒁺𒁺	lahv	1
+𒁺𒁺𒁺𒁺	lalahv	1
+𒁺𒁺𒁺𒁺	rahv	1
+𒁺𒁺𒁺𒁺	rev	1
+𒁺𒁺𒁺𒁺	subv	1
+𒁺𒁺𒁺𒁺	sugv	1
+𒁺𒁺𒁺𒁺	suv	1
+𒁺𒄸	rig12	2
+𒁺𒄸	rige12	1
+𒁻	la4	7
+𒁻	lah4	5
+𒁻	laha4	2
+𒁻	lalah	3
+𒁻	re7	4
+𒁻	ri7	5
+𒁻	su8	13
+𒁻	sub2	7
+𒁻	sug2	8
+𒁻	sup2	1
+𒁻𒁻	fuv	2
+𒁻𒁻	lahv	1
+𒁻𒁻	rahv	1
+𒁻𒁻	rev	1
+𒁻𒁻	subv	1
+𒁻𒁻	sugv	1
+𒁻𒁻	suv	1
+𒁼	fuhuf	1
+𒁼	gim5	4
+𒁼	gir6	14
+𒁼	giri6	9
+𒁼	ifdu	1
+𒁼	ifdumv	1
+𒁼	im5	2
+𒁼	kas5	3
+𒁼	kim5	3
+𒁼	suh6	4
+𒁼	suhuf	3
+𒁼𒁼	gigri	2
+𒁽	alik	1
+𒁽	gim4	5
+𒁽	gir5	15
+𒁽	giri5	10
+𒁽	girim2	2
+𒁽	im2	4
+𒁽	ka7	8
+𒁽	kaf4	3
+𒁽	kaku	1
+𒁽	kamaf	1
+𒁽	kas4	4
+𒁽	kim4	4
+𒁽	lah7	2
+𒁽	lasimu	1
+𒁽	rav	1
+𒁽	rim4	3
+𒁽𒀀	gan3	2
+𒁽𒀀	gana3	5
+𒁽𒁽	fuv	2
+𒁽𒁽	gigri2	1
+𒁽𒁽	lah7	2
+𒁽𒁽	rahv	1
+𒁽𒁽	rev	1
+𒁽𒁽	subv	1
+𒁽𒁽	sugv	1
+𒁽𒁽	suv	1
+𒁾	dab4	4
+𒁾	deh	3
+𒁾	dehi	4
+𒁾	dih	3
+𒁾	dub	4
+𒁾	duba	2
+𒁾	dubba	1
+𒁾	dubu	2
+𒁾	dup	2
+𒁾	fen4	3
+𒁾	kifib3	1
+𒁾	le,um	1
+𒁾	mebulug3	1
+𒁾	menbulug3	1
+𒁾	mes2	2
+𒁾	samag	7
+𒁾	simig	1
+𒁾	sumug	6
+𒁾	tehe	2
+𒁾	tehi	4
+𒁾	tub	2
+𒁾	tup	2
+𒁾	urud2	1
+𒁾	urudu2	1
+𒁾	xub	2
+𒁾	xup	1
+𒁾	zamug	1
+𒁾𒉄	dibira	1
+𒁾𒉄	tabira	1
+𒁾𒉄	tebiru	1
+𒁾𒉄	tibira	2
+𒁿	gaz3	1
+𒂀	dim5	10
+𒂀	dub2	3
+𒂀	duba2	1
+𒂀	dubu2	1
+𒂀	dup2	1
+𒂀	sagkurini	1
+𒂀	tig3	2
+𒂀	tu16	11
+𒂀	tub2	1
+𒂀	tunv	1
+𒂀	tup2	1
+𒂀	xub2	1
+𒂁	curcub	2
+𒂁	dug	5
+𒂁	duk	2
+𒂁	duka	1
+𒂁	duq	1
+𒂁	ebir	4
+𒂁	epig2	2
+𒂁	epir	4
+𒂁	fikin2	2
+𒂁	gurin	2
+𒂁	gurun7	3
+𒂁	kurin	1
+𒂁	kurum10	1
+𒂁	kurun3	4
+𒂁	lix2	1
+𒂁	lud	1
+𒂁	lum3	2
+𒂁	lumu3	1
+𒂁	lut	1
+𒂁	lutu	1
+𒂁	lux	1
+𒂁	luxu	1
+𒂁	si14	11
+𒂁	tug3	4
+𒂁	tuk3	4
+𒂁	tuq3	1
+𒂁	ulud	1
+𒂁	urcub	1
+𒂁	urrub	2
+𒂁	ursub	2
+𒂁	urzub	1
+𒂁	zurzub	2
+𒂁𒁓	baharv	1
+𒂁𒂁	lumv	1
+𒂁𒋡𒁓𒈾	bahar5	2
+𒂂	dugud	2
+𒂂	duguda	1
+𒂂	duguv	1
+𒂂	dukudv	1
+𒂂	gi25	2
+𒂂	ji25	1
+𒂂	kaptu	1
+𒂂	qaptu	1
+𒂃	duh	1
+𒂄	du24	4
+𒂄	dun	6
+𒂄	duna	1
+𒂄	dur9	4
+𒂄	duru9	2
+𒂄	fah2	2
+𒂄	fahan3	1
+𒂄	ful	2
+𒂄	sah3	5
+𒂄	su17	4
+𒂄	sul	5
+𒂄	tun4	2
+𒂄	zu7	3
+𒂄𒉈𒌉	zahdav	1
+𒂄𒌉	zahdav	1
+𒂅	du5	19
+𒂅	dug5	2
+𒂅	dulv	1
+𒂅	dun3	5
+𒂅	su18	3
+𒂅	sug5	6
+𒂅	tu18	9
+𒂅	tug8	1
+𒂅	tun3	3
+𒂅	tuna3	1
+𒂅	xu	5
+𒂆	aga3	1
+𒂆	aja3	1
+𒂆	ge11	16
+𒂆	gi11	7
+𒂆	gig4	1
+𒂆	gij4	1
+𒂆	gim2	7
+𒂆	gin2	8
+𒂆	gina2	3
+𒂆	puf4	1
+𒂆𒍑	agaus2	1
+𒂆𒍑	ukuuf	1
+𒂇	aga	3
+𒂇	agu	1
+𒂇	ir17	2
+𒂇	mer	5
+𒂇	mere	1
+𒂇	migir	2
+𒂇	mir	4
+𒂇	miri	2
+𒂇	nigir	3
+𒂇	nijir	2
+𒂇	nimgir	2
+𒂇	nimirv	1
+𒂇	ten3	1
+𒂇	tin3	1
+𒂇	uku	5
+𒂇𒍑	ukuf	2
+𒂇𒍝	nirv	1
+𒂈	dul4	8
+𒂈	dun4	4
+𒂈	fudul4	3
+𒂈	fudun4	2
+𒂈	futul4	4
+𒂈	futun4	2
+𒂈	migir2	1
+𒂈	nigir2	2
+𒂈	nijir2	1
+𒂈	nimgir2	1
+𒂈	tul6	3
+𒂉	dur2	11
+𒂉	duru2	7
+𒂉	durum2	2
+𒂉	durun	3
+𒂉	duruna	5
+𒂉	tur7	2
+𒂉	xur2	4
+𒂊	e	13
+𒂊	eg2	2
+𒂊	eki	1
+𒂊	furuv	1
+𒂊	i15	3
+𒂊	ig2	2
+𒂊	yi3	1
+𒂊𒋤𒄽	furuv	1
+𒂊𒋤𒄽	kuru	8
+𒂊𒌈	furuv	1
+𒂊𒌈	gur21	3
+𒂊𒌈	guru21	2
+𒂊𒌈	kur14	3
+𒂊𒌈	kuru14	1
+𒂊𒌈	kurul14	2
+𒂊𒌈𒃡	guruv	1
+𒂊𒌈𒃡	kurulv	1
+𒂋	pav	1
+𒂌	hilibu	1
+𒂍	,a3	3
+𒂍	a,3	1
+𒂍	a14	2
+𒂍	bed	2
+𒂍	bet	2
+𒂍	betu	1
+𒂍	bid	3
+𒂍	bit	3
+𒂍	biti	1
+𒂍	bitu	1
+𒂍	bix	1
+𒂍	e,3	1
+𒂍	e2	12
+𒂍	iski	1
+𒂍	pet	2
+𒂍	pid	2
+𒂍	pit	2
+𒂍	pix	1
+𒂍𒀀	e,i	1
+𒂍𒀀	e,u	1
+𒂍𒀀	eduruv	1
+𒂍𒀭𒊺𒉀	ingara	1
+𒂍𒄑𒌆𒉿𒀭𒊺𒉀	ingara	1
+𒂍𒆠𒋧𒂵	eurre	1
+𒂍𒆠𒋧𒂵	la	10
+𒂍𒆳𒁁	arala	1
+𒂍𒆳𒁁	arali	2
+𒂍𒈂𒀀	ennu	1
+𒂍𒈪	itimav	1
+𒂍𒉣	agrun	1
+𒂍𒉣	agrunav	1
+𒂍𒉣	agruv	1
+𒂍𒉣	e2gar6	1
+𒂍𒊩	amav	1
+𒂍𒊩	amev	1
+𒂍𒊺	esagv	1
+𒂍𒋞	egar	2
+𒂍𒋞	igar	1
+𒂍𒋞	ingar	1
+𒂍𒍑𒁍𒁕	aflug	1
+𒂍𒍑𒁍𒁕	arah4	2
+𒂍𒍑𒁍𒁕	araha	1
+𒂎	edakuav	1
+𒂏	egarav	1
+𒂏	ejarav	1
+𒂏	jalgav	1
+𒂐	gagigv	1
+𒂐	itimav	1
+𒂑	amav	1
+𒂑	arhufv	1
+𒂑	emev	1
+𒂑	ufv	1
+𒂑	urv	1
+𒂒	arahv	1
+𒂒	esagv	1
+𒂒	usiv	1
+𒂓	sadv	1
+𒂓	ulav	1
+𒂔	bilv	1
+𒂔	bir4	7
+𒂔	dinv	1
+𒂔	eden	1
+𒂔	edena	1
+𒂔	edimv	1
+𒂔	edin	1
+𒂔	edina	1
+𒂔	eru5	1
+𒂔	erua2	1
+𒂔	girv	1
+𒂔	gurv	1
+𒂔	idenv	1
+𒂔	la8	3
+𒂔	rabita	1
+𒂔	ri10	2
+𒂔	ribv	1
+𒂔	ru6	9
+𒂕	eger	6
+𒂕	egera	1
+𒂕	egir	6
+𒂕	ejer	1
+𒂕	ejera	1
+𒂕	ejir	3
+𒂕	lumhav	1
+𒂕	tum13	2
+𒂖	dam0	3
+𒂖	ef14	10
+𒂖	el	4
+𒂖	ele2	1
+𒂖	il5	6
+𒂖	ili5	4
+𒂖	ram0	2
+𒂖	sikil	1
+𒂗	adv	1
+𒂗	amv	1
+𒂗	en	9
+𒂗	ena	1
+𒂗	eni	1
+𒂗	enu	1
+𒂗	in4	3
+𒂗	ru12	3
+𒂗	uru16	5
+𒂗	urunv	1
+𒂗𒄀	engizv	1
+𒂗𒆠	tungal2	1
+𒂗𒆠	tunjal2	1
+𒂗𒆤	ellil	1
+𒂗𒆤	enlil2	1
+𒂗𒆤	illil	2
+𒂗𒆤	nibri	1
+𒂗𒆤	nibru	1
+𒂗𒆪𒀀	mudru2	5
+𒂗𒇷	ensiv	1
+𒂗𒈦𒆕	mafda4	1
+𒂗𒈨𒀜𒆬	fennu	1
+𒂗𒈨𒀭𒈹	ukurrim	1
+𒂗𒈨𒄀	engiz	3
+𒂗𒈨𒇬	murub3	5
+𒂗𒈨𒇷	ensi	4
+𒂗𒈨𒇷	feflam2	1
+𒂗𒈨𒈬	endib	1
+𒂗𒈨𒈬	endub	1
+𒂗𒈨𒍣𒀭𒈾	endib	1
+𒂗𒉡𒉭𒍣𒀭𒌓	nunuzziv	1
+𒂗𒉭𒁶	ennigi2	1
+𒂗𒉭𒍣𒀭𒋀𒆠	zirru	2
+𒂗𒉭𒍣𒀭𒌓	nunuzzi	2
+𒂗𒉭𒍣𒀭𒌓	nuzzi	1
+𒂗𒉽𒅊𒉣𒈨𒂬	enkum	1
+𒂗𒊩𒈨𒉭𒍣𒀭𒋀𒆠	zirruv	1
+𒂗𒋀	suruen	1
+𒂗𒋾	ebeh	1
+𒂗𒋾	ebih	2
+𒂗𒍪	sin3	2
+𒂗𒍪	suen	1
+𒂗𒍪	suena	1
+𒂗𒍪	tungal	2
+𒂗𒍪	zuen	1
+𒂗𒍪	zuena	1
+𒂙	bar8	2
+𒂙	bur14	11
+𒂙	buru14	4
+𒂙	ebur	1
+𒂙	eburuv	1
+𒂙	efgiri2	1
+𒂙	efkiri2	1
+𒂙	enkar	1
+𒂙	enkara	1
+𒂙	fibir2	1
+𒂙	geffir	1
+𒂙	giffir	1
+𒂙	jeffir	1
+𒂙	jiffir	1
+𒂙	ru13	2
+𒂙	sibir2	1
+𒂙	sullim	1
+𒂚	enme	1
+𒂚	ensi3	2
+𒂚𒄀	engiz2	2
+𒂛	adamen5	2
+𒂛	adamin5	2
+𒂛	dalhamun2	7
+𒂛	merimer	5
+𒂛	merimeri	5
+𒂛	mermer	5
+𒂛	mermeri	5
+𒂛	nigir3	1
+𒂛	nimgigri	2
+𒂛	nimgirgirri	2
+𒂛	urbigu2	2
+𒂛	urbingu2	2
+𒂛𒅐	dalhamun3	6
+𒂛𒅐	nimgigri2	1
+𒂛𒅐	nimgirgirri2	1
+𒂜	adaminv	1
+𒂝	merimer2	4
+𒂝	merimeri2	4
+𒂝	mermer2	4
+𒂝	mermeri2	4
+𒂞	eren	3
+𒂞	erena	2
+𒂞	erin	8
+𒂞	erina	3
+𒂞	fe22	9
+𒂞	fef4	2
+𒂞	suv	1
+𒂞𒋗𒈨	furmenv	1
+𒂟	bir3	8
+𒂟	cab	1
+𒂟	cabu	1
+𒂟	cap	1
+𒂟	capa	1
+𒂟	erem	1
+𒂟	eren2	2
+𒂟	erena2	1
+𒂟	erim	8
+𒂟	erin2	7
+𒂟	erina2	2
+𒂟	hif3	2
+𒂟	lah2	7
+𒂟	lih2	3
+𒂟	nura	1
+𒂟	nuri	1
+𒂟	nuru	1
+𒂟	par5	2
+𒂟	pir2	3
+𒂟	rin2	5
+𒂟	rina2	1
+𒂟	sap2	2
+𒂟	surv	1
+𒂟	tam5	2
+𒂟	udav	1
+𒂟	zab	1
+𒂟	zalag2	1
+𒂟	zap	2
+𒂟𒈾	urume	1
+𒂠	ci9	1
+𒂠	ef2	22
+𒂠	efe2	6
+𒂠	ege	2
+𒂠	eger2	5
+𒂠	egi	3
+𒂠	egir2	5
+𒂠	fa16	8
+𒂠	fe3	24
+𒂠	fi4	5
+𒂠	fu3	14
+𒂠	ge7	20
+𒂠	ger15	1
+𒂠	gi7	11
+𒂠	gir15	5
+𒂠	hug	1
+𒂠	huj	1
+𒂠	hun	1
+𒂠	if9	3
+𒂠	izid	1
+𒂠	je7	2
+𒂠	jer15	1
+𒂠	ji7	2
+𒂠	jir15	1
+𒂠	nah2	1
+𒂠	samanv	1
+𒂠	ub2	6
+𒂠	uba2	2
+𒂠	up2	1
+𒂠𒄾	efemen3	3
+𒂠𒄾	efemin3	3
+𒂠𒅗	sura13	1
+𒂠𒅗	surra13	1
+𒂠𒅗	zir2	3
+𒂠𒈤	ebih2	1
+𒂠𒉽𒉽	fe3munu4	1
+𒂠𒊺	dabin	1
+𒂠𒋤𒉣𒂠𒌅	faman	2
+𒂠𒋤𒉣𒂠𒌅	famanur	1
+𒂠𒋤𒉣𒂠𒌅	saman	4
+𒂠𒋤𒉣𒂠𒌅	samanurv	1
+𒂠𒋤𒉣𒂠𒌅	samun	1
+𒂠𒌓	zi3kum4	2
+𒂠𒌓	zikumv	1
+𒂡	asilalv	1
+𒂡	asilav	1
+𒂡	asilv	1
+𒂡	badv	1
+𒂡	esen	1
+𒂡	esin	1
+𒂡	ezem	1
+𒂡	ezema	1
+𒂡	ezen	1
+𒂡	ezena	1
+𒂡	ezin	2
+𒂡	fer3	6
+𒂡	fir3	8
+𒂡	izen	1
+𒂡	izim	1
+𒂡	izin	1
+𒂡	izun	1
+𒂡	ser3	1
+𒂡	sidra	1
+𒂡	silv	1
+𒂡	sir3	3
+𒂡	sirda	1
+𒂡	sirim2	1
+𒂢	asil3	5
+𒂢	asila3	5
+𒂢	asilal3	5
+𒂢	asillal3	1
+𒂢	murgifur	1
+𒂢	numgifur	1
+𒂢	sil6	6
+𒂢	silal	2
+𒂣	asil5	3
+𒂣	asila5	3
+𒂣	asilal5	3
+𒂣	sil7	5
+𒂤	asil4	4
+𒂤	asila4	4
+𒂤	asilal4	4
+𒂤	sil9	3
+𒂥	uv	10
+𒂦	anv	1
+𒂦	ba8	8
+𒂦	bad3	4
+𒂦	bada3	1
+𒂦	bat3	2
+𒂦	dur8	5
+𒂦	durum	3
+𒂦	u9	23
+𒂦	ubv	1
+𒂦	ug5	5
+𒂦	uga5	2
+𒂦	uj5	1
+𒂦	uk5	1
+𒂦	un3	3
+𒂦	uq5	1
+𒂦𒀭	duru	8
+𒂧	dugin	2
+𒂧	dugina	2
+𒂨	dugin2	1
+𒂨	dugina2	1
+𒂨	mir5	2
+𒂩	akfakv	1
+𒂩	udnimv	1
+𒂫	gumle	1
+𒂫	kisig2	1
+𒂫	udinim	1
+𒂫	udnim	2
+𒂬	asilav	1
+𒂬	kum3	3
+𒂬	sil5	7
+𒂬	sud5	2
+𒂬	ubar	1
+𒂬	ubara	1
+𒂬	ul5	6
+𒂬	umbara	1
+𒂬	un4	2
+𒂬	usigi	1
+𒂭	gugu2	1
+𒂮	kifag	1
+𒂮	kisig	2
+𒂮	kisiga	1
+𒂮	silalv	1
+𒂮	udnimv	1
+𒂯	gubalag	1
+𒂯	gubalaga	1
+𒂯	gublaga	1
+𒂯	laban	1
+𒂰	asil	6
+𒂰	asila	7
+𒂰	asilal	7
+𒂰	silv	1
+𒂱	libin	1
+𒂲	lubun	1
+𒂳	usil	1
+𒂴	asil6	2
+𒂴	asila6	2
+𒂴	asilal6	2
+𒂴	sil10	2
+𒂴	sillal	1
+𒂵	ebir4	2
+𒂵	epir4	1
+𒂵	fizbu	1
+𒂵	ga	13
+𒂵	gar9	8
+𒂵	gara9	4
+𒂵	ge20	7
+𒂵	gu11	6
+𒂵	gur11	12
+𒂵	ha7	3
+𒂵	ka3	12
+𒂵	kur15	2
+𒂵	qa2	4
+𒂵𒀀	gar11	6
+𒂵𒀀	gara11	2
+𒂵𒁹	gar12	5
+𒂵𒂵	garv	1
+𒂵𒆑	pefv	1
+𒂵𒆜	gaef	2
+𒂵𒆜	gaif	2
+𒂵𒆜	garaf3	4
+𒂵𒆜	garav	1
+𒂵𒆸	kisim6	3
+𒂵𒉌	gar10	7
+𒂵𒉌	gara10	3
+𒂶	gar2	15
+𒂶	gara2	9
+𒂷	alba	2
+𒂷	ba4	12
+𒂷	bisag	4
+𒂷	bisaj	3
+𒂷	bisan	4
+𒂷	efda3	2
+𒂷	fa13	10
+𒂷	ga2	12
+𒂷	ge26	3
+𒂷	ilba	2
+𒂷	ja2	4
+𒂷	je26	1
+𒂷	ma3	8
+𒂷	mal	5
+𒂷	mala	1
+𒂷	pisag	4
+𒂷	pisaj	3
+𒂷	pisan	4
+𒂷𒄑	efda	4
+𒂷𒄑	fita2	5
+𒂷𒄑	gifha	1
+𒂷𒄑	ha8	2
+𒂷𒄑	liddav	1
+𒂷𒄑	rig3	9
+𒂷𒄑	udub2	2
+𒂷𒄑	udug2	1
+𒂷𒄑	utug2	2
+𒂸	edakua	3
+𒂺	alimv	1
+𒂺	pi7	2
+𒂺	piru	1
+𒂻	gakiccu	1
+𒂼	ama	7
+𒂼	ame	3
+𒂼	ami	2
+𒂼	ammav	1
+𒂼	arhuf4	5
+𒂼	dagal	1
+𒂼	dagala	1
+𒂼	dajal	2
+𒂼	damal	1
+𒂼	eme4	6
+𒂼	faganv	1
+𒂼	fakkan7	1
+𒂼	hegal	1
+𒂼	imi2	1
+𒂼	mav	1
+𒂼𒀀𒌅	amedu	1
+𒂼𒀀𒌅	eme4e4du2	1
+𒂼𒀀𒌅	emedu2	2
+𒂼𒀭𒈹	agarim	1
+𒂼𒀭𒈹	amalu	1
+𒂼𒀭𒈹	amarim	1
+𒂼𒂆	agarin3	4
+𒂼𒂆	ajarin3	3
+𒂼𒆕𒀀	usud	1
+𒂼𒈜	amalug	1
+𒂼𒈜	malug	1
+𒂼𒋆	agarin4	3
+𒂼𒋆	ajarin4	2
+𒂼𒋋	agarin5	2
+𒂼𒋋	ajarin5	1
+𒂼𒋋	garinv	1
+𒂼𒌅	eme4du2	1
+𒂼𒌅	emedu	3
+𒂽	gaiku	1
+𒂽	iku2	9
+𒂽	jaiku	1
+𒂾	gazigal	1
+𒂿	etutumv	1
+𒂿	exutu	1
+𒂿	sabad2	2
+𒂿	sad3	3
+𒂿	tilhar	1
+𒃀	eburra	1
+𒃀	gaburra	1
+𒃁	jaburrav	1
+𒃂	gaburra	1
+𒃂	jaburra	2
+𒃃	dan7	1
+𒃃	tan7	2
+𒃄	edi	1
+𒃄	gadi	1
+𒃅	munu3	5
+𒃆	emedub	2
+𒃆	gadub	1
+𒃇	jasikillav	1
+𒃈	e,ella	1
+𒃈	esikilla	1
+𒃈	gasikilla	1
+𒃈	jasikilla	2
+𒃉	menv	1
+𒃉𒉣	janunv	1
+𒃊	esibir	1
+𒃊	gasibir	1
+𒃊	jasibir	1
+𒃋	dan4	4
+𒃋	tan4	4
+𒃌	egara	2
+𒃌	ejara	2
+𒃌	galga	2
+𒃌	ifhara	4
+𒃌	ifhuru	5
+𒃌	jalga	2
+𒃌	malga	1
+𒃍	bisagv	1
+𒃍	bisanv	1
+𒃍	gagi2	1
+𒃍	gagia2	1
+𒃍	gurdub	2
+𒃍	pisagv	1
+𒃍	pisanv	1
+𒃎	egia	1
+𒃎	gagi	2
+𒃎	gagia	2
+𒃎	gurdub2	1
+𒃎	jagia	2
+𒃎	pisagv	1
+𒃎	pisanv	1
+𒃏	jagiav	1
+𒃐	egirsu	1
+𒃐	gagirsu	1
+𒃐	jajirsu	1
+𒃑	halubba	1
+𒃒	jahallav	1
+𒃓	ehalla	1
+𒃓	gahalla	1
+𒃓	jahalla	2
+𒃔	ehili	1
+𒃔	gahili	1
+𒃔	jahili	1
+𒃕	garaf	6
+𒃖	bara10	2
+𒃖	gaga	2
+𒃖	galgav	1
+𒃖	sabad3	1
+𒃖	sad4	2
+𒃗	ifhuru5	1
+𒃗	ifhurum5	1
+𒃘	am4	5
+𒃘	ama4	4
+𒃙	me7	5
+𒃚	jalillav	1
+𒃛	elilla	1
+𒃛	galilla	1
+𒃛	jalilla	2
+𒃜	eazag	1
+𒃜	ga,azag	1
+𒃜	gazag	1
+𒃜	jasag	1
+𒃝	dajalv	1
+𒃞	dan2	6
+𒃞	era3	2
+𒃞	eri15	3
+𒃞	men	6
+𒃞	menav	1
+𒃞	mi4	3
+𒃞	min7	1
+𒃞	tan2	6
+𒃟	gagig	2
+𒃟	idi	3
+𒃟	itim	1
+𒃟	itima	3
+𒃟	utima	2
+𒃠	ganun	1
+𒃠	janun	2
+𒃠	ufuf	1
+𒃡	gufur	2
+𒃡	jufur	3
+𒃡	ur3	13
+𒃡	ura3	5
+𒃡	uru12	9
+𒃢	era4	1
+𒃢	eri16	2
+𒃢	ifhara4	1
+𒃢	ifhur4	1
+𒃢	ifhuru4	2
+𒃢	sila4	2
+𒃢	silaku	1
+𒃣	am5	4
+𒃣	ama5	3
+𒃣	ame2	2
+𒃣	ami2	1
+𒃣	arhuf	7
+𒃣	eme8	2
+𒃣	uf3	14
+𒃣	ur14	2
+𒃤	gazi3	1
+𒃥	arah3	3
+𒃥	asagv	1
+𒃥	esag2	2
+𒃥	esaj2	1
+𒃥	usi	2
+𒃦	esagtur	1
+𒃦	esajtur	1
+𒃧	emedub2	1
+𒃨	gazi2	2
+𒃩	dan3	5
+𒃩	tan3	5
+𒃪	dagv	1
+𒃪	sabad	3
+𒃪	sad2	4
+𒃪	ula2	2
+𒃫	erim4	5
+𒃫	erin4	5
+𒃫	etam	1
+𒃫	karam	1
+𒃬	e	13
+𒃭	lirumv	1
+𒃮	du8	16
+𒃮	dudda	1
+𒃮	duh	1
+𒃮	ga15	2
+𒃮	gab	3
+𒃮	gaba	2
+𒃮	gap	2
+𒃮	irtu	1
+𒃮	pitru	1
+𒃮	qab	3
+𒃮	qap	2
+𒃮	tah2	2
+𒃮	tu24	3
+𒃮	tuh	3
+𒃮	tuhu	1
+𒃮	xah2	1
+𒃮	xu5	1
+𒃮	xuh	1
+𒃰	gad	2
+𒃰	gada	1
+𒃰	gadu	1
+𒃰	gat	3
+𒃰	gid4	3
+𒃰	gida4	1
+𒃰	kad	7
+𒃰	kat	6
+𒃰	kid9	2
+𒃰	kit9	2
+𒃰	kut2	1
+𒃰	qad3	2
+𒃰	qat3	5
+𒃰	qax3	1
+𒃰	qid4	1
+𒃰𒋺	affa2	2
+𒃰𒋺	afta	1
+𒃰𒋺	akkil3	2
+𒃰𒋺	kil4	2
+𒃰𒋺𒄑	gi	17
+𒃰𒋺𒄑	gim8	1
+𒃰𒋺𒄑	seg8	9
+𒃰𒋺𒄑	sig8	10
+𒃰𒋺𒄑	uruaka	1
+𒃰𒋺𒄑	uruifdua	1
+𒃰𒋺𒄑	uruifduha	1
+𒃰𒋺𒄑	urulla	1
+𒃰𒋺𒋛	akkil	4
+𒃱	kinda	2
+𒃲	gal	9
+𒃲	gala8	4
+𒃲	gale	1
+𒃲	kal2	3
+𒃲	qal	3
+𒃲	rab2	4
+𒃲	rap2	1
+𒃲𒀭𒍪	eref5	1
+𒃲𒀿	afgabgalv	1
+𒃲𒁇𒂔	bahargalv	1
+𒃲𒁔	ufumgal	1
+𒃲𒁲	galdi	1
+𒃲𒁲	galti	1
+𒃲𒁴	dimgal	1
+𒃲𒁶	fidimgalv	1
+𒃲𒂇	nijirgalv	1
+𒃲𒄑𒌆𒋼𒀀𒁺	azlaggalv	1
+𒃲𒈛	sukkalgalv	1
+𒃲𒉄	nagargalv	1
+𒃲𒉌	fandan	1
+𒃲𒉌	fandana	1
+𒃲𒉌	santan	1
+𒃲𒉌	santana	1
+𒃲𒋚	ukra	1
+𒃲𒋚	ukur2	4
+𒃲𒋼	tiru	1
+𒃲𒋼	tirum	1
+𒃲𒋼𒇲	gallagalv	1
+𒃲𒌣	simuggalv	1
+𒃲𒌵	kindagal2	1
+𒃲𒌺	kingal	1
+𒃲𒍪	eriftiv	1
+𒃲𒍪	gagazu	1
+𒃲𒍪	galzu	1
+𒃳	kindagal	2
+𒃳	kindajal	1
+𒃴	galam	1
+𒃴	gav	1
+𒃴	gud5	7
+𒃴	sukud	3
+𒃴	sukuv	1
+𒃴	ubi	3
+𒃴𒃴	gagalam	1
+𒃴𒃴	gibil5	4
+𒃵	ar5	3
+𒃵	gam	5
+𒃵	gan7	1
+𒃵	girum	1
+𒃵	gum4	2
+𒃵	gur2	21
+𒃵	guru2	12
+𒃵	gurum	3
+𒃵	qam	2
+𒃵	qur3	3
+𒃵𒃵	gigirum	1
+𒃶	gam4	2
+𒃶	gan	4
+𒃶	gana	7
+𒃶	he2	1
+𒃶	hi2	2
+𒃶	kan	5
+𒃶	kana	5
+𒃶	li6	7
+𒃶	qan	2
+𒃶	sag7	7
+𒃶	seg16	3
+𒃶	sig16	4
+𒃷	afa5	1
+𒃷	afag	1
+𒃷	al3	5
+𒃷	alalv	1
+𒃷	buruv	1
+𒃷	eqlu	1
+𒃷	ga3	11
+𒃷	gan2	3
+𒃷	gana2	6
+𒃷	girriv	1
+𒃷	ifhuru3	3
+𒃷	ifhurum3	2
+𒃷	iku	10
+𒃷	ja3	3
+𒃷	kalav	1
+𒃷	kan2	4
+𒃷	kana2	4
+𒃷	karv	1
+𒃷	mulu4	1
+𒃷	ul8	3
+𒃷	ululv	1
+𒃷𒁍	fanna	1
+𒃷𒁍	mulu4	1
+𒃷𒁍	mulu4bu	1
+𒃸	gar19	2
+𒃸	garak	2
+𒃸	gur6	17
+𒃸	guru6	9
+𒃸	ilv	1
+𒃸	kar2	5
+𒃸	kara2	4
+𒃸	kiri2	9
+𒃸𒃸	gugru	1
+𒃹	lirumv	1
+𒃺	alal4	2
+𒃺	girriv	1
+𒃺	ulul2	2
+𒃻	fa2	21
+𒃻	fikin	3
+𒃻	fu7	10
+𒃻	ga4	10
+𒃻	gar	16
+𒃻	gara	10
+𒃻	garak5	1
+𒃻	inda3	3
+𒃻	inta3	1
+𒃻	jar	4
+𒃻	kar5	2
+𒃻	kuv	1
+𒃻	mar3	2
+𒃻	menari	1
+𒃻	mu8	7
+𒃻	neq2	1
+𒃻	ni3	9
+𒃻	nig2	3
+𒃻	nigiv	1
+𒃻	nij2	2
+𒃻	nik2	2
+𒃻	nim5	1
+𒃻	nin6	5
+𒃻	ninda	4
+𒃻	nindan	1
+𒃻	ninni3	7
+𒃻	niq2	1
+𒃻	niqiv	1
+𒃻	nita4	2
+𒃻	qar3	1
+𒃻	qara3	1
+𒃻	sa15	8
+𒃻𒂺	gapi	1
+𒃻𒃰𒋺𒌫	nisikiv	1
+𒃻𒅁	argab	1
+𒃻𒅁	arkab	3
+𒃻𒅁	irkab	1
+𒃻𒆸	kibfur	1
+𒃻𒆸	kibsur	1
+𒃻𒈖	gug3	5
+𒃻𒈖	gugina	1
+𒃻𒉺𒋼𒋛	ensiv	1
+𒃻𒊕𒅍𒂡𒊩	balla2	1
+𒃻𒊕𒅍𒂡𒍑	balla	2
+𒃻𒊮	kadra2	3
+𒃻𒊮𒀀	kadra	4
+𒃻𒊮𒀀	kadri	2
+𒃻𒊮𒀀	kadru	2
+𒃻𒊯	kadra3	2
+𒃻𒊯	kadri3	1
+𒃻𒊯	kadru3	1
+𒃻𒋃	uttuku	1
+𒃻𒋃	utugv	1
+𒃻𒋃	utuqv	1
+𒃻𒋃	uxuku	1
+𒃻𒋗𒂂	immal3	2
+𒃻𒑚𒋡	gidefta	2
+𒃻𒑛𒋡	gideftav	1
+𒃻𒑜𒋡	gideftav	1
+𒃼	gar3	14
+𒃼	gara3	8
+𒃼	jar3	3
+𒃼	kar3	4
+𒃼	qar	3
+𒃼	qer5	1
+𒃽	gafan	1
+𒃽	ugun2	2
+𒃽	ugunu2	1
+𒃾	geftin	1
+𒃾	geftina	1
+𒃾	geftind	1
+𒃾	jeftin	1
+𒃾	jeftina	1
+𒃾	mutin	1
+𒃿	adar3	2
+𒃿	ildag4	2
+𒄀	effa3	1
+𒄀	ge	26
+𒄀	gen6	2
+𒄀	gi	17
+𒄀	gin6	4
+𒄀	gitag	1
+𒄀	ke2	4
+𒄀	ki2	7
+𒄀	qan2	1
+𒄀	qe3	2
+𒄀	qi3	4
+𒄀	seg17	2
+𒄀	si22	4
+𒄀	sig17	3
+𒄀	sissiv	1
+𒄀	tar5	1
+𒄀	taru5	1
+𒄀𒆕	kilim3	1
+𒄀𒇻	ama3	5
+𒄀𒈾𒀊𒈾𒌈	futumv	1
+𒄀𒈾𒀊𒌋𒄞	futum	2
+𒄀𒉻	fudug	1
+𒄃	esir4	3
+𒄃	ge16	11
+𒄃	gel	1
+𒄃	gi16	5
+𒄃	gib	3
+𒄃	gig3	2
+𒄃	gil	3
+𒄃	gili	3
+𒄃	gilibv	1
+𒄃	gilim	2
+𒄃	gillim	1
+𒄃	kil2	4
+𒄃	kilim2	2
+𒄃	qil2	1
+𒄃	qili2	1
+𒄃	unu10	4
+𒄄	ga8	6
+𒄄	gagri	1
+𒄄	ge4	23
+𒄄	gi4	14
+𒄄	ki8	1
+𒄄	qe4	1
+𒄄	qi4	3
+𒄅	kilv	1
+𒄆	esir5	2
+𒄆	gigi	2
+𒄇	gedim	1
+𒄇	gidim	5
+𒄇	kitim	1
+𒄈	garv	1
+𒄈	gir2	18
+𒄈	giri2	12
+𒄈	irv	1
+𒄈	jir2	3
+𒄈	jiri2	4
+𒄈	mer3	3
+𒄈	meri3	1
+𒄈	miriv	1
+𒄈	patru	1
+𒄈	ukur	5
+𒄉	ad2	6
+𒄉	adda4	2
+𒄉	addu3	2
+𒄉	at2	2
+𒄉	ax2	1
+𒄉	kifa2	1
+𒄉	kifeg2	1
+𒄉	kifi17	2
+𒄉	kifig2	1
+𒄉	kifik2	1
+𒄉	tab2	2
+𒄉	ul4	7
+𒄊	anfe2	2
+𒄊	anfu2	2
+𒄊	er9	5
+𒄊	fakan2	6
+𒄊	fakkan2	3
+𒄊	ger3	2
+𒄊	gir3	17
+𒄊	giri3	11
+𒄊	giru3	1
+𒄊	huf2	1
+𒄊	imeriv	1
+𒄊	ir9	6
+𒄊	jir3	2
+𒄊	jiri3	3
+𒄊	kir10	6
+𒄊	kiri5	6
+𒄊	merv	1
+𒄊	miriv	1
+𒄊	qir7	2
+𒄊	sakkan	2
+𒄊	sumugan	2
+𒄊	sumugga	1
+𒄊	sumukan	1
+𒄊	sumuqan	1
+𒄊	wir	1
+𒄊𒀴	faggin	2
+𒄊𒀴	faggina	1
+𒄊𒀴	fagina	1
+𒄊𒀴	fakan6	2
+𒄊𒀴	fakkana	1
+𒄊𒁇	fer11	1
+𒄊𒁇	kifer	1
+𒄊𒃢𒀀𒀭	sakkan2	1
+𒄊𒋗𒅅	hubud	1
+𒄊𒍞	girv	1
+𒄊𒍞	irgi	1
+𒄋	alim	2
+𒄋	alima	1
+𒄌	gir16	4
+𒄌	giri16	6
+𒄌	girid2	1
+𒄌	irv	1
+𒄌	jiri16	2
+𒄍	alimv	1
+𒄎	lulim	1
+𒄎	lulima	1
+𒄏	anfe	3
+𒄐	biz2	1
+𒄐	gifal	1
+𒄐	gisal	1
+𒄐	gizal	1
+𒄐	jisal	1
+𒄐	jizal	1
+𒄐	jizzal	3
+𒄐	mizal	1
+𒄑	ec	2
+𒄑	ef19	5
+𒄑	es	4
+𒄑	ez	2
+𒄑	gef	14
+𒄑	gez	1
+𒄑	gic	1
+𒄑	gif	4
+𒄑	gifa	1
+𒄑	gis	1
+𒄑	giz	1
+𒄑	ic	3
+𒄑	icu	1
+𒄑	if6	6
+𒄑	is	4
+𒄑	iz	3
+𒄑	jef	3
+𒄑	jif	3
+𒄑	jizzalv	1
+𒄑	kis2	1
+𒄑	mif3	2
+𒄑	mu9	6
+𒄑	nef2	1
+𒄑	nif2	1
+𒄑	nis2	1
+𒄑𒁁	mifsun	1
+𒄑𒁇	gira2	2
+𒄑𒁷	geftin	1
+𒄑𒁷	wi5	1
+𒄑𒂆𒈦	gilgamef	3
+𒄑𒂆𒈦	gilgames	2
+𒄑𒃻𒌢	nisikiv	1
+𒄑𒅗𒆒	kajefkarav	1
+𒄑𒅗𒆓	kajefkarav	1
+𒄑𒆠𒁉	gefbunv	1
+𒄑𒆪	jeftukul2	1
+𒄑𒆰	kulv	1
+𒄑𒆵	umma	3
+𒄑𒆵	ummenv	1
+𒄑𒆵	ummiv	1
+𒄑𒇽	giriv	1
+𒄑𒇽	jefgiriv	1
+𒄑𒈣𒊏	amra	1
+𒄑𒈪	cil4	1
+𒄑𒈪	dimmufv	1
+𒄑𒈪	gissu	1
+𒄑𒈪	gizzu	1
+𒄑𒈪	jissu	1
+𒄑𒈪	luhummu	1
+𒄑𒈪	luhumv	1
+𒄑𒈪	ubilla2	1
+𒄑𒉈	bil4	2
+𒄑𒉈	pil4	3
+𒄑𒉈𒂵𒈩	gilgamef3	1
+𒄑𒉈𒂵𒈩	gilgames3	1
+𒄑𒉋	bil3	3
+𒄑𒉋	fegv	1
+𒄑𒉋	gibilv	1
+𒄑𒉋	pil3	4
+𒄑𒉋	ubilla	2
+𒄑𒉋𒂵𒈨𒌋𒌋𒌋	gilgamef2	2
+𒄑𒉌	v	4
+𒄑𒉢	jefnu11	2
+𒄑𒉿𒌆	gefdu3	2
+𒄑𒉿𒌆	geftu3	3
+𒄑𒉿𒌆	geftug3	1
+𒄑𒉿𒌆	gifdu3	1
+𒄑𒉿𒌆	giftu3	1
+𒄑𒉿𒌆	giftug3	1
+𒄑𒉿𒌆	jeftu3	2
+𒄑𒉿𒌆	jeftug3	1
+𒄑𒉿𒌆	jiftu3	1
+𒄑𒉿𒌆	jiftug3	1
+𒄑𒊒	gefbuv	1
+𒄑𒊒	gefpav	1
+𒄑𒊒	gefpuv	1
+𒄑𒊒	jefbuv	1
+𒄑𒊒	jefpav	1
+𒄑𒊒	jefpuv	1
+𒄑𒊩𒆳	ummav	1
+𒄑𒋗𒇽	giriv	1
+𒄑𒋻	mifhaf	1
+𒄑𒌆𒉿	gefdu2	3
+𒄑𒌆𒉿	geftu2	4
+𒄑𒌆𒉿	geftug2	2
+𒄑𒌆𒉿	gifdu2	2
+𒄑𒌆𒉿	giftu2	2
+𒄑𒌆𒉿	giftug2	2
+𒄑𒌆𒉿	jeftu2	3
+𒄑𒌆𒉿	jeftug2	2
+𒄑𒌆𒉿	jiftu2	2
+𒄑𒌆𒉿	jiftug2	2
+𒄑𒌆𒉿𒋔𒉣	jizzalv	1
+𒄑𒌆𒉿𒋼𒀀	aflag5	3
+𒄑𒌆𒉿𒋼𒀀	azalag5	3
+𒄑𒌆𒉿𒋼𒀀	azlag5	3
+𒄑𒌆𒉿𒋼𒀀𒁺	aflag3	5
+𒄑𒌆𒉿𒋼𒀀𒁺	azalag3	5
+𒄑𒌆𒉿𒋼𒀀𒁺	azlag3	5
+𒄑𒌆𒋼𒀀	aflag6	2
+𒄑𒌆𒋼𒀀	azalag6	2
+𒄑𒌆𒋼𒀀	azlag6	2
+𒄑𒌆𒋼𒀀𒁺	aflag4	4
+𒄑𒌆𒋼𒀀𒁺	azalag4	4
+𒄑𒌆𒋼𒀀𒁺	azlag4	4
+𒄒	adamen3	4
+𒄒	adamin3	4
+𒄒	alal3	3
+𒄒	an2	2
+𒄒	dara5	2
+𒄒	dari5	2
+𒄒	daru5	2
+𒄒	dur4	9
+𒄒	duru4	5
+𒄒	durum4	1
+𒄒	fallur	1
+𒄒	fennur	1
+𒄒	gib2	2
+𒄒	gip2	1
+𒄒	girriv	1
+𒄒	hul3	2
+𒄒	kib	1
+𒄒	kip	1
+𒄒	liri3	6
+𒄒	liru3	6
+𒄒	lirum3	7
+𒄒	puhrum	1
+𒄒	qeb	1
+𒄒	qep	1
+𒄒	qib	1
+𒄒	qip	1
+𒄒	tur4	5
+𒄒	ul3	8
+𒄒	ulul	3
+𒄒	xur4	2
+𒄒𒍝	lirumv	1
+𒄓	gefhar	1
+𒄓	gifhar	1
+𒄓	ziz4	3
+𒄔	ezinuv	1
+𒄔	fabuv	1
+𒄔	fev	1
+𒄔	qifatv	1
+𒄔	terv	1
+𒄔	tirv	1
+𒄕	gur17	6
+𒄕	guru17	5
+𒄕	kana7	1
+𒄖	gu	16
+𒄖	gumv	1
+𒄖	ku8	10
+𒄖	qu3	3
+𒄗	sah4	4
+𒄗	sav	1
+𒄗	sih5	1
+𒄗	suh3	7
+𒄗	zav	1
+𒄗	zih	2
+𒄗𒄗	sishe	1
+𒄘	gu2	15
+𒄘	gun2	5
+𒄘	kifadu	1
+𒄘	lil6	4
+𒄘	qu6	1
+𒄘	tek	1
+𒄘	tik	2
+𒄘	tiq	2
+𒄘	usanv	1
+𒄘𒃼	dallav	1
+𒄘𒃼	idigna	1
+𒄘𒉭	nida	2
+𒄘𒌦	biltu	1
+𒄘𒌦	gun	6
+𒄙	dur	12
+𒄙	tur2	7
+𒄙	usanv	1
+𒄙	xur	5
+𒄙𒄒	duran	1
+𒄙𒄒	turan	1
+𒄚	ugurv	1
+𒄛	munsub3	3
+𒄛	musub3	2
+𒄛	sub3	6
+𒄛	ufen	1
+𒄛	usan	6
+𒄛	usian	1
+𒄜	guerifi	1
+𒄝	mudv	1
+𒄝	munsub4	2
+𒄝	musub4	1
+𒄝	usan2	5
+𒄝	usav	1
+𒄞	alap	1
+𒄞	alpu	1
+𒄞	bahar	6
+𒄞	dapar	1
+𒄞	dapara	2
+𒄞	dipar	1
+𒄞	eftub	1
+𒄞	fufgim	1
+𒄞	gadma	1
+𒄞	gar4	13
+𒄞	gara4	7
+𒄞	gidim7	1
+𒄞	gu4	13
+𒄞	gud	11
+𒄞	gudma	1
+𒄞	gudu	7
+𒄞	gugarid	1
+𒄞	gurv	1
+𒄞	har2	3
+𒄞	hara2	5
+𒄞	kamuf	1
+𒄞	ku15	3
+𒄞	kufdim	1
+𒄞	kufgim	1
+𒄞	kufum3	3
+𒄞	lagabv	1
+𒄞	qadma	2
+𒄞	qudmav	1
+𒄞	rufban	1
+𒄞	rufpan	1
+𒄞	zeb3	1
+𒄞	zib3	2
+𒄞𒀭𒈾	lium	1
+𒄟	ildag2	4
+𒄠	adar2	3
+𒄠	am	8
+𒄠	ama2	6
+𒄠	ildag3	3
+𒄡	bifeba3	1
+𒄡	bifebi3	1
+𒄡	kaffeba3	1
+𒄡	kaffebi3	1
+𒄢	fun3	2
+𒄢	gul	3
+𒄢	gulu	1
+𒄢	isi2	2
+𒄢	isim2	2
+𒄢	isimu2	3
+𒄢	kul2	2
+𒄢	qul2	1
+𒄢	si23	3
+𒄢	sumun2	1
+𒄢	sumuna2	1
+𒄢	sumunu2	1
+𒄢	sun2	7
+𒄢	suna2	2
+𒄣	fa9	14
+𒄣	faqu3	1
+𒄣	gas2	2
+𒄣	gaz2	2
+𒄣	gu8	9
+𒄣	gum	5
+𒄣	kas6	2
+𒄣	ku13	5
+𒄣	kum	5
+𒄣	kun3	7
+𒄣	naga4	1
+𒄣	naja4	1
+𒄣	qu	5
+𒄣	qum	4
+𒄤	gac	1
+𒄤	gas	3
+𒄤	gaz	3
+𒄤	gaza	2
+𒄤	kac3	1
+𒄤	kaf6	1
+𒄤	kas3	5
+𒄤	kaz	4
+𒄤	kumv	1
+𒄤	naga3	2
+𒄤	naja3	2
+𒄥	gur	22
+𒄥	gura	2
+𒄥	guru	13
+𒄥	kur3	12
+𒄥	qur	5
+𒄥	quru	1
+𒄥	tari	1
+𒄥	taru	2
+𒄦	gur7	16
+𒄦	guru7	8
+𒄦	kara6	2
+𒄦	kuru13	2
+𒄧	bur7	17
+𒄧	buru7	8
+𒄧	gurin	2
+𒄧	guru20	3
+𒄧	gurumv	1
+𒄧	gurun	7
+𒄧	kurrunv	1
+𒄧	kurun6	2
+𒄨	giref2	1
+𒄨	girif2	3
+𒄨	guruf	5
+𒄨	jeref2	1
+𒄨	juruf	1
+𒄨	murufv	1
+𒄩	,a4	2
+𒄩	a7	9
+𒄩	ayav	1
+𒄩	gir14	6
+𒄩	ha	9
+𒄩	kir9	7
+𒄩	ku6	12
+𒄩	kua	2
+𒄩	pef11	5
+𒄩𒀀	kuar	2
+𒄩𒀀	kuara	2
+𒄩𒀀	sah6	3
+𒄩𒀀	saha6	2
+𒄩𒀀	zah2	3
+𒄩𒀀	zaha2	2
+𒄩𒉄𒁍	dulluv	1
+𒄩𒍠	enkuv	1
+𒄪	zubud	1
+𒄪	zugud	1
+𒄫	bif	1
+𒄫	bis2	1
+𒄫	buf2	1
+𒄫	fegv	1
+𒄫	ger	3
+𒄫	gir	19
+𒄫	giri	13
+𒄫	ha6	4
+𒄫	jir	4
+𒄫	jiri	5
+𒄫	kar4	3
+𒄫	ker	1
+𒄫	kir	15
+𒄫	kiri	10
+𒄫	pef	15
+𒄫	pes	1
+𒄫	pif	6
+𒄫	pifa	1
+𒄫	pis	1
+𒄫	puf3	2
+𒄫	pus	1
+𒄫	qer	3
+𒄫	qir	5
+𒄫	qiri	1
+𒄬	buluh	1
+𒄬	bur8	16
+𒄬	buru8	7
+𒄬	buruh	1
+𒄬	hal	2
+𒄬	hala	1
+𒄭	,i3	1
+𒄭	da10	5
+𒄭	dab3	5
+𒄭	de8	3
+𒄭	di2	10
+𒄭	du10	14
+𒄭	dub3	2
+𒄭	dug3	4
+𒄭	dugu	2
+𒄭	ha4	6
+𒄭	he	2
+𒄭	hi	3
+𒄭	i11	5
+𒄭	kugu	1
+𒄭	muv	1
+𒄭	ta8	2
+𒄭	te2	9
+𒄭	ti2	7
+𒄭	xa3	2
+𒄭	xab6	1
+𒄭	xe2	5
+𒄭	xi2	4
+𒄭𒀀	ha2	8
+𒄭𒄊	hif4	1
+𒄭𒄊	huf	2
+𒄭𒄊	hufa	1
+𒄭𒄊	hufuv	1
+𒄭𒄊	ruf	1
+𒄮	kaz8	2
+𒄮	kazaza	1
+𒄮	muf4	7
+𒄮	mul3	2
+𒄮	sur3	12
+𒄮	uf17	3
+𒄮	uffa	1
+𒄮	zinanutu	1
+𒄮	ziz3	4
+𒄯	ar3	4
+𒄯	ara3	6
+𒄯	endibdim	1
+𒄯	ga11	5
+𒄯	gadibdim	1
+𒄯	gin8	2
+𒄯	gu13	5
+𒄯	gudibdim	1
+𒄯	gunuv	1
+𒄯	gur14	9
+𒄯	har	4
+𒄯	hara	6
+𒄯	hir2	1
+𒄯	hu4	3
+𒄯	hur	1
+𒄯	huru	1
+𒄯	ir5	9
+𒄯	ken2	1
+𒄯	kikken	2
+𒄯	kikkin	2
+𒄯	kin2	7
+𒄯	kinkin	2
+𒄯	mar6	1
+𒄯	mur	8
+𒄯	muru	11
+𒄯	murum	6
+𒄯	sagbar	1
+𒄯	saggar2	1
+𒄯	sajjar2	1
+𒄯	surv	1
+𒄯	unuv	1
+𒄯	ur5	11
+𒄯	ura5	3
+𒄯	uruv	1
+𒄯𒁺	ur5fa4	1
+𒄯𒁺	urfa	2
+𒄯𒄯	ara5	4
+𒄯𒄯	kikken2	1
+𒄯𒄯	kikkin2	1
+𒄯𒄯	kinkin2	1
+𒄯𒅥	ur5gu7	1
+𒄯𒅥	urgu	3
+𒄯𒊕	azubir	1
+𒄯𒊕	azugna	1
+𒄯𒊕	azukna	1
+𒄰	du15	9
+𒄰	erif6	2
+𒄰	gam2	4
+𒄰	gama2	1
+𒄰	hud3	2
+𒄰	ka13	3
+𒄰	kam	5
+𒄰	kama	2
+𒄰	qam2	1
+𒄰	tu7	20
+𒄰	udul2	10
+𒄰	utul2	11
+𒄱	af8	19
+𒄱	as6	2
+𒄱	fardif	1
+𒄱	fargef	1
+𒄱	umma2	2
+𒄱	utulv	1
+𒄲	fargad	1
+𒄲	fargadu	1
+𒄲	sargad	1
+𒄳	gukin2	1
+𒄴	a,2	2
+𒄴	ah	6
+𒄴	aha	3
+𒄴	bi9	2
+𒄴	duga3	3
+𒄴	e,2	2
+𒄴	eh	4
+𒄴	girifv	1
+𒄴	guduv	1
+𒄴	i,2	1
+𒄴	ih	2
+𒄴	nu13	2
+𒄴	numun3	2
+𒄴	u,2	3
+𒄴	u13	19
+𒄴	uh	6
+𒄴	uhu	2
+𒄴	uman	1
+𒄴	umun3	11
+𒄴	upluv	1
+𒄴𒆜	kifi13	6
+𒄴𒈨	futug2	1
+𒄴𒈨	guda2	2
+𒄴𒈨	guddav	1
+𒄴𒈨	gudu4	5
+𒄴𒈨	gudug	2
+𒄴𒈨	gudv	1
+𒄴𒈨𒌋	luhfa	2
+𒄴𒈨𒌋	luhfu	1
+𒄴𒈨𒌋	ulu2	3
+𒄴𒈨𒌋	utul12	2
+𒄵	ber	4
+𒄵	bir	10
+𒄵	biri	1
+𒄵	dubur	2
+𒄵	ellag2	1
+𒄵	ellaj2	1
+𒄵	ellamv	1
+𒄵	geref	2
+𒄵	giref	2
+𒄵	girif	4
+𒄵	kalam2	2
+𒄵	pir3	2
+𒄵	urv	1
+𒄵	zanzana	1
+𒄶	1far,u	6
+𒄶	dubur2	1
+𒄶	far,u	7
+𒄶	faru	7
+𒄷	,u5	1
+𒄷	bag	4
+𒄷	bah	2
+𒄷	bak	3
+𒄷	baq	1
+𒄷	buruv	1
+𒄷	dalv	1
+𒄷	hu	6
+𒄷	muf8	3
+𒄷	mufen	1
+𒄷	mufena	1
+𒄷	pa7	6
+𒄷	pag	1
+𒄷	pah3	1
+𒄷	pak	1
+𒄷	paq	1
+𒄷	puq2	1
+𒄷	talv	1
+𒄷	u11	21
+𒄷	usan5	2
+𒄷𒄭	mat3	1
+𒄷𒄭	mu12	3
+𒄷𒄭	mud	9
+𒄷𒄭	mut	2
+𒄷𒄭	mux	1
+𒄷𒄭	muxuv	1
+𒄷𒆕	usanda	1
+𒄷𒆕	usandu	2
+𒄷𒈪𒀭𒅎	anzuv	1
+𒄷𒈿	fa22	4
+𒄷𒈿	fe21	10
+𒄷𒈿	nav	1
+𒄷𒈿	nuv	1
+𒄷𒈿	sa4	19
+𒄷𒋛	u5	27
+𒄷𒋛	ud3	4
+𒄸	duv	1
+𒄸	hub2	1
+𒄸	hup2	1
+𒄸	kup3	2
+𒄸	tu11	16
+𒄸	tukv	1
+𒄸	tumv	1
+𒄸	tun2	4
+𒄸𒁺	rig9	5
+𒄽	hub	2
+𒄽	hup	2
+𒄽	qup2	1
+𒄽	tu10	17
+𒄽	tumv	1
+𒄽	tun	5
+𒄾	bibra	1
+𒄾	bibri	1
+𒄾	guggal	1
+𒄾	gukkal	1
+𒄾	hul2	3
+𒄾	hula2	1
+𒄾	kuf8	4
+𒄾	kungal	1
+𒄾	ukuf2	1
+𒄿	i	15
+𒄿	nat2	1
+𒄿𒇻	kuj4	3
+𒄿𒇻	kun4	6
+𒄿𒈕𒈾	arinav	1
+𒅀	ia	9
+𒅀	ie	1
+𒅀	ii	1
+𒅀	iu	2
+𒅀	yi2	2
+𒅁	arkabv	1
+𒅁	dar2	4
+𒅁	dara2	5
+𒅁	dari2	3
+𒅁	daru2	3
+𒅁	darum2	1
+𒅁	diri2	1
+𒅁	eb	2
+𒅁	ep	2
+𒅁	ib	2
+𒅁	ibbi	2
+𒅁	ip	2
+𒅁	uraf	1
+𒅁	urta	1
+𒅂	ari2	4
+𒅂	banda4	2
+𒅂	dehi4	1
+𒅂	efe3	5
+𒅂	fullat	2
+𒅂	hanif	3
+𒅂	idim	1
+𒅂	iri8	4
+𒅂	kir5	11
+𒅂	mid	1
+𒅂	nagbu	1
+𒅂	pav	1
+𒅂	rapiqu2	1
+𒅂	sullat	2
+𒅂	tehi4	1
+𒅂	uri4	2
+𒅂	urumv	1
+𒅃	banfur2	3
+𒅃	bansur2	2
+𒅃	buru9	6
+𒅃	burv	10
+𒅃	gurinv	1
+𒅃	gurunv	1
+𒅃	kifi11	8
+𒅃	kurunv	1
+𒅄	buruv	1
+𒅄	burv	10
+𒅄	gurinv	1
+𒅄	gurunv	1
+𒅄	kurunv	1
+𒅅	da11	4
+𒅅	eg	3
+𒅅	ej	2
+𒅅	ek	1
+𒅅	eq	1
+𒅅	ga7	7
+𒅅	gagal	1
+𒅅	gal2	8
+𒅅	gala7	5
+𒅅	ig	3
+𒅅	iga	2
+𒅅	ik	1
+𒅅	iq	1
+𒅅	jal2	2
+𒅅	kagar	1
+𒅅	mal	5
+𒅅	mal3	3
+𒅆	bad5	2
+𒅆	badi	1
+𒅆	bat5	1
+𒅆	damu2	1
+𒅆	fe20	11
+𒅆	fi	8
+𒅆	ge8	19
+𒅆	gi8	10
+𒅆	igav	1
+𒅆	igi	3
+𒅆	igu	1
+𒅆	ina2	1
+𒅆	ini2	2
+𒅆	inu2	1
+𒅆	lam5	3
+𒅆	le3	5
+𒅆	lem	2
+𒅆	li3	9
+𒅆	lib4	3
+𒅆	lim	5
+𒅆	lima	1
+𒅆	limi	1
+𒅆	lum2	3
+𒅆	mahru	1
+𒅆	pa10	3
+𒅆	pad4	3
+𒅆	pan3	1
+𒅆	panu	1
+𒅆	rav	1
+𒅆	si17	9
+𒅆𒀀	ahhur	1
+𒅆𒀀	imhur4	1
+𒅆𒀀	uhhur3	1
+𒅆𒁉	imhur2	3
+𒅆𒁉	uhhur	3
+𒅆𒁍	igira	2
+𒅆𒁴	henzer	1
+𒅆𒁴	henzir	1
+𒅆𒁴	ubri2	1
+𒅆𒁺	afarid	1
+𒅆𒁺	afaridu	1
+𒅆𒁺	gefdu4	1
+𒅆𒁺	geftu4	2
+𒅆𒁺	igeftu	1
+𒅆𒁺	igiftu	1
+𒅆𒁺	mahra	1
+𒅆𒁺	mahru	1
+𒅆𒁺	palil	2
+𒅆𒁾	agrig	2
+𒅆𒁾	ajrig	1
+𒅆𒁾	gefkim	1
+𒅆𒁾	gifkim	1
+𒅆𒁾	giskim	1
+𒅆𒁾	gizkim	1
+𒅆𒁾	iskim	1
+𒅆𒁾	izkim	1
+𒅆𒁾	jefkim	1
+𒅆𒁾	jifkim	1
+𒅆𒁾	jiskim	1
+𒅆𒂍	u6	26
+𒅆𒂍	ug6	4
+𒅆𒂟	burumv	1
+𒅆𒂟	buruv	1
+𒅆𒂟	fa15	9
+𒅆𒂟	gurum2	2
+𒅆𒂟	guruv	1
+𒅆𒂟	kur7	8
+𒅆𒂟	kuru7	4
+𒅆𒂟	kurum7	2
+𒅆𒂟	sa13	10
+𒅆𒂟	sag10	4
+𒅆𒂟	seg5	12
+𒅆𒂟	sig5	13
+𒅆𒂠	libir	1
+𒅆𒂠	si5	18
+𒅆𒂠𒁺	geftuv	1
+𒅆𒂠𒁺𒂟	ildu	4
+𒅆𒂠𒁺𒂟	ildum	4
+𒅆𒂠𒁺𒂟	ilduma	3
+𒅆𒂠𒁺𒂟	ildumma	3
+𒅆𒂠𒁺𒂟	palil2	1
+𒅆𒂠𒁺𒂟	pallilv	1
+𒅆𒂵	imhur3	2
+𒅆𒂵	uhhur2	2
+𒅆𒃻	gurumv	1
+𒅆𒅆	dabda	2
+𒅆𒅆	lalla2	1
+𒅆𒅆	lelle	1
+𒅆𒅆	lelli	1
+𒅆𒅆	lilib	1
+𒅆𒅆	lilli	1
+𒅆𒆕	dala2	1
+𒅆𒆕	dalla2	2
+𒅆𒆕	fukur	2
+𒅆𒆕	henburv	1
+𒅆𒆕	ubri	2
+𒅆𒆕	ubrim	1
+𒅆𒆳	ganzer3	2
+𒅆𒆳	ganzir3	1
+𒅆𒆳	halib	1
+𒅆𒆳	hilib	2
+𒅆𒆳	luku	1
+𒅆𒆳𒍝	ganzer	4
+𒅆𒆳𒍝	ganzir	3
+𒅆𒈫	ini4	1
+𒅆𒈫	inuii	1
+𒅆𒉄	ilduv	1
+𒅆𒉄𒁍	ildu2	3
+𒅆𒉄𒁍	ildum2	3
+𒅆𒉄𒁍	ilduma2	2
+𒅆𒉄𒁍	ildumma2	2
+𒅆𒊒	pa3	10
+𒅆𒊒	pad3	4
+𒅆𒌉𒌉	ligim	1
+𒅆𒌉𒌉	ligima	1
+𒅆𒌉𒌉	ligin	1
+𒅆𒌨	hul	4
+𒅆𒌨	hula	2
+𒅆𒌨	hulu	1
+𒅆𒌨𒊒𒃻	hulpad	1
+𒅆𒌪	hul4	1
+𒅆𒍣	agrigv	1
+𒅇	fa17	7
+𒅇	u3	29
+𒅈	ar	6
+𒅈	ara8	1
+𒅉	dimsar	1
+𒅊	agar4	3
+𒅊	famagv	1
+𒅊	fev	1
+𒅊	fi7	2
+𒅊	igi2	2
+𒅊	igigunuv	1
+𒅊	imma3	2
+𒅊	nab4	1
+𒅊	nam4	2
+𒅊	sa7	16
+𒅊	sag12	2
+𒅊	samag6	2
+𒅊	se12	6
+𒅊	seg7	10
+𒅊	si12	13
+𒅊	sig7	11
+𒅊	ugur2	2
+𒅊	ukur5	1
+𒅊	ziv	1
+𒅊𒀩	sa7alan	1
+𒅊𒀩	salamv	1
+𒅊𒀩	ukdin	1
+𒅊𒀩	uktin	1
+𒅊𒀩	uludim2	1
+𒅊𒀩	uludin2	1
+𒅊𒀩	ulutim2	1
+𒅊𒀩	ulutin2	1
+𒅊𒋺𒀩	sermuffu	1
+𒅊𒋺𒀩	sirmuffu	1
+𒅊𒋺𒀩	zermuffu	1
+𒅊𒋺𒀩	zermufku	2
+𒅊𒋺𒀩	zirmuffu	1
+𒅋	al9	1
+𒅋	el2	3
+𒅋	il	10
+𒅌	el4	1
+𒅌	il8	4
+𒅍	dubsik	1
+𒅍	dupsik	1
+𒅍	dusi	2
+𒅍	dussu	1
+𒅍	dusu	2
+𒅍	ga6	8
+𒅍	gil3	1
+𒅍	gur3	20
+𒅍	guru3	11
+𒅍	il2	9
+𒅍	ila2	1
+𒅍	ili2	5
+𒅍	ja6	2
+𒅎	adad	1
+𒅎	anegi	1
+𒅎	dalhamunv	1
+𒅎	did	1
+𒅎	diig	1
+𒅎	em	4
+𒅎	enegi	1
+𒅎	enegir	1
+𒅎	ennegi	1
+𒅎	ennigi	2
+𒅎	far5	15
+𒅎	fara5	4
+𒅎	feg7	9
+𒅎	fej7	3
+𒅎	ifgurv	1
+𒅎	ifkur	1
+𒅎	ilumer	3
+𒅎	im	5
+𒅎	imev	1
+𒅎	imi	2
+𒅎	kakra	1
+𒅎	kakru	1
+𒅎	karkar	1
+𒅎	karkara	1
+𒅎	mer2	4
+𒅎	mir2	3
+𒅎	mur3	6
+𒅎	murim	1
+𒅎	muru3	9
+𒅎	tefub	1
+𒅎	tid	1
+𒅎	tu15	12
+𒅎	tum9	6
+𒅎	tumu	4
+𒅎𒀀	fegv	1
+𒅎𒀀𒀀	fegv	1
+𒅎𒀀𒀭	feg14	2
+𒅎𒀀𒀭	fej14	1
+𒅎𒂀	ferkan	1
+𒅎𒂂	agar6	1
+𒅎𒂂	ajar6	1
+𒅎𒂂	muru9	5
+𒅎𒂄𒂇	suhul3	1
+𒅎𒂇𒂄	suhul2	2
+𒅎𒃷𒄴𒈨𒌋	uluba	2
+𒅎𒃷𒄴𒈨𒌋	ulubar	2
+𒅎𒃷𒄴𒈨𒌋	ulumaf	2
+𒅎𒄴𒈨𒌋𒃷	uluba2	1
+𒅎𒄴𒈨𒌋𒃷	ulubar2	1
+𒅎𒄴𒈨𒌋𒃷	ulumaf2	1
+𒅎𒆑	tukv	1
+𒅎𒋖	dalhamun	8
+𒅎𒋙	fuv	2
+𒅎𒋙	uh6	1
+𒅎𒋛𒀀	dungav	1
+𒅎𒋛𒀀	dungu	1
+𒅏	kid7	4
+𒅏	tug7	2
+𒅏	tuk7	2
+𒅐	agar5	2
+𒅐	ajar5	2
+𒅐	angar	1
+𒅐	dalhamun6	3
+𒅐	merimer3	3
+𒅐	merimeri3	3
+𒅐	mermer3	3
+𒅐	mermeri3	3
+𒅐	nimgigre	1
+𒅐	zigara	1
+𒅐	zigkaru	1
+𒅐	zikara	1
+𒅐	zikaru	1
+𒅑	dalhamunv	1
+𒅒	ahud	1
+𒅒	merimer4	2
+𒅒	merimeri4	2
+𒅒	mermer4	2
+𒅒	mermeri4	2
+𒅓	imin	4
+𒅓	imina	3
+𒅓	umun7	7
+𒅓	umunav	1
+𒅔	en6	4
+𒅔	gir12	8
+𒅔	in	4
+𒅔	ini	3
+𒅔	isin2	2
+𒅕	er	10
+𒅕	ere14	2
+𒅕	eref3	3
+𒅕	erefu	1
+𒅕	eri14	4
+𒅕	ir	13
+𒅕	ire14	1
+𒅕	iri14	1
+𒅖	ef15	9
+𒅖	es5	1
+𒅖	fen6	2
+𒅖	fuf3	5
+𒅖	ic2	2
+𒅖	if	11
+𒅖	ifi	2
+𒅖	io	1
+𒅖	is2	3
+𒅖	isi	3
+𒅖	isif	3
+𒅖	iz2	2
+𒅖	kuf7	5
+𒅖	kukkuda2	1
+𒅖	kukkuf	1
+𒅖	kukuda2	1
+𒅖	mel	3
+𒅖	mil	1
+𒅖	mili	2
+𒅖	milla	1
+𒅖	sahar	2
+𒅖	sahardub	1
+𒅖	sufv	1
+𒅖	ukum	1
+𒅗	buv	1
+𒅗	da12	3
+𒅗	dag5	2
+𒅗	du11	13
+𒅗	dug4	3
+𒅗	duga4	2
+𒅗	e7	7
+𒅗	emev	1
+𒅗	en4	6
+𒅗	enej	1
+𒅗	enem	1
+𒅗	enim	2
+𒅗	fe28	3
+𒅗	fed17	2
+𒅗	feg13	3
+𒅗	fiv	1
+𒅗	fudv	1
+𒅗	ga14	3
+𒅗	gir17	3
+𒅗	giri17	5
+𒅗	gu3	14
+𒅗	gur18	5
+𒅗	i5	11
+𒅗	if5	7
+𒅗	inim	1
+𒅗	ka	14
+𒅗	kag2	1
+𒅗	kak2	1
+𒅗	kir4	12
+𒅗	kiri3	8
+𒅗	mev	1
+𒅗	nagv	1
+𒅗	pe4	2
+𒅗	pi4	4
+𒅗	pu5	3
+𒅗	qa3	3
+𒅗	qirv	1
+𒅗	sigv	1
+𒅗	su11	10
+𒅗	sugv	1
+𒅗	sumurv	1
+𒅗	sumuv	1
+𒅗	uzugv	1
+𒅗	zib4	1
+𒅗	zu2	8
+𒅗	zug2	4
+𒅗	zuh	2
+𒅗𒀭	babila	3
+𒅗𒀭𒉌𒋛	kurku2	1
+𒅗𒀭𒊏	babila2	2
+𒅗𒁆𒂷𒋼𒀀𒁽𒍝𒈾	bizaza	1
+𒅗𒁲	iftaran	1
+𒅗𒄭	dema	1
+𒅗𒄭	demma	1
+𒅗𒄭	demmu	1
+𒅗𒄭	demu	1
+𒅗𒄭	dima	2
+𒅗𒄭	dimma	1
+𒅗𒄭	dimmu	1
+𒅗𒄭	dimu	1
+𒅗𒄭	xemu	1
+𒅗𒄭𒂵	munv	1
+𒅗𒄭𒂵	ummav	1
+𒅗𒅗	duxu	1
+𒅗𒆕	gug6	2
+𒅗𒆕	pihu3	4
+𒅗𒋗	fudv	1
+𒅘	emma2	1
+𒅘	emmen2	1
+𒅘	emmin2	1
+𒅘	enmen2	1
+𒅘	gab3	1
+𒅘	gu6	11
+𒅘	imma2	3
+𒅘	immeli	1
+𒅘	immen2	1
+𒅘	immin2	1
+𒅘	kab2	2
+𒅘	na8	2
+𒅘	nag	2
+𒅘	naga2	3
+𒅘	naj	1
+𒅘	nak	2
+𒅘	namv	1
+𒅘	naq	1
+𒅘	nik5	1
+𒅙	akv	1
+𒅚	nagiri	1
+𒅚	nigru	1
+𒅛	ibira2	1
+𒅜	uf11	7
+𒅜	uh4	3
+𒅝	fe26	5
+𒅝	fed15	4
+𒅝	feg11	5
+𒅝	fidv	1
+𒅝	figv	1
+𒅝	fiv	1
+𒅝	gudiddi	1
+𒅝	si18	8
+𒅝	sigv	1
+𒅡	ma5	6
+𒅡	mu3	12
+𒅡	sub4	5
+𒅢	fubv	1
+𒅢	simv	1
+𒅢	sub	8
+𒅢𒊕	kulkul	1
+𒅣	agal	1
+𒅤	ba11	5
+𒅤	bu3	15
+𒅤	bum	2
+𒅤	burv	10
+𒅤	buzur5	1
+𒅤	kala	7
+𒅤	kan6	1
+𒅤	kana6	2
+𒅤	muv	1
+𒅤	pu3	4
+𒅤	pum	1
+𒅤	puzru	1
+𒅤	puzur5	1
+𒅤	tugure	1
+𒅤𒊭	buzur4	2
+𒅤𒊭	puzru	1
+𒅤𒊭	puzur4	2
+𒅥	fagar	1
+𒅥	fajar	1
+𒅥	gu7	10
+𒅥	ku2	16
+𒅥	kur8	7
+𒅦	melev	1
+𒅦	meliv	1
+𒅨	emev	1
+𒅨	emevgir2	1
+𒅩	gukri	1
+𒅪	gasa	2
+𒅪	gaza3	1
+𒅪	ibira	2
+𒅪	irhandiv	1
+𒅪	nehandiv	1
+𒅪	tibira2	1
+𒅬	kugre	1
+𒅬	kugur	1
+𒅮	ba5	11
+𒅮	bu13	5
+𒅮	buhv	1
+𒅮	bul4	3
+𒅮	bun2	2
+𒅮	kiriv	1
+𒅮	tuv	1
+𒅯	kir14	2
+𒅱	dunv	1
+𒅱	sulv	1
+𒅱	sumv	1
+𒅱	sunv	1
+𒅱	suv	1
+𒅲	fegv	1
+𒅲	gele3	1
+𒅲	geli3	1
+𒅲	gili3	1
+𒅲	gilib3	3
+𒅲	giriv	1
+𒅲	jeli3	1
+𒅲	jili3	1
+𒅲	jiriv	1
+𒅲	mel2	2
+𒅲	mele2	2
+𒅲	meli2	2
+𒅲	mili2	1
+𒅲	mu7	8
+𒅲	mumunv	1
+𒅲	munv	1
+𒅲	sug7	4
+𒅲	tu6	21
+𒅲	uf7	11
+𒅲	zug4	2
+𒅲	zuhv	1
+𒅲𒅲	mummun	1
+𒅲𒅲	mumun	2
+𒅳	puudu	1
+𒅴	em4	2
+𒅴	eme	9
+𒅴	uli	1
+𒅵	medu	1
+𒅵	mefa	1
+𒅶	emengi	1
+𒅷	imminte	1
+𒅺	murgu3	1
+𒅺	urgu2	2
+𒅻	fumdum	1
+𒅻	numdu	1
+𒅻	numdum	1
+𒅻	numdun	1
+𒅻	nundu	1
+𒅻	nundum	1
+𒅻	nundun	1
+𒅼	terv	1
+𒅼	uf14	6
+𒅽	gilib4	2
+𒅾	dunv	1
+𒅾	mangaga	1
+𒅾	su6	15
+𒅾	sul3	3
+𒅾	sum4	4
+𒅾	sun4	5
+𒅾	tunv	1
+𒅿	gukiri	1
+𒅿	ma8	3
+𒅿	mu11	4
+𒆁	tukur2	3
+𒆁	tukurev	1
+𒆂	dilib2	5
+𒆂	fe25	6
+𒆂	fed14	5
+𒆂	feg10	6
+𒆂	figv	1
+𒆂	filig6	1
+𒆂	fiq4	1
+𒆂	giguru3	1
+𒆂	sigv	1
+𒆂	silig6	1
+𒆃	burv	10
+𒆃	fedv	1
+𒆃	fegv	1
+𒆃	fev	1
+𒆃	fiv	1
+𒆃	fu12	7
+𒆃	fud3	3
+𒆃	fude3	1
+𒆃	fudu3	1
+𒆃	fufudi	1
+𒆃	ufv	1
+𒆄	emesig	1
+𒆅	munsubv	1
+𒆆	zukura	1
+𒆈	melev	1
+𒆈	meliv	1
+𒆈	musug5	1
+𒆈	tukur3	2
+𒆈	usug5	1
+𒆈	uzug5	2
+𒆉	emma	2
+𒆉	emmen	2
+𒆉	emmin	2
+𒆉	enmen	2
+𒆉	imma	4
+𒆉	immen	2
+𒆉	immin	2
+𒆉	si19	7
+𒆉	subv	1
+𒆉	tuv	1
+𒆉	za6	2
+𒆉	zu9	2
+𒆉𒁇	kaxudbar	1
+𒆉𒁇	zabar3	1
+𒆉𒁇	zibar3	1
+𒆊	gudedde	1
+𒆋	duriv	1
+𒆋	ugal	1
+𒆌	guziv	1
+𒆍	aganv	1
+𒆍	aka4	1
+𒆍	akan2	2
+𒆍	baba2	1
+𒆍	babu	1
+𒆍	gu16	2
+𒆍	ka2	13
+𒆍	kan4	2
+𒆍	kankan	1
+𒆍	papa2	1
+𒆍𒀭	babilav	1
+𒆍𒀭	babilim	2
+𒆍𒀭	babilima	2
+𒆍𒀭𒊏	babilim2	1
+𒆍𒀭𒊏	babilima2	1
+𒆍𒃲	abul	1
+𒆍𒃲	abula	1
+𒆍𒃲	abulla	1
+𒆏	gab2	2
+𒆏	gaba2	1
+𒆏	gabu2	2
+𒆏	gap2	1
+𒆏	gub3	3
+𒆏	gubu3	1
+𒆏	kab	3
+𒆏	kap	1
+𒆏	kapa	1
+𒆏	qab2	2
+𒆏	qap2	1
+𒆏𒁍	gabuv	1
+𒆏𒍑	ragab3	2
+𒆐	fid2	3
+𒆐	gat2	2
+𒆐	kad2	6
+𒆐	kat2	5
+𒆐	qad6	1
+𒆐	qat6	3
+𒆑	fed4	11
+𒆑	gat3	1
+𒆑	kad3	5
+𒆑	kat3	4
+𒆑	kata3	1
+𒆑	kud6	1
+𒆑	qat7	2
+𒆑𒆑	feffed2	2
+𒆒	fed5	10
+𒆒	gefhur	1
+𒆒	gefkad	2
+𒆒	gifhur	1
+𒆒	gifkad	2
+𒆒	had4	1
+𒆒	kad4	4
+𒆒	kam3	3
+𒆒	kara4	3
+𒆒	karv	1
+𒆒	kat4	3
+𒆒	kid5	6
+𒆒	kim2	6
+𒆒	pef5	11
+𒆒	pif5	3
+𒆒	qat5	4
+𒆒	unu9	5
+𒆒𒆒𒆓	feffed3	1
+𒆓	banfur3	2
+𒆓	bansur3	1
+𒆓	kad5	3
+𒆓	kat5	2
+𒆓	kid6	5
+𒆓	kimv	1
+𒆓	pef6	10
+𒆓	pif6	2
+𒆓	qat8	1
+𒆓𒆓	esir3	4
+𒆓𒆓	tal5	2
+𒆓𒆓	til6	5
+𒆔	esirv	1
+𒆔𒆔	talv	1
+𒆔𒆔	tilv	1
+𒆕	ban4	9
+𒆕	da3	12
+𒆕	du3	21
+𒆕	gag	2
+𒆕	gak	1
+𒆕	henbur	3
+𒆕	ka15	1
+𒆕	kak	2
+𒆕	kal3	2
+𒆕	kaq	1
+𒆕	ki7	2
+𒆕	qa6	1
+𒆕	qaq	1
+𒆕	qi6	1
+𒆕	re12	2
+𒆕	ri12	1
+𒆕	ru2	13
+𒆕	tu20	7
+𒆕	usanv	1
+𒆕	zarv	1
+𒆕𒄑	fitav	1
+𒆕𒋻	kufu2	4
+𒆕𒋻	kuksu2	1
+𒆗	alad2	1
+𒆗	baftum	1
+𒆗	curcub2	1
+𒆗	dan	7
+𒆗	dana3	1
+𒆗	dannu	1
+𒆗	dun6	2
+𒆗	efav	1
+𒆗	esi	1
+𒆗	esig	1
+𒆗	exlu	1
+𒆗	fedu	3
+𒆗	gal9	3
+𒆗	kal	4
+𒆗	kala	7
+𒆗	kalag	1
+𒆗	kalaga	1
+𒆗	kalga	1
+𒆗	la6	5
+𒆗	lab	2
+𒆗	lala2	1
+𒆗	lama3	1
+𒆗	lamar	1
+𒆗	lamassu	1
+𒆗	lamma	2
+𒆗	lammar	1
+𒆗	lap	1
+𒆗	lib2	5
+𒆗	lip2	2
+𒆗	mirv	1
+𒆗	nir6	3
+𒆗	qal4	1
+𒆗	rab4	2
+𒆗	reb	1
+𒆗	rib	2
+𒆗	rip	1
+𒆗	rub	1
+𒆗	sa14	9
+𒆗	sag8	6
+𒆗	seg15	4
+𒆗	si21	5
+𒆗	sig15	5
+𒆗	silim2	1
+𒆗	silima2	1
+𒆗	subv	1
+𒆗	sun7	2
+𒆗	sunav	1
+𒆗	tan	7
+𒆗	tana	1
+𒆗	urrub2	1
+𒆗	ursub2	1
+𒆗	xan	1
+𒆗	zi8	2
+𒆗	zurzub2	1
+𒆗𒂔	birdu	1
+𒆗𒂔	farap	1
+𒆘	alad	2
+𒆙	liri7	2
+𒆙	liru7	2
+𒆙	lirum7	3
+𒆚	erif7	1
+𒆚	kam2	4
+𒆚	udul7	6
+𒆚	utul7	7
+𒆛	gam3	3
+𒆛	kam4	2
+𒆛	kimv	1
+𒆜	bu2	16
+𒆜	buf	2
+𒆜	dana2	2
+𒆜	danna2	1
+𒆜	ef8	16
+𒆜	fubtumv	1
+𒆜	if2	10
+𒆜	ir7	7
+𒆜	kaf2	5
+𒆜	kas	7
+𒆜	kasa	1
+𒆜	kaskal	1
+𒆜	kaz0	3
+𒆜	raf	2
+𒆜	ras	1
+𒆜	rin6	1
+𒆜𒁍	dana	3
+𒆜𒁍	danna	2
+𒆜𒂵	gaef2	1
+𒆜𒂵	gaif2	1
+𒆜𒂵	garaf4	3
+𒆜𒄴	kifi15	4
+𒆜𒆳	alba2	1
+𒆜𒆳	alha	1
+𒆜𒆳	baliha	1
+𒆜𒆳	ellat	1
+𒆜𒆳	ilba2	1
+𒆜𒆳	ilha	1
+𒆜𒆳	illat	1
+𒆜𒆳	illatu	1
+𒆜𒆸	fubtu	5
+𒆜𒆸	fubtu3	4
+𒆜𒆸	fubtum3	5
+𒆜𒇥	fubtu5	3
+𒆜𒇥	fubtum5	4
+𒆜𒌚	iti3	6
+𒆜𒐋	zikura	1
+𒆝	fubtu6	2
+𒆝	fubtum6	3
+𒆞	fubtu7	1
+𒆞	fubtum7	2
+𒆟	gir11	9
+𒆟	giri11	7
+𒆟	girid	2
+𒆟	her	1
+𒆟	hir	2
+𒆟	kef2	8
+𒆟	kefda	1
+𒆟	kefe2	2
+𒆟	kefi2	3
+𒆟	kif2	3
+𒆟	kifi2	17
+𒆟	kiri7	4
+𒆟	kirid	1
+𒆟	kiris	1
+𒆟	kirit	1
+𒆠	ammav	1
+𒆠	ercetu	1
+𒆠	gagar	1
+𒆠	ge5	22
+𒆠	gi5	13
+𒆠	gu14	4
+𒆠	jifbunv	1
+𒆠	ke	5
+𒆠	ki	8
+𒆠	ku11	7
+𒆠	qaqqaru	1
+𒆠	qe2	3
+𒆠	qi2	5
+𒆠	sasv	1
+𒆠	ubdav	1
+𒆠𒀀	pef10	6
+𒆠𒀀	pif10	1
+𒆠𒀭𒅎	kutra	2
+𒆠𒀭𒅎	qutra	2
+𒆠𒀭𒋀𒆠	munzer	2
+𒆠𒀭𒋀𒆠	munzur	1
+𒆠𒀭𒋀𒆠	musur	1
+𒆠𒀭𒌓	fakira2	2
+𒆠𒀭𒌓	fakirv	1
+𒆠𒀸𒀸	absin	3
+𒆠𒀸𒀸	gisbun	1
+𒆠𒁁	garafav	1
+𒆠𒁉	gefbun2	2
+𒆠𒁉	jefbun2	1
+𒆠𒁉	jifbun2	2
+𒆠𒁉𒃻	fubun	1
+𒆠𒁉𒃻	gefbun	3
+𒆠𒁉𒃻	gifbun	1
+𒆠𒁉𒃻	gizbun	1
+𒆠𒁉𒃻	jefbun	2
+𒆠𒁉𒃻	jifbum	1
+𒆠𒁉𒃻	jifbun	3
+𒆠𒁉𒆕	ga	13
+𒆠𒁉𒉌	kibini	1
+𒆠𒁺𒆕	fiten	2
+𒆠𒂊𒉈𒁲	efemen	5
+𒆠𒂊𒉈𒁲	efemin	5
+𒆠𒂊𒉈𒁲𒀭𒈹	efemen2	4
+𒆠𒂊𒉈𒁲𒀭𒈹	efemin2	4
+𒆠𒂗𒆕	bur11	14
+𒆠𒂗𒆕	buru11	5
+𒆠𒂗𒆕	mur6	5
+𒆠𒂗𒆕	muru6	6
+𒆠𒂗𒆕	murum6	3
+𒆠𒃲	sur6	9
+𒆠𒅁	dudu	3
+𒆠𒅁	effeb	1
+𒆠𒅁	uftuh	1
+𒆠𒅗𒇽	engarv	1
+𒆠𒆕	sur7	8
+𒆠𒆗	bad4	3
+𒆠𒆗	dubad	1
+𒆠𒆗	garaf5	2
+𒆠𒆗	hirim	1
+𒆠𒆗	hirin	3
+𒆠𒆗	kankal	1
+𒆠𒆗	karaf2	2
+𒆠𒆗	kikla	1
+𒆠𒆗	kislah3	1
+𒆠𒆗	sas	2
+𒆠𒆗	uludim	2
+𒆠𒆗	uludin	2
+𒆠𒆗	ulutim	2
+𒆠𒆗	ulutin	2
+𒆠𒆗𒁁	garaf2	5
+𒆠𒆗𒁁	karafv	1
+𒆠𒆗𒁁𒅂	garafv	1
+𒆠𒆗𒁁𒅂	karafv	1
+𒆠𒆘	garaf2	5
+𒆠𒆘	karaf	3
+𒆠𒆠	kukku3	3
+𒆠𒆠	utte	1
+𒆠𒆠	utu4	3
+𒆠𒆠	uxe	1
+𒆠𒆪𒊕	zarahv	1
+𒆠𒇲	uttu6	2
+𒆠𒇲	uxu6	1
+𒆠𒇴	ba	15
+𒆠𒇴	fakaka	1
+𒆠𒇴	fakanka	1
+𒆠𒇴	ganba	1
+𒆠𒇴	malba	1
+𒆠𒇻𒂠	ugnimv	1
+𒆠𒈗	fitenv	1
+𒆠𒈫	kimin	1
+𒆠𒈫	u7	25
+𒆠𒈽	kukku4	2
+𒆠𒈾𒀊𒌈	futumv	1
+𒆠𒉈	abni2	1
+𒆠𒉈	dinig	3
+𒆠𒉈	gibil3	6
+𒆠𒉈	gunni	1
+𒆠𒉈	izi2	1
+𒆠𒉈	kuflug	1
+𒆠𒉈	mel3	1
+𒆠𒉈	meli	3
+𒆠𒉈	munu2	6
+𒆠𒉈	ne5	4
+𒆠𒉈	nemur	2
+𒆠𒉈	nimur	2
+𒆠𒉈	zi7	3
+𒆠𒉈𒀭𒈹	digbir	1
+𒆠𒊔	kifiv	1
+𒆠𒊕	egi3	1
+𒆠𒊕	igi3	1
+𒆠𒊕𒁺	sulummar	1
+𒆠𒊕𒁺	sulumv	1
+𒆠𒊕𒊩	igira2	1
+𒆠𒊕𒊩	igiru	1
+𒆠𒊕𒊩	zarahv	1
+𒆠𒋀𒆕	kissa	1
+𒆠𒋢𒇻𒂠𒃻	ugnim	2
+𒆠𒋢𒇻𒂠𒃻	umman	1
+𒆠𒋢𒇻𒂠𒃻	ummanu	1
+𒆠𒋢𒇻𒂠𒃻𒆠	ugnimv	1
+𒆠𒋢𒇻𒂠𒃻𒊏	ugnimv	1
+𒆠𒋢𒇻𒃻	ugnimv	1
+𒆠𒋢𒇻𒆠𒃻	ugnimv	1
+𒆠𒋢𒇻𒇥𒃻	ugnimv	1
+𒆠𒋢𒇻𒋗𒃻	ugnimv	1
+𒆠𒋢𒍝𒇻𒂠	ugnimv	1
+𒆠𒌓	kislah	3
+𒆠𒌓	kizlah	1
+𒆠𒌓𒀀	kilahha	1
+𒆠𒍇	dagan	1
+𒆠𒍇	daggan	1
+𒆠𒍇	dakan	1
+𒆠𒍇	dakkan	1
+𒆠𒍇	suku4	4
+𒆡	habrud2	3
+𒆡	habruda2	3
+𒆢	habrud	4
+𒆢	habruda	4
+𒆢	hanburuda	1
+𒆢	harv	1
+𒆣	kislah2	2
+𒆤	bur6	18
+𒆤	buru6	9
+𒆤	cah2	1
+𒆤	fah3	1
+𒆤	fih2	1
+𒆤	ge2	25
+𒆤	gi2	16
+𒆤	gid	6
+𒆤	git	2
+𒆤	gub5	1
+𒆤	gup5	1
+𒆤	ke4	2
+𒆤	ket	1
+𒆤	ki4	5
+𒆤	kid	10
+𒆤	kit	4
+𒆤	kix	1
+𒆤	kub4	1
+𒆤	kup4	1
+𒆤	lel2	2
+𒆤	lil2	7
+𒆤	lila2	1
+𒆤	muru12	3
+𒆤	qi5	2
+𒆤	qid	3
+𒆤	qit	3
+𒆤	sah	7
+𒆤	seh2	1
+𒆤	sih2	3
+𒆤	suh4	6
+𒆤𒁆	tigiv	1
+𒆤𒈤	amuru	1
+𒆤𒋙𒈣	muruv	1
+𒆥	gur10	13
+𒆥	ken	2
+𒆥	kig2	1
+𒆥	kij2	1
+𒆥	kimv	1
+𒆥	kin	8
+𒆥	kinga	1
+𒆥	kun10	2
+𒆥	qe	4
+𒆥	qi	6
+𒆥	qin	1
+𒆥	sag11	3
+𒆥	saga11	2
+𒆥	seg18	1
+𒆥	sig18	2
+𒆥	siga18	2
+𒆥𒆥	kenke	1
+𒆦	bur6	18
+𒆦	dag4	3
+𒆦	kisal	1
+𒆦	lel4	1
+𒆦	par4	3
+𒆧	kef	9
+𒆧	kic	1
+𒆧	kif	4
+𒆧	kifev	1
+𒆧	kifi	18
+𒆧	kis	2
+𒆧	qif	1
+𒆧	qis	1
+𒆨	kifim5	1
+𒆨	kisim5	4
+𒆩	gingira	1
+𒆪	be5	3
+𒆪	bed3	1
+𒆪	bet3	1
+𒆪	bi7	3
+𒆪	bid3	1
+𒆪	bit3	1
+𒆪	bu7	11
+𒆪	bulv	1
+𒆪	dab5	3
+𒆪	daba5	2
+𒆪	deb2	1
+𒆪	dib2	3
+𒆪	duf	2
+𒆪	fe10	19
+𒆪	fed6	9
+𒆪	fi5	4
+𒆪	gu5	12
+𒆪	gud7	5
+𒆪	guz3	1
+𒆪	huv	1
+𒆪	ku	17
+𒆪	kud3	3
+𒆪	kuz3	1
+𒆪	nu10	5
+𒆪	qu2	4
+𒆪	sahv	1
+𒆪	su5	16
+𒆪	suf	4
+𒆪	suh5	5
+𒆪	sur11	4
+𒆪	tibv	1
+𒆪	tuf	1
+𒆪	tufu	1
+𒆪	tukul	2
+𒆪	tukula	1
+𒆪	tum5	8
+𒆪	tuma	2
+𒆪	ugu4	3
+𒆪	xuf	1
+𒆪	zap2	1
+𒆪𒀭	medda	2
+𒆪𒀭	meddu	2
+𒆪𒀭	mexa	2
+𒆪𒀭	mexu	2
+𒆪𒀭	midda	2
+𒆪𒀭	middu	2
+𒆪𒀭	mitta	2
+𒆪𒀭	mittu	2
+𒆪𒀭	mitum	2
+𒆪𒀭	mixa	2
+𒆪𒀭	mixu	2
+𒆪𒀭	mixxu	1
+𒆪𒃻	guza	1
+𒆪𒃻	guzza	1
+𒆪𒄒	darav	1
+𒆪𒄒	dariv	1
+𒆪𒄒	daruv	1
+𒆪𒄒	duruv	1
+𒆪𒅂	medda2	1
+𒆪𒅂	meddu2	1
+𒆪𒅂	mexa2	1
+𒆪𒅂	mexu2	1
+𒆪𒅂	midda2	1
+𒆪𒅂	middu2	1
+𒆪𒅂	mitta2	1
+𒆪𒅂	mittu2	1
+𒆪𒅂	mitum2	1
+𒆪𒅂	mixa2	1
+𒆪𒅂	mixu2	1
+𒆪𒆠𒊕	zarahv	1
+𒆪𒆪	durunav	1
+𒆪𒆪	durunv	1
+𒆪𒆪	eh3	2
+𒆪𒆪𒆪	ehehhe	1
+𒆪𒆪𒆪	ehv	1
+𒆪𒉡	bula	1
+𒆫	merimer5	1
+𒆫	merimeri5	1
+𒆫	mermer5	1
+𒆫	mermeri5	1
+𒆬	ku3	15
+𒆬	kug	1
+𒆬	kuk	2
+𒆬	qu5	2
+𒆬𒀭	asag	2
+𒆬𒀭	asav	1
+𒆬𒀭	azag	2
+𒆬𒀭	azak	1
+𒆬𒄀	gufkin	1
+𒆬𒄀	ku3sig17	1
+𒆬𒌓	ku3babbar	1
+𒆭	hu2	5
+𒆭	ku4	14
+𒆭	kur9	6
+𒆭	lilv	1
+𒆯	bandilifa	1
+𒆯	bube	1
+𒆯	dabafin	1
+𒆯	daban	1
+𒆯	efdav	1
+𒆯	efqa	1
+𒆯	fandilimma	1
+𒆯	fendilima	1
+𒆯	findilib	1
+𒆯	findilimma	1
+𒆯	gaml	1
+𒆯	guruf2	4
+𒆯	gurufda	1
+𒆯	gurufta	1
+𒆯	gurufti	1
+𒆯	gurusa	1
+𒆯	hirin2	2
+𒆯	kakkala	1
+𒆯	kakkuda	1
+𒆯	kakkufa	1
+𒆯	kakkula	1
+𒆯	ku7	11
+𒆯	kud5	2
+𒆯	kuf6	6
+𒆯	kukkuda	2
+𒆯	kukkufa	1
+𒆯	kukula	1
+𒆯	kuruf	1
+𒆯	kurufda	1
+𒆯	tubafin	1
+𒆯𒆯	ku7ku7	3
+𒆯𒆯	kukku	5
+𒆰	fabalbal	1
+𒆰	gu9	8
+𒆰	gul2	2
+𒆰	ku9	9
+𒆰	kul	3
+𒆰	kula	1
+𒆰	kulu	1
+𒆰	nu5	10
+𒆰	nujun	1
+𒆰	numu	1
+𒆰	numun	4
+𒆰	numund	1
+𒆰	qul	2
+𒆰	til8	3
+𒆰	zar4	4
+𒆰	zarav	1
+𒆰	zer	3
+𒆰	zir	5
+𒆰	ziri	1
+𒆱	tilv	1
+𒆲	ku14	4
+𒆲	kun	9
+𒆲	kunu	1
+𒆲	megidav	1
+𒆲	nunnam	1
+𒆲	qun	1
+𒆳	amma	2
+𒆳	anubu	1
+𒆳	fad	2
+𒆳	fada	1
+𒆳	fadi	1
+𒆳	fadu	1
+𒆳	fahan	3
+𒆳	fat	1
+𒆳	fata	1
+𒆳	fax	1
+𒆳	ge21	6
+𒆳	gen3	3
+𒆳	gin3	7
+𒆳	gina3	2
+𒆳	gur16	7
+𒆳	kin3	6
+𒆳	kur	14
+𒆳	lad	1
+𒆳	lat	1
+𒆳	lata	1
+𒆳	lax	1
+𒆳	mad	1
+𒆳	mak0	1
+𒆳	mat	3
+𒆳	max	1
+𒆳	nad	2
+𒆳	nat	2
+𒆳	nata	1
+𒆳	qur2	4
+𒆳	rafu	1
+𒆳	raman	1
+𒆳	ramanu	1
+𒆳	rammanu	1
+𒆳	razu	1
+𒆳	sad	5
+𒆳	sat	1
+𒆳	sata	1
+𒆳	zizanu	1
+𒆳𒈽𒍝𒆠	namru	1
+𒆳𒋛𒀀𒂵	nenin	1
+𒆳𒋾	parsa	1
+𒆴	gudibir2	1
+𒆴	lamhu	1
+𒆵	kuf9	3
+𒆵	kufu2	4
+𒆵	uh3	4
+𒆶	hirinv	1
+𒆷	fika	1
+𒆷	fikv	1
+𒆷	la	10
+𒆸	ella2	1
+𒆸	ellag	2
+𒆸	ellaj	2
+𒆸	gil2	2
+𒆸	gili2	2
+𒆸	gir8	12
+𒆸	girenv	1
+𒆸	giri8	8
+𒆸	girim	3
+𒆸	girin	2
+𒆸	gud8	4
+𒆸	gur4	19
+𒆸	gurun3	5
+𒆸	hab	2
+𒆸	haba	1
+𒆸	hap	2
+𒆸	illag	1
+𒆸	kel	2
+𒆸	kele	1
+𒆸	kil	5
+𒆸	kili	2
+𒆸	kilib	2
+𒆸	kir3	13
+𒆸	kur4	11
+𒆸	kuru4	6
+𒆸	kuv	1
+𒆸	lagab	2
+𒆸	lugud2	3
+𒆸	ni10	2
+𒆸	nigi2	3
+𒆸	nigin2	11
+𒆸	niji2	1
+𒆸	nijin2	7
+𒆸	nimen2	4
+𒆸	nin4	7
+𒆸	qel	1
+𒆸	qer3	2
+𒆸	qil	2
+𒆸	qir3	4
+𒆸	re3	6
+𒆸	rem	2
+𒆸	reme	2
+𒆸	ri3	9
+𒆸	rim	6
+𒆸	rin	6
+𒆸	sim4	3
+𒆸	surv	1
+𒆸	suv	1
+𒆸	tuku6	1
+𒆸	tukulv	1
+𒆸	tukur	4
+𒆸	tur6	3
+𒆸𒆸	banv	8
+𒆸𒆸	garadin5	4
+𒆸𒆸	ifhara3	2
+𒆸𒆸	karadin5	4
+𒆸𒆸	kel3	1
+𒆸𒆸	kil3	3
+𒆸𒆸	kilav	1
+𒆸𒆸	kili3	1
+𒆸𒆸	kilib3	1
+𒆸𒆸	kiluv	1
+𒆸𒆸	kin4	5
+𒆸𒆸	ni6	6
+𒆸𒆸	nigginaku	1
+𒆸𒆸	niggiv	1
+𒆸𒆸	nigi	4
+𒆸𒆸	nigin	12
+𒆸𒆸	nijin	8
+𒆸𒆸	nimenv	1
+𒆸𒆸	nin3	8
+𒆸𒆸	nini	1
+𒆸𒆸	ninni2	8
+𒆸𒆸	rin3	4
+𒆸𒌋𒆕	mud4	6
+𒆹	a,a3	1
+𒆹	a9	7
+𒆹	abbar	2
+𒆹	abbarav	1
+𒆹	ablal2	3
+𒆹	afte2	2
+𒆹	aia4	1
+𒆹	ambar	2
+𒆹	ambara	1
+𒆹	anbar	1
+𒆹	as4	4
+𒆹	aslum	3
+𒆹	aya4	2
+𒆹	bugin	3
+𒆹	bunij	4
+𒆹	bunin	4
+𒆹	elamkuf4	2
+𒆹	ellamkuf4	2
+𒆹	engurv	1
+𒆹	fuk3	2
+𒆹	gunin2	2
+𒆹	idv	1
+𒆹	iv	1
+𒆹	kunin2	3
+𒆹	nammav	1
+𒆹	nammuv	1
+𒆹	puginv	1
+𒆹	sug	9
+𒆹	sugiv	1
+𒆹	suk	2
+𒆹	suq	1
+𒆹	umun11	3
+𒆹	zikumv	1
+𒆹	zug	5
+𒆹	zuk	1
+𒆹	zuq	1
+𒆹𒈝	as4lum	2
+𒆹𒈝	suluhu4	2
+𒆹𒈝	sulumhi4	1
+𒆹𒈝	zuluhu4	1
+𒆹𒋻	inda2	4
+𒆺	edakua2	2
+𒆻	agar3	4
+𒆼	ablal	4
+𒆼	kinbur	1
+𒆽	gala4	8
+𒆽	kala4	4
+𒆾	ama6	2
+𒇀	gigir	4
+𒇀	gigira	2
+𒇀	pu6	2
+𒇀	tul8	1
+𒇁	kunin3	2
+𒇂	gala11	2
+𒇂	kala10	2
+𒇂	sidug	2
+𒇂	sidugga	2
+𒇃	bara5	7
+𒇃	para5	6
+𒇄	sidug2	1
+𒇄	siduga2	2
+𒇄	sidugga2	1
+𒇅	abbarv	1
+𒇅	aftev	1
+𒇅	ambarv	1
+𒇅	aslumv	1
+𒇅	asv	1
+𒇅	ayav	1
+𒇅	bugin2	2
+𒇅	bunij2	3
+𒇅	bunin2	3
+𒇅	delen3	1
+𒇅	delena3	1
+𒇅	dilim5	1
+𒇅	dilin3	1
+𒇅	dilina3	1
+𒇅	duruna4	2
+𒇅	ellamkufv	1
+𒇅	guninv	1
+𒇅	immindu2	1
+𒇅	inda4	2
+𒇅	kuninv	1
+𒇅	ninda4	1
+𒇅	nindu	2
+𒇅	ninindu	2
+𒇅	sugv	1
+𒇅	tinur3	2
+𒇅	umunv	1
+𒇅	zugv	1
+𒇆	,u3	3
+𒇆	dabv	1
+𒇆	dib5	2
+𒇆	fara4	5
+𒇆	furim3	2
+𒇆	furu3	3
+𒇆	furum3	3
+𒇆	furun3	4
+𒇆	gana5	3
+𒇆	ganam5	3
+𒇆	u,3	2
+𒇆	ua	3
+𒇆	wav	1
+𒇆𒇻𒄭𒀀	usduha	1
+𒇆𒇻𒄭𒀀	uzduha	1
+𒇇	dibv	1
+𒇇	ferba	1
+𒇇	furim	3
+𒇇	furu	5
+𒇇	furum	4
+𒇇	furun	6
+𒇇	gana4	4
+𒇇	ganam4	4
+𒇇	gayayu	2
+𒇇	lahar	3
+𒇇	lahrav	1
+𒇇	lahru	2
+𒇇	lahrum	2
+𒇇	u8	24
+𒇇	ua	3
+𒇇	us5	2
+𒇇	uz5	1
+𒇇	wav	1
+𒇇𒀀	u,a	1
+𒇇𒀀	u,i	1
+𒇇𒀀	u,u	1
+𒇈	elamkuf3	3
+𒇈	ellamkuf3	3
+𒇉	angur	1
+𒇉	bunig3	1
+𒇉	bunij3	2
+𒇉	engur	2
+𒇉	ev	1
+𒇉	gilugu	1
+𒇉	gur22	2
+𒇉	i8	8
+𒇉	id3	7
+𒇉	lammu6	1
+𒇉	namma	2
+𒇉	nammu	2
+𒇉	zikum	3
+𒇉	zikumuv	1
+𒇉𒀀	iv	1
+𒇊	umun6	8
+𒇋	agar2	5
+𒇋	bara7	5
+𒇋	fara2	7
+𒇋	immav	1
+𒇋	para7	4
+𒇌	bun	3
+𒇌	delen	3
+𒇌	delena	3
+𒇌	dilim	5
+𒇌	dilim3	3
+𒇌	dilin	3
+𒇌	dilina	3
+𒇌	duruna2	4
+𒇌	elamkuf	5
+𒇌	ellamkuf	5
+𒇌	ilamma	1
+𒇌	illamma	1
+𒇌	immindu	2
+𒇌	inda5	1
+𒇌	ninda3	2
+𒇌	nindu2	1
+𒇌	ninindu2	1
+𒇌	tinur	4
+𒇌	tinuru	1
+𒇌	tunur	1
+𒇍	ellamkufv	1
+𒇎	elamkufv	1
+𒇎	ellamkufv	1
+𒇏	gala5	7
+𒇏	kala5	3
+𒇐	ablalv	1
+𒇐	gukin	2
+𒇐	udda	1
+𒇑	dagrim	1
+𒇑	dagrin	1
+𒇑	garim	3
+𒇑	garin	2
+𒇑	jarim	2
+𒇑	jarin	1
+𒇑	tagrimv	1
+𒇑	tagrinv	1
+𒇒	esir2	5
+𒇒	fukumv	1
+𒇒	kunin	4
+𒇓	esirha	1
+𒇓	esirhia	1
+𒇔	niginv	1
+𒇕	gigir3	2
+𒇖	akan3	1
+𒇖	akkan3	1
+𒇖	elamkuf2	4
+𒇖	ellamkuf2	4
+𒇗	bara9	3
+𒇗	irib2	1
+𒇗	para9	2
+𒇙	bara6	6
+𒇙	men4	3
+𒇙	para6	5
+𒇚	muffagana	2
+𒇛	udub	3
+𒇜	ferimsur	1
+𒇜	ferinsur	1
+𒇝	mev	1
+𒇝	sagduduv	1
+𒇞	me9	3
+𒇞	muffagana2	1
+𒇞	sagdudu	2
+𒇟	fu5	12
+𒇟	fuf5	3
+𒇠	fu6	11
+𒇠	fuf6	2
+𒇡	bu14	4
+𒇡	bul5	2
+𒇡	buru16	2
+𒇡	car	2
+𒇡	cara	1
+𒇡	ferim2	2
+𒇡	sar6	4
+𒇡	sur8	7
+𒇡	zal2	2
+𒇡	zar	7
+𒇡	zara	4
+𒇡	zarih	1
+𒇡	zur4	3
+𒇢	sidugav	1
+𒇣	bara8	4
+𒇣	fara3	6
+𒇣	furu2	4
+𒇣	furun2	5
+𒇣	ninmuf	1
+𒇣	para8	3
+𒇤	fedur	1
+𒇥	bu4	14
+𒇥	bu6	12
+𒇥	dul2	10
+𒇥	gala3	9
+𒇥	gigir2	3
+𒇥	gigira2	1
+𒇥	hab2	1
+𒇥	hap2	1
+𒇥	kala3	5
+𒇥	pu2	5
+𒇥	tukurv	1
+𒇥	tul2	6
+𒇥	ub4	4
+𒇥	xul	2
+𒇦	ablal3	2
+𒇦	amah	1
+𒇦	bugin4	1
+𒇦	bunin4	2
+𒇦	humuh	1
+𒇦	umah	2
+𒇦	umuh	1
+𒇦	umun5	9
+𒇧	bu5	13
+𒇧	bul	6
+𒇧	bur10	15
+𒇧	buruv	1
+𒇧	nenna2	1
+𒇧	nenni2	2
+𒇧	ninna2	2
+𒇧	ninni4	6
+𒇧	ninnim4	3
+𒇧	ninnuv	1
+𒇧	nussu	1
+𒇧	pul	3
+𒇧	tu13	14
+𒇧	tug4	3
+𒇧	tuk4	3
+𒇧	tuku4	3
+𒇧	zansur	1
+𒇧𒇧	bu5bu5	2
+𒇧𒇧	bubbu	1
+𒇧𒇧	bubuv	1
+𒇧𒇧	nenna	2
+𒇧𒇧	nenni	3
+𒇧𒇧	nin7	4
+𒇧𒇧	ninna	3
+𒇧𒇧	ninnu2	2
+𒇧𒇧	tutke	1
+𒇧𒇧	tutki	1
+𒇧𒇧	tutku	1
+𒇨	ufera	1
+𒇨	uferi	1
+𒇨	ugra	1
+𒇨	ugri	1
+𒇩	umun12	2
+𒇩	umuna12	2
+𒇪	nigin11	2
+𒇪	nimenv	1
+𒇫	buruv	1
+𒇫	gurun4	4
+𒇫	guruv	1
+𒇬	lagal	1
+𒇬	lagar	4
+𒇬	nagal	1
+𒇭	su7	14
+𒇭	sug8	3
+𒇭	sul4	2
+𒇭	sur12	3
+𒇭	sura12	2
+𒇮	bun	3
+𒇮	lugud4	1
+𒇮	suhirim	1
+𒇮	suhirin	1
+𒇯	du6	18
+𒇯	dul6	6
+𒇯	til2	9
+𒇯	tu21	6
+𒇯	tul5	4
+𒇯	xul3	1
+𒇯𒁺	e11	4
+𒇯𒁺	ed3	2
+𒇯𒁺	gigir4	1
+𒇯𒁽	e12	3
+𒇯𒁽	ed4	1
+𒇰	fumunda	1
+𒇰	fumunv	1
+𒇰	sumunda	1
+𒇱	lahfu	1
+𒇲	furuv	1
+𒇲	furv	1
+𒇲	la2	9
+𒇲	lal	5
+𒇲	luv	1
+𒇲	sur5	10
+𒇲	suru5	1
+𒇲	zur5	2
+𒇲	zuru5	3
+𒇲𒆕	la,u7	2
+𒇲𒆕	lal,u7	1
+𒇲𒆸	fur5	3
+𒇲𒆸	nanga2	5
+𒇲𒆸	nigin7	6
+𒇲𒆸	nimem3	1
+𒇲𒆸	surv	1
+𒇲𒆸	ufar4	1
+𒇲𒆸	ufur4	3
+𒇲𒆸	usar4	1
+𒇲𒆸	usur4	1
+𒇲𒉌	la,u6	3
+𒇲𒉌	lal,u6	2
+𒇲𒊬	nanga4	3
+𒇲𒊬	nigin9	4
+𒇲𒊬	nijin9	2
+𒇲𒊬	nimen5	2
+𒇲𒊬	ufar2	3
+𒇲𒊬	ufur2	5
+𒇲𒊬	usar2	3
+𒇳	kurnun	1
+𒇳	la,u	7
+𒇳	la5	6
+𒇳	lal,u	6
+𒇳	lal2	4
+𒇳	lalla	2
+𒇳	lallal	1
+𒇳	papnun	1
+𒇳𒀀	la,u5	4
+𒇳𒀀	lal,u5	3
+𒇳𒁺	uku2	4
+𒇳𒁺	ukur3	3
+𒇳𒁺𒁺	uku5	1
+𒇳𒁺𒁺	ukur4	2
+𒇳𒄬	halba4	3
+𒇳𒄬	halbi4	3
+𒇳𒄬	halbu4	2
+𒇳𒄬	halpiav	1
+𒇳𒄬	halpiv	1
+𒇳𒆕	la,u4	5
+𒇳𒆕	lal,u4	4
+𒇳𒆸	fur6	2
+𒇳𒆸	nanga	6
+𒇳𒆸	nigin5	8
+𒇳𒆸	nijin5	5
+𒇳𒆸	nimen	5
+𒇳𒆸	ufar3	2
+𒇳𒆸	ufur3	4
+𒇳𒆸	usar3	2
+𒇳𒉌	la,u3	6
+𒇳𒉌	lal,u3	5
+𒇳𒊬	fur4	4
+𒇳𒊬	nanga3	4
+𒇳𒊬	nigin8	5
+𒇳𒊬	nijin8	3
+𒇳𒊬	nimen4	3
+𒇳𒊬	ufar	4
+𒇳𒊬	ufur	6
+𒇳𒊬	usar	4
+𒇳𒊬	usur	2
+𒇳𒌆	surv	1
+𒇳𒌆	ufurv	1
+𒇳𒌋	la,uv	1
+𒇳𒍇	halba5	2
+𒇳𒍇	halbi5	2
+𒇳𒍇	halbu5	1
+𒇳𒍇	halpi	2
+𒇳𒍇	halpia	2
+𒇳𒍇	halpiav	1
+𒇴	efv	1
+𒇴	la12	1
+𒇴	lam	7
+𒇴	lama	3
+𒇴	lammav	1
+𒇴	lim3	3
+𒇴	lugv	1
+𒇴𒊕	fubav	1
+𒇵	arad3	1
+𒇵	ef22	2
+𒇵	efuv	1
+𒇵	if11	1
+𒇵	lam7	2
+𒇶	arata	1
+𒇶	aratta	1
+𒇶	araxa	1
+𒇶	furipak2	1
+𒇶	furippak2	1
+𒇶	furupak2	1
+𒇶	furuppak2	2
+𒇷	en3	7
+𒇷	gub2	4
+𒇷	gup2	2
+𒇷	le	7
+𒇷	li	11
+𒇷	ni8	4
+𒇷	nu9	6
+𒇸	il9	3
+𒇸	kurv	1
+𒇸	lil	8
+𒇸	sukuv	1
+𒇹	4difcvb	2
+𒇹	4difvb	2
+𒇹	arba	1
+𒇹	arrap	1
+𒇹	erba	1
+𒇹	erbe	1
+𒇹	lam4	4
+𒇹	lammu2	2
+𒇹	lim2	4
+𒇹	limmu2	5
+𒇹	limu2	4
+𒇺	del2	2
+𒇺	dili2	2
+𒇺	dilim2	4
+𒇺	li12	1
+𒇺	lif	1
+𒇺	lih4	1
+𒇺	lis	1
+𒇺	liz	1
+𒇺	mal4	2
+𒇻	eze	1
+𒇻	lu	11
+𒇻	lug	3
+𒇻	nu12	3
+𒇻	si6	17
+𒇻	udu	3
+𒇻𒂠𒃻𒆠	ugnimv	1
+𒇻𒆠𒆕	zarah2	2
+𒇻𒋢	fimafki	2
+𒇻𒋢𒀀	fimafki2	1
+𒇼	ad3	5
+𒇼	adda2	4
+𒇽	addav	1
+𒇽	duv	1
+𒇽	fa11	12
+𒇽	fagav	1
+𒇽	fajav	1
+𒇽	giriv	1
+𒇽	lu2	10
+𒇽	na6	4
+𒇽	ruh2	1
+𒇽𒁹	gal10	2
+𒇽𒁹	gala10	3
+𒇽𒂗	daparav	1
+𒇽𒇽	adaminv	1
+𒇽𒇽	gigamv	1
+𒇽𒇽	inbirv	1
+𒇽𒈨𒂗	daparu	1
+𒇽𒈨𒂗	saparu	1
+𒇾	dubal5	3
+𒇿	ad6	2
+𒇿	adav	1
+𒇿	adda	5
+𒇿	at6	1
+𒈀	erev	1
+𒈀	erv	1
+𒈀𒇲	efela	1
+𒈀𒇲	efelal	1
+𒈀𒇲	id	9
+𒈀𒇲	irv	1
+𒈁	er13	2
+𒈁	ere13	3
+𒈁	eri13	5
+𒈁	ir13	3
+𒈂	faga	2
+𒈂	faja	2
+𒈂	fe29	2
+𒈂	hef5	1
+𒈃	kama5	1
+𒈄	af	26
+𒈅	dubal3	4
+𒈇	zanabal2	2
+𒈈	dubal6	2
+𒈈	gurud2	1
+𒈉	zanabal	3
+𒈊	dinig3	1
+𒈊	eflug	1
+𒈊	har3	2
+𒈊	hara3	4
+𒈊	teflug	1
+𒈋	dinig2	2
+𒈌	du14	10
+𒈍	tallu	1
+𒈎	zanabal3	1
+𒈏	af	26
+𒈐	aflag7	1
+𒈐	azalag7	1
+𒈐	azlag7	1
+𒈐	dubal7	1
+𒈑	lil8	2
+𒈒	adamen	6
+𒈓	adamin	6
+𒈓	enbir	1
+𒈓	gigam	2
+𒈓	inbir	2
+𒈓	pagrav	1
+𒈓	urbigu3	1
+𒈓	urbingu3	1
+𒈔	daparav	1
+𒈔	kapara3	1
+𒈔	karafv	1
+𒈔	pagra3	2
+𒈕	ad	7
+𒈕	adv	1
+𒈕	dimv	1
+𒈕	ri9	3
+𒈕	rin5	2
+𒈕	ug8	2
+𒈕𒈾	arinav	1
+𒈖	gadv	1
+𒈖	gar5	12
+𒈖	gudv	1
+𒈖	gug2	6
+𒈖	kuk2	1
+𒈖	lu3	9
+𒈗	bifeba	3
+𒈗	bifebi	3
+𒈗	far3	17
+𒈗	farav	1
+𒈗	farra	1
+𒈗	farru	2
+𒈗	farrum	1
+𒈗	fugur	1
+𒈗	hanif2	2
+𒈗	kaffeba	3
+𒈗	kaffebi	3
+𒈗	lillan	1
+𒈗	lugal	1
+𒈗	lugala	1
+𒈗	nurili	1
+𒈗	nurra	1
+𒈗	rab3	3
+𒈗	sag4	9
+𒈗	saj4	3
+𒈗𒃵	dimv	1
+𒈗𒃶	dim9	6
+𒈗𒄰	dim11	4
+𒈘	adamen2	5
+𒈘	adamin2	5
+𒈘	dadrum	1
+𒈘	gug5	3
+𒈘	kukuv	1
+𒈙	adamenv	1
+𒈙	ev	1
+𒈙	gug5	3
+𒈚	dim3	12
+𒈛	fukal	1
+𒈛	fukkal	1
+𒈛	huluh	1
+𒈛	lah3	6
+𒈛	laha3	3
+𒈛	lih3	2
+𒈛	luh	2
+𒈛	luhu	1
+𒈛	nah	2
+𒈛	rah	3
+𒈛	rih	1
+𒈛	ruh	2
+𒈛	subur2	2
+𒈛	sugal7	1
+𒈛	sukal	1
+𒈛	sukkal	3
+𒈜	bah3	1
+𒈜	buh	2
+𒈜	dugav	1
+𒈜	dunga2	2
+𒈜	fatam	1
+𒈜	fattam	1
+𒈜	faxam	1
+𒈜	fe11	18
+𒈜	ilumer3	1
+𒈜	ka5	10
+𒈜	kufum2	4
+𒈜	lab2	1
+𒈜	leb	1
+𒈜	lep	1
+𒈜	lib	6
+𒈜	libi	1
+𒈜	lip	3
+𒈜	lu5	7
+𒈜	lub	1
+𒈜	lugv	1
+𒈜	lul	1
+𒈜	lulu	1
+𒈜	lup	1
+𒈜	nar	2
+𒈜	nari	1
+𒈜	pah	2
+𒈜	pan2	2
+𒈜	pih	1
+𒈜	puh	1
+𒈜	sar7	3
+𒈜	sulug	1
+𒈜	zulug	1
+𒈜𒀀	ka10	5
+𒈜𒁆	tegi2	1
+𒈜𒁆	tigi2	2
+𒈜𒁆	tigu2	1
+𒈝	eger5	2
+𒈝	egir5	2
+𒈝	ejir5	2
+𒈝	gamv	1
+𒈝	gu15	3
+𒈝	gud6	6
+𒈝	gum2	4
+𒈝	gumu	1
+𒈝	gun5	2
+𒈝	guz	3
+𒈝	hu5	2
+𒈝	hum	1
+𒈝	humu	1
+𒈝	hus	2
+𒈝	huz	1
+𒈝	kuc2	1
+𒈝	kujv	1
+𒈝	kunv	1
+𒈝	kus2	1
+𒈝	lamv	1
+𒈝	lu4	8
+𒈝	lum	4
+𒈝	luma	1
+𒈝	lumu	2
+𒈝	nim4	2
+𒈝	nu4	11
+𒈝	num2	2
+𒈝	qum3	2
+𒈝𒈝	gugumu	1
+𒈝𒈝	luhum	2
+𒈞	gum2gum2	1
+𒈞	gumgum	2
+𒈞𒁽	gum2gum2kaf4	1
+𒈞𒋙	guhfu2	1
+𒈞𒋙	gum2gum2fu2	1
+𒈞𒋙	gumgumfu	2
+𒈟	lugud3	2
+𒈠	ma	10
+𒈠	pef3	13
+𒈠	peffe	1
+𒈠	wa6	2
+𒈡	firv	1
+𒈢	durba	1
+𒈢	hafhur	1
+𒈣	huv	1
+𒈣	ma2	9
+𒈣𒅊	sur10	5
+𒈣𒅊	sura10	3
+𒈣𒅊	surru2	1
+𒈣𒅊	zur3	4
+𒈣𒆕	delluv	1
+𒈣𒆕	dilurv	1
+𒈣𒆕	dirgulv	1
+𒈣𒆕	targulv	1
+𒈣𒈮	dellu	2
+𒈣𒈮	dergul	1
+𒈣𒈮	dilu	1
+𒈣𒈮	dilur	2
+𒈣𒈮	dimgul	1
+𒈣𒈮	dirgul	2
+𒈣𒈮	durgul	1
+𒈣𒈮	targul	2
+𒈤	al6	3
+𒈤	futur	1
+𒈤	mah	3
+𒈤	maha	2
+𒈤	meh	1
+𒈤	mih	1
+𒈥	gar7	10
+𒈥	jar7	2
+𒈥	mar	4
+𒈥	mara	2
+𒈥	war2	3
+𒈥𒌅	amurrum	1
+𒈦	12dif	4
+𒈦	12difc	4
+𒈦	ba7	9
+𒈦	baf	1
+𒈦	ma7	4
+𒈦	mac	1
+𒈦	maf	4
+𒈦	mafa	1
+𒈦	mao	1
+𒈦	mas	1
+𒈦	naf	1
+𒈦	sa9	14
+𒈦	til9	2
+𒈦	waf	1
+𒈦	zipah	3
+𒈦𒂗𒆕	mafda2	3
+𒈦𒄘𒃼	dal2	3
+𒈦𒄘𒃼	dalla	3
+𒈦𒆕	mafda	4
+𒈦𒆕𒂗	mafda3	2
+𒈦𒈫	mafmin	1
+𒈦𒈫	sagmin	2
+𒈦𒈫	sajmin	2
+𒈦𒉺	maf3	2
+𒈦𒌋	gidim2	4
+𒈦𒌋	giguru2	2
+𒈦𒌋𒌋	mafmin	1
+𒈦𒌋𒌋	sagman	1
+𒈦𒌋𒌋	sagmin	2
+𒈦𒌋𒌋	sajgidim	1
+𒈦𒌋𒌋	sajman	1
+𒈦𒌋𒌋	sajmin	2
+𒈧	kun8	4
+𒈧	maf2	3
+𒈧	mafaku	1
+𒈧	maz0	2
+𒈧	maz2	1
+𒈨	ba13	4
+𒈨	def4	2
+𒈨	dif4	18
+𒈨	fab4	3
+𒈨	feb	2
+𒈨	fep	1
+𒈨	fib	5
+𒈨	fip	3
+𒈨	galv	1
+𒈨	gav	1
+𒈨	gev	1
+𒈨	ifib	1
+𒈨	isib	1
+𒈨	ma6	5
+𒈨	me	11
+𒈨	mef2	3
+𒈨	men2	5
+𒈨	mi3	4
+𒈨	sep	1
+𒈨	sib	3
+𒈨	sip	4
+𒈨	tuba	4
+𒈨𒀭𒊺𒉀	kurku	2
+𒈨𒉣𒋳	gafamv	1
+𒈨𒌍	ef17	7
+𒈨𒌍	mef	4
+𒈨𒌍	mes3	1
+𒈨𒌍	mif2	3
+𒈨𒌍	wif	1
+𒈩	dubv	1
+𒈩	kifib	3
+𒈩	mef3	2
+𒈩	mes	3
+𒈩	mesa	1
+𒈩	mesi	1
+𒈩	mez	1
+𒈩	mic	1
+𒈩	mif	4
+𒈩	mis	1
+𒈩	red	1
+𒈩	ret	1
+𒈩	rid	1
+𒈩	rit	2
+𒈩	rix	1
+𒈩𒊒	rig11	3
+𒈪	cil2	3
+𒈪	dugud2	1
+𒈪	ga12	4
+𒈪	ge6	21
+𒈪	gi6	12
+𒈪	gig2	3
+𒈪	giggi	1
+𒈪	gigi2	1
+𒈪	gikki	1
+𒈪	je6	3
+𒈪	ji6	3
+𒈪	ku10	8
+𒈪	ku10ku10	2
+𒈪	kukku5	1
+𒈪	kuku5	4
+𒈪	me2	10
+𒈪	mi	6
+𒈪	muf9	2
+𒈪	mufi	1
+𒈪	mufu	1
+𒈪	sil4	8
+𒈪	suv	1
+𒈪	wi4	2
+𒈪𒈪	kukku2	4
+𒈪𒈪	kukkug2	1
+𒈪𒈾𒀊𒌋𒄞	futumv	1
+𒈪𒉭	ge17	10
+𒈪𒉭	gi17	4
+𒈪𒉭	gib3	1
+𒈪𒉭	gig	4
+𒈪𒉭	kij	2
+𒈪𒉭	kik	1
+𒈪𒉭	qiq	1
+𒈪𒉭	simv	1
+𒈫	2dif	16
+𒈫	2difc	17
+𒈫	fin2	2
+𒈫	fina	1
+𒈫	menv	1
+𒈫	min	7
+𒈫	mina	2
+𒈬	fad2	1
+𒈬	fu10	9
+𒈬	fum3	3
+𒈬	fumu	3
+𒈬	gu10	7
+𒈬	i14	4
+𒈬	ia5	5
+𒈬	ju10	1
+𒈬	mehida	1
+𒈬	mehidi	1
+𒈬	mehidu	1
+𒈬	mu	14
+𒈬	muhaldim	1
+𒈬	muhaldima	1
+𒈬	suh7	3
+𒈬	tah3	1
+𒈬	tuh3	1
+𒈬	wu4	2
+𒈬𒁍	mudra6	2
+𒈬𒁍	mudru6	1
+𒈬𒁍	munzerv	1
+𒈬𒈨𒌋𒌋𒌋	fumati	1
+𒈬𒈨𒌋𒌋𒌋	fuwati	1
+𒈬𒍑𒌆𒉿	muftu2	1
+𒈬𒍑𒌆𒉿	muftug2	1
+𒈭	dah	1
+𒈭	tah	3
+𒈭	taha	1
+𒈭	tuh2	2
+𒈭	xah	2
+𒈮	buk	1
+𒈮	fuk2	3
+𒈮	gaggim	1
+𒈮	gagim	1
+𒈮	gakim	1
+𒈮	guggim	1
+𒈮	gugim	1
+𒈮	gukim	1
+𒈮	mug	2
+𒈮	muga	1
+𒈮	muguv	1
+𒈮	muk	3
+𒈮	muq	1
+𒈮	puk	1
+𒈮	uttu4	4
+𒈮	wuk	1
+𒈯	uttu4	4
+𒈯	uxu4	3
+𒈯	zadim	1
+𒈰	fub4	6
+𒈰	munfub	2
+𒈰	munsub	5
+𒈰	musub	4
+𒈰	sub5	4
+𒈰	sumur3	2
+𒈱	eger6	1
+𒈱	egir6	1
+𒈱	ejir6	1
+𒈱	lumv	1
+𒈱	mur7	4
+𒈱	mur8	3
+𒈱	murgu2	2
+𒈲	cer	1
+𒈲	cir	1
+𒈲	cur2	1
+𒈲	fahan2	2
+𒈲	fer10	2
+𒈲	ferah	1
+𒈲	fir10	2
+𒈲	fubav	1
+𒈲	imdudu	1
+𒈲	irhan	1
+𒈲	muf	10
+𒈲	mus	1
+𒈲	muz	1
+𒈲	nerah	1
+𒈲	nirah	1
+𒈲	sahan	1
+𒈲	uludi	1
+𒈲	uluki	1
+𒈲	wuf	1
+𒈲	zer3	2
+𒈲	zir3	2
+𒈲𒊭	fubav	1
+𒈳	fev	1
+𒈵	fev	1
+𒈶𒀀𒈾	arinav	1
+𒈷	arinav	1
+𒈸	kunigara4	2
+𒈸	mufdama2	1
+𒈸	mufkuv	1
+𒈸	mufv	1
+𒈸	re8	3
+𒈸	ri8	4
+𒈸	rin4	3
+𒈸𒀀𒈾	arina	2
+𒈸𒀀𒈾	erina8	1
+𒈸𒀀𒈾	irina	1
+𒈹	ennin	1
+𒈹	fe23	8
+𒈹	fed12	7
+𒈹	fuba4	3
+𒈹	gafaananna	1
+𒈹	iftar	1
+𒈹	inana	1
+𒈹	inanna	1
+𒈹	inini	1
+𒈹	innana	1
+𒈹	innin	1
+𒈹	mim2	3
+𒈹	muf3	8
+𒈹	mufku	2
+𒈹	nin2	9
+𒈹	ninni6	4
+𒈹	sar5	5
+𒈹	se27	2
+𒈹	sed6	3
+𒈹	sedi6	2
+𒈹	suba4	1
+𒈹	suh10	2
+𒈹	suku6	2
+𒈹	sukud3	1
+𒈹	sukuf	1
+𒈹	sus2	2
+𒈹	susbu4	1
+𒈹	suz2	1
+𒈹	zanaru	2
+𒈹	zannaru	3
+𒈹𒀊	sugal5	3
+𒈹𒀊	zabala5	3
+𒈹𒀊	zabalam5	2
+𒈹𒀕	sugal3	5
+𒈹𒀕	zabala3	5
+𒈹𒀕	zabalam3	4
+𒈹𒀕𒍝	zabalav	1
+𒈹𒁍	susbu3	2
+𒈹𒁍	suzbu3	1
+𒈹𒁲	amagiv	1
+𒈹𒁲	fe17	13
+𒈹𒁲	fed10	8
+𒈹𒁲	halbav	1
+𒈹𒁲	halbiv	1
+𒈹𒁲	mabiv	1
+𒈹𒁲	mammiv	1
+𒈹𒁲	se25	3
+𒈹𒁲	sed4	4
+𒈹𒁲	sedi4	3
+𒈹𒂞	fufin	1
+𒈹𒂞	fufina	1
+𒈹𒂞	fufinak	2
+𒈹𒂞	fufum	1
+𒈹𒂞	infufinak	1
+𒈹𒂞	susan	1
+𒈹𒍝	fuba3	4
+𒈹𒍝	namri	1
+𒈹𒍝	suba3	2
+𒈹𒍝	subv	1
+𒈹𒍝𒀕	sugal4	4
+𒈹𒍝𒀕	zabala4	4
+𒈹𒍝𒀕	zabalam4	3
+𒈽	fe24	7
+𒈽	fed13	6
+𒈽	fufinakv	1
+𒈽	fuh	2
+𒈽	fukv	1
+𒈽	fusbu	1
+𒈽	muf2	9
+𒈽	se28	1
+𒈽	sed7	2
+𒈽	sedi7	1
+𒈽	sih4	2
+𒈽	su10	11
+𒈽	sufbu	1
+𒈽	suh	9
+𒈽	suku5	3
+𒈽	sukud2	2
+𒈽	sus	3
+𒈽	susbu2	3
+𒈽	suz	2
+𒈽	suzbu2	2
+𒈽	tifpak	1
+𒈽𒁍	susbu	4
+𒈽𒁍	suzbu	3
+𒈽𒋠𒇴	fufuv	1
+𒈾	aniku	1
+𒈾	na	9
+𒈾	ne6	3
+𒈾	nu8	7
+𒈾𒊒	hurim	1
+𒈾𒊒	hurin	2
+𒈿	daramv	1
+𒈿	fev	1
+𒈿	na2	8
+𒈿	nad3	1
+𒈿	ne7	2
+𒈿	nu2	13
+𒈿	nud	1
+𒈿	timuav	1
+𒉀	eref2	4
+𒉀	erif2	4
+𒉀	hilib2	1
+𒉀	naga	4
+𒉀	naja	3
+𒉀	nak2	1
+𒉀	nama	1
+𒉀	nanga6	1
+𒉀	nidaba2	1
+𒉀	nisaba2	1
+𒉀	te3	8
+𒉀	teme	2
+𒉀	tu22	5
+𒉀	ugav	1
+𒉁	teme2	1
+𒉂	tu23	4
+𒉃	dalhamun7	2
+𒉃	hamun	1
+𒉄	alla	1
+𒉄	bulug4	2
+𒉄	e10	5
+𒉄	haia	1
+𒉄	haya	1
+𒉄	ildumv	1
+𒉄	illa	1
+𒉄	lamga	1
+𒉄	nagar	2
+𒉄	nagara	1
+𒉄	niminv	1
+𒉄𒁍	ildu3	2
+𒉄𒁍	ildum3	2
+𒉄𒁍	ilduma3	1
+𒉄𒁍	ildumma3	1
+𒉄𒍞	tugul	1
+𒉄𒍞	tuhul	1
+𒉆	bir5	6
+𒉆	biv	1
+𒉆	fam4	2
+𒉆	fen3	4
+𒉆	fim2	1
+𒉆	na7	3
+𒉆	nam	5
+𒉆	oim2	1
+𒉆	pir6	1
+𒉆	si13	12
+𒉆	sim	6
+𒉆	sin2	3
+𒉆𒂗	pala2	3
+𒉆𒈗	pala	4
+𒉆𒊩𒌆	pala3	2
+𒉆𒋢	rug2	1
+𒉇	nam2	4
+𒉈	bar7	3
+𒉈	barav	1
+𒉈	be7	1
+𒉈	bel	2
+𒉈	bi2	8
+𒉈	bil	5
+𒉈	bila	1
+𒉈	bili	1
+𒉈	bir9	2
+𒉈	cah	2
+𒉈	ceh2	1
+𒉈	de3	7
+𒉈	di7	5
+𒉈	didalv	1
+𒉈	du17	7
+𒉈	farv	11
+𒉈	fe6	23
+𒉈	feg6	10
+𒉈	fej6	4
+𒉈	femv	1
+𒉈	ge9	18
+𒉈	gi9	9
+𒉈	gibil4	5
+𒉈	gir10	10
+𒉈	gum3	3
+𒉈	ibbiv	1
+𒉈	izi	2
+𒉈	izu	1
+𒉈	ku16	2
+𒉈	kum2	4
+𒉈	kun9	3
+𒉈	lam2	6
+𒉈	lama2	2
+𒉈	le9	2
+𒉈	lem4	1
+𒉈	li9	4
+𒉈	lim4	2
+𒉈	ne	8
+𒉈	ni5	7
+𒉈	nunv	1
+𒉈	pe5	1
+𒉈	pel	3
+𒉈	pi5	3
+𒉈	pil	6
+𒉈	qum2	3
+𒉈	te4	7
+𒉈	ti9	1
+𒉈	xe3	4
+𒉈	xi5	1
+𒉈	zah	4
+𒉈	ziv	1
+𒉈𒄀	env	1
+𒉈𒄀	gibil6	3
+𒉈𒄀	gir18	2
+𒉈𒄀	gira3	1
+𒉈𒄀	girra	1
+𒉈𒊒	erim2	7
+𒉈𒊒	erima2	1
+𒉈𒊒	erin7	2
+𒉈𒊒	nerim	1
+𒉈𒊒	neru	1
+𒉈𒊒	rim3	4
+𒉈𒊒	rum2	2
+𒉈𒋛𒀀	dubv	1
+𒉈𒋛𒀀	ganzer2	3
+𒉈𒋛𒀀	ganzir2	2
+𒉈𒋛𒀀	udub3	1
+𒉈𒋜	lisi	1
+𒉈𒋜	lisin	1
+𒉉	ef13	11
+𒉉	enten	1
+𒉉	entena	1
+𒉊	ef12	12
+𒉊	emef2	1
+𒉋	bel2	1
+𒉋	bi5	5
+𒉋	bil2	4
+𒉋	ge10	17
+𒉋	gi10	8
+𒉋	gibil	8
+𒉋	gibila	1
+𒉋	ne8	1
+𒉋	pel2	2
+𒉋	pil2	5
+𒉌	,a5	1
+𒉌	be3	5
+𒉌	bu16	2
+𒉌	cal	1
+𒉌	dev	1
+𒉌	dig	1
+𒉌	digi	1
+𒉌	dik	1
+𒉌	diq	1
+𒉌	fal3	1
+𒉌	famnu	1
+𒉌	far8	12
+𒉌	gamar	1
+𒉌	gub4	2
+𒉌	gur13	10
+𒉌	hav	1
+𒉌	i3	13
+𒉌	ia3	7
+𒉌	iliv	1
+𒉌	le2	6
+𒉌	li2	10
+𒉌	libv	1
+𒉌	lid2	2
+𒉌	mu5	10
+𒉌	ne2	7
+𒉌	ni	11
+𒉌	sal3	2
+𒉌	sar3	7
+𒉌	suf2	3
+𒉌	sul2	4
+𒉌	tik2	1
+𒉌	tiq2	1
+𒉌	uv	10
+𒉌	ya3	4
+𒉌	zagga	2
+𒉌	zaja	1
+𒉌	zal	3
+𒉌	zala	2
+𒉌	zalli	1
+𒉌	zanga	1
+𒉌	zar2	6
+𒉌𒄑	par4	3
+𒉌𒄑	para4	7
+𒉌𒇻	libv	1
+𒉌𒉌	ili	6
+𒉌𒌇	delmun	1
+𒉌𒌇	dilmun	2
+𒉌𒌇	dilmuna	1
+𒉌𒌇	telmun	1
+𒉌𒌇	tilmun	1
+𒉌𒌓	abnu	1
+𒉌𒌓	atumv	1
+𒉌𒌓	bar4	6
+𒉌𒌓	dag3	4
+𒉌𒌓	dak3	1
+𒉌𒌓	daq3	2
+𒉌𒌓	i4	12
+𒉌𒌓	ia4	6
+𒉌𒌓	na4	6
+𒉌𒌓	tak3	2
+𒉌𒌓	taq3	1
+𒉌𒌓	ya4	3
+𒉌𒌓	za2	6
+𒉌𒌓𒂗	enna	1
+𒉌𒌓𒅎	enaqa	1
+𒉌𒌓𒆠	atum	2
+𒉎	me10	2
+𒉎	ni2	10
+𒉏	alamav	1
+𒉏	deh3	1
+𒉏	dehi3	2
+𒉏	dih3	1
+𒉏	dihi3	1
+𒉏	elam	1
+𒉏	elama	1
+𒉏	elamu	1
+𒉏	enim2	1
+𒉏	nam3	3
+𒉏	nem	1
+𒉏	ni7	5
+𒉏	nim	5
+𒉏	nima	1
+𒉏	nu3	12
+𒉏	num	3
+𒉏	rum3	1
+𒉏	tehe3	1
+𒉏	tehi3	2
+𒉏	tu8	19
+𒉏	tum4	9
+𒉏	tumu4	1
+𒉐	kuv	1
+𒉐	tu25	2
+𒉐	tum3	10
+𒉐	tumu3	2
+𒉑	kir7	9
+𒉑	tum11	4
+𒉒	gur9	14
+𒉒	inda	5
+𒉒	nida2	1
+𒉒	ninda2	3
+𒉓	fam3	3
+𒉓	fan	2
+𒉓	samv	1
+𒉓	san3	1
+𒉓	sav	1
+𒉔	indagarav	1
+𒉕	sav	1
+𒉖	indagara	2
+𒉖	indagra	1
+𒉗	nindamekar	1
+𒉘	ag2	3
+𒉘	aga2	2
+𒉘	aj2	2
+𒉘	aka2	3
+𒉘	am2	7
+𒉘	eg3	1
+𒉘	ej3	1
+𒉘	em3	3
+𒉘	ig3	1
+𒉘	ij3	1
+𒉘	im3	3
+𒉘	ram	3
+𒉘	rama	1
+𒉘	ugv	1
+𒉚	agv	1
+𒉚	fam2	4
+𒉚	sa10	13
+𒉚	sam2	2
+𒉚𒀀	famv	1
+𒉚𒀀	samv	1
+𒉚𒀀	sav	1
+𒉚𒀀𒀭	famv	1
+𒉚𒀀𒀭	samv	1
+𒉚𒀀𒀭	sav	1
+𒉛	famv	1
+𒉛	samv	1
+𒉛	sav	1
+𒉜	sav	1
+𒉝	sav	1
+𒉞	muru11	4
+𒉞	murum11	2
+𒉞	ubudil	1
+𒉞	ubudili	1
+𒉞	ufbar6	3
+𒉞	ufbur6	2
+𒉞	ugudil	1
+𒉞	ugudili	1
+𒉞	ur7	9
+𒉞	uru6	15
+𒉞	urum	10
+𒉟	suhuf2	2
+𒉠	mur2	7
+𒉠	muri	1
+𒉠	muru2	10
+𒉠	murub4	4
+𒉠	nesag	3
+𒉠	nesaj	3
+𒉠	nisag	3
+𒉠	nisaj	3
+𒉠	sag5	8
+𒉠	saj5	2
+𒉠	sav	1
+𒉠	zag3	2
+𒉠	zaj3	2
+𒉠	zav	1
+𒉡	fir5	6
+𒉡	la3	8
+𒉡	nu	14
+𒉡	sarv	1
+𒉡	sir5	1
+𒉡	surv	1
+𒉡	ul2	9
+𒉢	duri	2
+𒉢	enfab	1
+𒉢	gefnu	2
+𒉢	gifnu	2
+𒉢	jefnuv	1
+𒉢	nu11	4
+𒉢	numv	1
+𒉢	nurv	1
+𒉢	pil6	2
+𒉢	sakarv	1
+𒉢	sudv	1
+𒉢𒁓	bur4	19
+𒉢𒁓	buru4	10
+𒉢𒁓	gasv	1
+𒉢𒁓	ugav	1
+𒉢𒁓𒆷	lagaf	1
+𒉢𒁓𒆷	lagafa	1
+𒉢𒁓𒆷	lagas	1
+𒉢𒁓𒆷	lagasa	1
+𒉢𒄑	jefnu	4
+𒉢𒄑	jifnu	2
+𒉢𒅕	buru15	3
+𒉢𒅕	gefnu2	1
+𒉢𒅕	gifnu2	1
+𒉢𒅕	jefnu2	3
+𒉢𒅕	jifnu2	1
+𒉢𒅕	sirru	1
+𒉣	abv	1
+𒉣	agargarav	1
+𒉣	cil	4
+𒉣	dabav	1
+𒉣	dabv	1
+𒉣	erida	2
+𒉣	eridu	1
+𒉣	eridug	1
+𒉣	eriduga	1
+𒉣	gar6	11
+𒉣	gara6	6
+𒉣	li11	2
+𒉣	nu6	9
+𒉣	nujv	1
+𒉣	nun	4
+𒉣	nuna	1
+𒉣	nunun	1
+𒉣	rabv	1
+𒉣	ri	11
+𒉣	sil2	10
+𒉣	za4	4
+𒉣	zalv	1
+𒉣	zel	1
+𒉣	zil	4
+𒉣𒇬	filamv	1
+𒉣𒇬	furumv	1
+𒉣𒇬	immalv	1
+𒉣𒇬	malv	1
+𒉣𒇬	surum	1
+𒉣𒇬	tur3	6
+𒉣𒈨	abgal	1
+𒉣𒈨𒁺	abrig	1
+𒉣𒈨𒋳	gafam	2
+𒉣𒈨𒋳	gaffu	1
+𒉣𒊺	kifi12	7
+𒉣𒊺	zi	7
+𒉤	gagav	1
+𒉤	galgav	1
+𒉤	jalgav	1
+𒉦	arhuf2	6
+𒉦	arhus2	1
+𒉦	fallam	1
+𒉦	filam	2
+𒉦	filav	1
+𒉦	immal2	3
+𒉦	uf5	12
+𒉧	akarv	1
+𒉨	rig	11
+𒉩	agargara	2
+𒉩	garv	1
+𒉩	nappilu	1
+𒉩𒆠	gur19	4
+𒉩𒆠	guru19	4
+𒉩𒆠	gurud	2
+𒉩𒆠	kur11	5
+𒉩𒆠	kuru11	3
+𒉩𒆠	kurud	1
+𒉩𒆠	kuruda	1
+𒉩𒆠	nunpe	1
+𒉩𒆠	zilpe	1
+𒉩𒊺	zi	7
+𒉪	fer7	4
+𒉪	nar3	1
+𒉪	narav	1
+𒉪	nenerv	1
+𒉪	ner	1
+𒉪	ninir	1
+𒉪	nir	8
+𒉪	nira	3
+𒉪	nur	2
+𒉪	ri5	7
+𒉪	tirv	1
+𒉫	adamen4	3
+𒉫	adamin4	3
+𒉫	eribura	1
+𒉫	fed3	12
+𒉫	feffed	3
+𒉫	fid3	2
+𒉫	iribura	1
+𒉫	liri6	3
+𒉫	liru6	3
+𒉫	lirum6	4
+𒉫	urgilim	1
+𒉬	akar	2
+𒉬	ega2	1
+𒉭	di	11
+𒉭	gida	3
+𒉭	huburv	1
+𒉭	mudv	1
+𒉭	nunu	1
+𒉭	nunus	2
+𒉭	nunuz	1
+𒉭	nus	1
+𒉭	nuz	1
+𒉭	pel5	1
+𒉭	sug9	2
+𒉭𒀖	nisagga	1
+𒉭𒁶	nigi3	2
+𒉭𒆨	nisaga	1
+𒉮	fakan5	3
+𒉮	saman5	2
+𒉮	usan3	4
+𒉮	usan3sur5	1
+𒉮	usanduv	1
+𒉮	usansuruv	1
+𒉮	usun	1
+𒉮	uzunv	1
+𒉯	harav	1
+𒉯	hubur	2
+𒉯	mud3	7
+𒉯	pihu2	5
+𒉰	lahtan5	2
+𒉱	usagv	1
+𒉱	usanv	1
+𒉲	pihu6	2
+𒉳	mud8	2
+𒉴	lahtan	6
+𒉴	lahtav	1
+𒉴	mudv	1
+𒉴	usagv	1
+𒉵	lahtan4	3
+𒉶	lahtan2	5
+𒉷	harubv	1
+𒉸	harav	1
+𒉹	lahtan3	4
+𒉺	addirv	1
+𒉺	ari3	3
+𒉺	aru	1
+𒉺	ba2	14
+𒉺	dur6	7
+𒉺	duru6	3
+𒉺	endur	1
+𒉺	fag3	5
+𒉺	fullat2	1
+𒉺	geftara	1
+𒉺	gidar	1
+𒉺	gidirv	1
+𒉺	gidri	1
+𒉺	gidru	1
+𒉺	gifturu	1
+𒉺	hac2	1
+𒉺	had	4
+𒉺	hanif3	1
+𒉺	has2	1
+𒉺	hat	1
+𒉺	hata	1
+𒉺	hax	1
+𒉺	haz2	1
+𒉺	hendur	1
+𒉺	hud	4
+𒉺	jedar	1
+𒉺	jedru	1
+𒉺	jefturu	1
+𒉺	jidri	1
+𒉺	jidru	1
+𒉺	kumv	1
+𒉺	kun2	8
+𒉺	lar	1
+𒉺	lu9	3
+𒉺	lug2	2
+𒉺	luj2	1
+𒉺	lun	1
+𒉺	maf4	1
+𒉺	midra	1
+𒉺	mu6	9
+𒉺	mua	1
+𒉺	muati	1
+𒉺	muatu	1
+𒉺	mudru	6
+𒉺	munsubv	1
+𒉺	muwa	1
+𒉺	muwati	1
+𒉺	muya	1
+𒉺	muyati	1
+𒉺	pa	12
+𒉺	sag3	10
+𒉺	sak3	2
+𒉺	seg3	14
+𒉺	si29	2
+𒉺	sig3	15
+𒉺	sigga2	1
+𒉺	siqqav	1
+𒉺	sullat2	1
+𒉺	ugula	1
+𒉺	ugulu	1
+𒉺	uv	10
+𒉺	zag2	3
+𒉺	zak2	1
+𒉺	zaq2	2
+𒉺𒀠	fabra	2
+𒉺𒀠	fapra	2
+𒉺𒀭	billuda	1
+𒉺𒀭	billudu	1
+𒉺𒀭	biluda	1
+𒉺𒀭	garza	2
+𒉺𒀭	garzu	1
+𒉺𒀭	jarza	2
+𒉺𒀭	jarzu	1
+𒉺𒀭	kuf4	8
+𒉺𒁖	gabar	2
+𒉺𒁖	kabar	2
+𒉺𒁖	kapar	1
+𒉺𒁖	nagada	1
+𒉺𒁖	rig10	4
+𒉺𒁖	ririg	1
+𒉺𒁖	udul11	2
+𒉺𒁖	udul9	4
+𒉺𒁖	utul11	3
+𒉺𒁖	utul9	5
+𒉺𒁺	mafkim3	1
+𒉺𒁼	mafkim2	2
+𒉺𒁽	barim	2
+𒉺𒁽	mafkim	3
+𒉺𒁽	parim	1
+𒉺𒂅	hursag	1
+𒉺𒂅	hursaj	1
+𒉺𒂍	fabra2	1
+𒉺𒂍	fapra2	1
+𒉺𒂷	luga	1
+𒉺𒂷	luja	1
+𒉺𒃶	sag2	11
+𒉺𒃶	seg11	6
+𒉺𒃶	sig11	7
+𒉺𒃶	sikiv	1
+𒉺𒄀	zigv	1
+𒉺𒄝	munsubv	1
+𒉺𒄸	rig8	6
+𒉺𒄸𒁺	rig7	7
+𒉺𒅁	fab	6
+𒉺𒅁	faba	1
+𒉺𒅁	fap	4
+𒉺𒅁	fib3	2
+𒉺𒅁	fip3	1
+𒉺𒅁	fub3	7
+𒉺𒅁	fup3	1
+𒉺𒅁	hamanzer	2
+𒉺𒅁	sab	1
+𒉺𒅁	sap	3
+𒉺𒅁	sip4	1
+𒉺𒅁	sipa2	1
+𒉺𒆕	hudbu	1
+𒉺𒆕	hutpu	1
+𒉺𒇻	fab5	2
+𒉺𒇻	fap5	2
+𒉺𒇻	nufka2	1
+𒉺𒇻	nufku2	1
+𒉺𒇻	nuska2	1
+𒉺𒇻	nusku2	1
+𒉺𒇻	re,e	1
+𒉺𒇻	re,i	1
+𒉺𒇻	re,u	1
+𒉺𒇻	sap3	1
+𒉺𒇻	sib2	2
+𒉺𒇻	siba	1
+𒉺𒇻	sibad	1
+𒉺𒇻	sip2	3
+𒉺𒇻	sipa	2
+𒉺𒇻	sipad	1
+𒉺𒇻	zip3	1
+𒉺𒈗	garza2	1
+𒉺𒈗	girza	1
+𒉺𒈗	jarza2	1
+𒉺𒈨𒌋𒌋𒌋	ari5	2
+𒉺𒉣𒇬	udulv	1
+𒉺𒊷	erida2	1
+𒉺𒊷	erimv	1
+𒉺𒊷	fanga7	1
+𒉺𒊷	gangud	1
+𒉺𒊷	tidimv	1
+𒉺𒊺	ifin	1
+𒉺𒊺	isin	3
+𒉺𒋢	tertu	1
+𒉺𒋤𒂖	sugv	1
+𒉺𒋼	en5	5
+𒉺𒋼	ninv	1
+𒉺𒋼𒋛	ensag	1
+𒉺𒋼𒋛	ensi2	3
+𒉺𒋼𒋛	ensik	1
+𒉺𒋼𒋛𒃻	ensiv	1
+𒉺𒌆	enfada	1
+𒉺𒌆	enfadu	1
+𒉺𒌆	nufka	2
+𒉺𒌆	nuska	2
+𒉺𒌆	nusku	2
+𒉺𒌇𒁺	rigv	1
+𒉺𒍇	suliliv	1
+𒉺𒍇	zililiv	1
+𒉺𒍇	zilulu	1
+𒉺𒍜	dud	2
+𒉺𒍜	duda	1
+𒉺𒍜	duduv	1
+𒉺𒍜	dunda	1
+𒉺𒍜	tud2	1
+𒉺𒍜	tudu	1
+𒉺𒍜	tunda	1
+𒉻	bad2	5
+𒉻	bat2	3
+𒉻	bu15	3
+𒉻	fug	1
+𒉻	fuk	4
+𒉻	fuku	1
+𒉻	fukun3	1
+𒉻	fukur2	1
+𒉻	fuq	1
+𒉻	futug	2
+𒉻	kur6	9
+𒉻	kurum6	3
+𒉻	kurummav	1
+𒉻	pad	6
+𒉻	pada	1
+𒉻	pat	2
+𒉻	pata	1
+𒉻	pav	1
+𒉻	pax	2
+𒉻𒀭𒈹	nidba	2
+𒉻𒀭𒈹	nindaba	2
+𒉻𒀭𒈹	ninni7	3
+𒉻𒀭𒈹	ninnim7	2
+𒉻𒀭𒈽	nindabav	1
+𒉻𒈹	nidba2	1
+𒉻𒈹	nindabav	1
+𒉻𒈹	ninnimv	1
+𒉻𒈹	ninniv	1
+𒉼	ba10	6
+𒉼	ban	13
+𒉼	bana	1
+𒉼	pan	3
+𒉼	pana	2
+𒉼	tir5	2
+𒉽	aha3	1
+𒉽	ba14	3
+𒉽	bab	2
+𒉽	bap	1
+𒉽	gur12	11
+𒉽	kur2	13
+𒉽	kuru2	7
+𒉽	munuv	1
+𒉽	pa4	9
+𒉽	pab	1
+𒉽	pap	1
+𒉽	qur4	2
+𒉽𒂊	pa5	8
+𒉽𒂊	pad5	2
+𒉽𒄬	puf2	3
+𒉽𒅊	isima	1
+𒉽𒅊	isimu	4
+𒉽𒅊	isimud	2
+𒉽𒅊	papugur2	1
+𒉽𒅊𒉣𒈨	isimu4	1
+𒉽𒅊𒉣𒈨	isimud4	1
+𒉽𒅖	pa6	7
+𒉽𒅖	pad6	1
+𒉽𒉽	aman	1
+𒉽𒉽	bu10	8
+𒉽𒉽	bulug3	3
+𒉽𒉽	buluj3	2
+𒉽𒉽	bulunv	1
+𒉽𒉽	bur13	12
+𒉽𒉽	dim4	11
+𒉽𒉽	munu4	4
+𒉽𒉽	pur13	1
+𒉽𒊺𒉽	munu5	3
+𒉾	ge19	8
+𒉾	gilili	1
+𒉾	gilim2	1
+𒉾	gilin	1
+𒉾	ka6	9
+𒉾	kif5	2
+𒉾	kifi5	14
+𒉾	kifib2	2
+𒉾	kilim	3
+𒉾	kilin	1
+𒉾	kuf10	2
+𒉾	nika	1
+𒉾	pef2	14
+𒉾	pif2	5
+𒉿	a3	13
+𒉿	am7	2
+𒉿	aw	1
+𒉿	bav	1
+𒉿	be6	2
+𒉿	bi3	7
+𒉿	buv	1
+𒉿	dav	1
+𒉿	ev	1
+𒉿	ew	1
+𒉿	gefdu	4
+𒉿	geftu	5
+𒉿	geftug	3
+𒉿	geftunuv	1
+𒉿	geltan	1
+𒉿	gifdu	3
+𒉿	giftu	3
+𒉿	giftug	3
+𒉿	giftunuv	1
+𒉿	i16	2
+𒉿	ia8	3
+𒉿	iu2	1
+𒉿	iw	1
+𒉿	jefdu	1
+𒉿	jeftu	4
+𒉿	jeftug	3
+𒉿	jestug	1
+𒉿	jifdu	1
+𒉿	jiftu	3
+𒉿	jiftug	3
+𒉿	jistug	1
+𒉿	ma9	2
+𒉿	me8	4
+𒉿	meftunuv	1
+𒉿	mi5	2
+𒉿	miftunuv	1
+𒉿	muftu	2
+𒉿	muftug	2
+𒉿	neda	1
+𒉿	pa12	2
+𒉿	pe	5
+𒉿	pi	7
+𒉿	ta7	3
+𒉿	tal2	5
+𒉿	tala2	1
+𒉿	til7	4
+𒉿	u17	16
+𒉿	uftu	2
+𒉿	uftug	2
+𒉿	uw	1
+𒉿	wa	6
+𒉿	we	2
+𒉿	wi	4
+𒉿	wu	5
+𒉿	ya	5
+𒉿	ye	1
+𒉿	yi	3
+𒉿	yu	1
+𒉿𒄑𒌆	jeftuv	1
+𒊀	wa4	3
+𒊄	we2	1
+𒊅	wi2	3
+𒊇	wu2	4
+𒊈	wu3	3
+𒊉	taltal	1
+𒊊	ne3	6
+𒊊	nemurv	1
+𒊊	nisku	1
+𒊊	niskum	1
+𒊊	pil7	1
+𒊊	pirig	3
+𒊊	piriga	1
+𒊊	pirij	3
+𒊊	pirija	1
+𒊊	ug2	8
+𒊊	uj2	3
+𒊊𒀕𒃲	nergal	2
+𒊊𒀕𒃲	nerigal	1
+𒊊𒊊	didanu	1
+𒊊𒊊	didanum	1
+𒊊𒊊	didnu	1
+𒊊𒊊	didnum	1
+𒊊𒊊	tidanu	1
+𒊊𒊊	tidanum	1
+𒊊𒊊	tidnim	1
+𒊊𒊊	tidnu	1
+𒊊𒌉	nemurv	1
+𒊊𒌉	nimurv	1
+𒊋	nib	1
+𒊌	pirig3	1
+𒊌	pirij3	1
+𒊌	u21	12
+𒊌	udv	1
+𒊌	ug	9
+𒊌	uk	2
+𒊌	uku4	2
+𒊌	uq	2
+𒊍	ac	3
+𒊍	as	7
+𒊍	asa	3
+𒊍	az	3
+𒊍	aza	1
+𒊍	uc4	10
+𒊍	ugv	1
+𒊍	us4	3
+𒊍	uz4	2
+𒊎	tidnum	1
+𒊏	ra	7
+𒊏	rah2	2
+𒊏𒊏	kutu2	1
+𒊐	rab	5
+𒊐	raba	1
+𒊐	rap	2
+𒊐𒃲	gufur2	1
+𒊐𒃲	jufur2	2
+𒊐𒃲	ur13	3
+𒊐𒃶	dim8	7
+𒊐𒄰	dim10	5
+𒊐𒈤	jufurv	1
+𒊐𒌉𒌉	jufurv	1
+𒊑	bagv	1
+𒊑	bakv	1
+𒊑	dal	4
+𒊑	dala	2
+𒊑	de5	5
+𒊑	degv	1
+𒊑	di5	7
+𒊑	ef11	13
+𒊑	fa7	16
+𒊑	huv	1
+𒊑	re	8
+𒊑	ri	11
+𒊑	rig5	8
+𒊑	tal	6
+𒊑	tala	2
+𒊑	xal	1
+𒊒	fib2	3
+𒊒	fub	8
+𒊒	fuba5	2
+𒊒	fup	3
+𒊒	fuv	2
+𒊒	gefba	1
+𒊒	gefbu	3
+𒊒	gefpa	2
+𒊒	gefpu	3
+𒊒	ilar	1
+𒊒	illar	1
+𒊒	illulu	1
+𒊒	illur	1
+𒊒	illuru	1
+𒊒	jefba	2
+𒊒	jefbu	3
+𒊒	jefpa	2
+𒊒	jefpu	3
+𒊒	ru	14
+𒊒	sub7	2
+𒊒𒉈	rimv	1
+𒊓	fa10	13
+𒊓	gid3	4
+𒊓	oa	2
+𒊓	sa	22
+𒊓𒄵𒆕	ellandu	1
+𒊔	kef4	6
+𒊔	kefe4	1
+𒊔	kifi4	15
+𒊕	dul7	5
+𒊕	dunga	3
+𒊕	fa24	2
+𒊕	fag	6
+𒊕	fak	4
+𒊕	faq	1
+𒊕	fegv	1
+𒊕	ref	1
+𒊕	refu	1
+𒊕	res	1
+𒊕	rif	1
+𒊕	ris	1
+𒊕	sa12	11
+𒊕	sag	12
+𒊕	saga	3
+𒊕	saggar	2
+𒊕	saj	4
+𒊕	saja	3
+𒊕	sajjar	2
+𒊕	sak	3
+𒊕	samv	1
+𒊕	san	3
+𒊕	saq	1
+𒊕	sur14	2
+𒊕	zug3	3
+𒊕𒀭	tirigi	1
+𒊕𒂅	fasuk	1
+𒊕𒂡	durme	1
+𒊕𒉺𒆸	zarah	3
+𒊕𒊩	eru2	4
+𒊕𒊩	erum2	3
+𒊖	kabv	1
+𒊗	muhhu	1
+𒊗	sagdu	1
+𒊗	sajdu	1
+𒊘	uru10	11
+𒊘	urum3	8
+𒊙	hulumv	1
+𒊚	muh2	3
+𒊚	muhhu	1
+𒊚𒃮	xv	1
+𒊛	gukin	2
+𒊜	hulum2	3
+𒊜	muhhu	1
+𒊝	kan3	3
+𒊝	kana3	3
+𒊞	dilib4	3
+𒊟	dilib6	1
+𒊟	eru3	3
+𒊟	erum3	2
+𒊠	dilib3	4
+𒊢	usag	2
+𒊢	usug3	3
+𒊢	uzug3	4
+𒊢	zug3	3
+𒊣	muh3	2
+𒊤	lib5	2
+𒊥	gud2	10
+𒊥	guda3	1
+𒊥	gudu2	6
+𒊦	dilib5	2
+𒊧	sagminv	1
+𒊧	sajminv	1
+𒊨	calmu	1
+𒊨	dilv	1
+𒊨	dul3	9
+𒊨	fur2	6
+𒊨	kuf2	10
+𒊨	kufu4	2
+𒊨	muh4	1
+𒊨	muhhu	1
+𒊨	our2	1
+𒊨	sumur	4
+𒊨	sur2	13
+𒊨	ugu5	2
+𒊩	f	1
+𒊩	fa12	11
+𒊩	fal	3
+𒊩	fel4	1
+𒊩	gal4	6
+𒊩	gambiv	1
+𒊩	jal4	1
+𒊩	kal4	1
+𒊩	lagarv	1
+𒊩	mam2	2
+𒊩	man2	2
+𒊩	mem	1
+𒊩	mev	1
+𒊩	mi2	5
+𒊩	mim	4
+𒊩	min2	6
+𒊩	mu10	5
+𒊩	mug2	1
+𒊩	muk0	2
+𒊩	muk3	1
+𒊩	munus	1
+𒊩	munuz	1
+𒊩	murub	7
+𒊩	nunusv	1
+𒊩	rag	1
+𒊩	rak	2
+𒊩	raq	1
+𒊩	sal	4
+𒊩	sala	2
+𒊩𒀠	eme7	3
+𒊩𒀠	sukkal3	1
+𒊩𒀲	eme3	7
+𒊩𒀴𒁮	murubv	1
+𒊩𒀴𒁮	nitadamv	1
+𒊩𒀾𒃼	af2gar3	1
+𒊩𒁇	rak0	1
+𒊩𒂗	emev	1
+𒊩𒂠	ege2	1
+𒊩𒂠	eger3	4
+𒊩𒂠	egi2	2
+𒊩𒂠	egir3	4
+𒊩𒂠	ninv	1
+𒊩𒃢	kir11	5
+𒊩𒃢	mirv	1
+𒊩𒄸	eme5	5
+𒊩𒄸	emerah	1
+𒊩𒄸	lagar3	2
+𒊩𒄸	sukkal2	2
+𒊩𒆪	e13	2
+𒊩𒆪	nen9	1
+𒊩𒆪	nin9	3
+𒊩𒆳	amat	1
+𒊩𒆳	amtu	1
+𒊩𒆳	ge12	15
+𒊩𒆳	gem3	1
+𒊩𒆳	geme2	2
+𒊩𒆳	gi12	6
+𒊩𒆳	gim3	6
+𒊩𒆳	gin5	5
+𒊩𒆵	kufuv	1
+𒊩𒆵	kufv	1
+𒊩𒆵	kuyav	1
+𒊩𒆷	gal4la	3
+𒊩𒆷	gala2	10
+𒊩𒆷	galla2	4
+𒊩𒆷	kala2	6
+𒊩𒆸	emeziv	1
+𒊩𒆸	murubv	1
+𒊩𒇬	emef	2
+𒊩𒇬	emezi	2
+𒊩𒇬	eziv	1
+𒊩𒇬	garimv	1
+𒊩𒇬	garinv	1
+𒊩𒇬	murub2	6
+𒊩𒇬	umahv	1
+𒊩𒇬	usuh	1
+𒊩𒈠	mam3	1
+𒊩𒈠	mim4	1
+𒊩𒈠	mimma	1
+𒊩𒈨	lagar2	3
+𒊩𒈨	lukur	1
+𒊩𒋠	nin10	2
+𒊩𒋰𒆲	megidav	1
+𒊩𒋺	kid8	3
+𒊩𒌆	e5	9
+𒊩𒌆	eref	5
+𒊩𒌆	erif	5
+𒊩𒌆	in5	2
+𒊩𒌆	min4	4
+𒊩𒌆	nen	2
+𒊩𒌆	ni4	8
+𒊩𒌆	nim2	4
+𒊩𒌆	nin	10
+𒊩𒌆	nina3	2
+𒊩𒌆𒉽𒅊𒉣𒈨𒂬	nenkum	1
+𒊩𒌆𒉽𒅊𒉣𒈨𒂬	ninkum	1
+𒊩𒌇	dilmunv	1
+𒊩𒌓	eribv	1
+𒊩𒌓𒂔	muru5	7
+𒊩𒌓𒂔	murum5	4
+𒊩𒌨	nig	4
+𒊩𒌨	nij	3
+𒊩𒌨	nik	3
+𒊩𒌨	niq	2
+𒊩𒍑	gidlam4	1
+𒊩𒍑	gitlam4	1
+𒊩𒍑	jidlam4	1
+𒊩𒍑	nidalam4	1
+𒊩𒍑	nidlam4	1
+𒊩𒍑	nintah3	1
+𒊩𒍑	nita3	3
+𒊩𒍑	nitadam4	2
+𒊩𒍑	nitah3	1
+𒊩𒍑	nitalam4	1
+𒊩𒍑	nitlam4	1
+𒊩𒍑𒁮	gidlam	4
+𒊩𒍑𒁮	gitlam	4
+𒊩𒍑𒁮	jidlam	4
+𒊩𒍑𒁮	jitlam	3
+𒊩𒍑𒁮	mada	2
+𒊩𒍑𒁮	mudnav	1
+𒊩𒍑𒁮	murub5	3
+𒊩𒍑𒁮	nidalam	4
+𒊩𒍑𒁮	nidlam	4
+𒊩𒍑𒁮	nitadam	4
+𒊩𒍑𒁮	nitalam	4
+𒊩𒍑𒁮	nitlam	4
+𒊩𒍑𒁲	gambi	2
+𒊩𒍑𒁲	gammu	1
+𒊩𒍑𒁲	gamu	1
+𒊩𒍑𒁲	munussa	1
+𒊩𒍑𒁲	mussa	1
+𒊫	saja2	2
+𒊫	sanga2	1
+𒊬	fa8	15
+𒊬	fakar	1
+𒊬	far	19
+𒊬	fara7	2
+𒊬	fer9	3
+𒊬	fir9	3
+𒊬	kiri6	5
+𒊬	ma4	7
+𒊬	mu2	13
+𒊬	mud6	4
+𒊬	nifa	1
+𒊬	nisav	1
+𒊬	nisig	1
+𒊬	nisiv	1
+𒊬	nissa	1
+𒊬	oar	1
+𒊬	sahar2	1
+𒊬	sakar	2
+𒊬	sar	9
+𒊬	sara	2
+𒊬	sariv	1
+𒊬	se15	5
+𒊬	si15	10
+𒊬	sigv	1
+𒊬𒊬	sarsa	1
+𒊭	ara	8
+𒊭	en8	2
+𒊭	fa	22
+𒊭	li5	8
+𒊭	na5	5
+𒊭	sa20	3
+𒊭	zur8	1
+𒊮	didala	1
+𒊮	fa3	20
+𒊮	fab2	4
+𒊮	fag4	4
+𒊮	falambi	2
+𒊮	lib3	4
+𒊮	lip3	1
+𒊮	pefv	1
+𒊮	sa19	4
+𒊮𒀀	kadrav	1
+𒊮𒁹	lidda2	2
+𒊮𒁹	lidv	1
+𒊮𒄀	anzalub	1
+𒊮𒄀	buglu	1
+𒊮𒄀	hanzalub	1
+𒊮𒄀	puglu	1
+𒊮𒄑𒊬	falambiv	1
+𒊮𒆸	ifhara2	3
+𒊮𒈫𒁲	tibula3	1
+𒊮𒈫𒁲	tigidla3	2
+𒊮𒈫𒆜	tibula2	2
+𒊮𒈫𒆜	tigidla2	3
+𒊮𒈫𒋻	tibula	3
+𒊮𒈫𒋻	tigidlav	1
+𒊮𒊬	lambi	1
+𒊮𒋻	tigidla	4
+𒊯	ber7	1
+𒊯	bir7	4
+𒊯	ifkila	1
+𒊯	ifkili	1
+𒊯	ifla	1
+𒊯	ifli	1
+𒊯	kiri4	7
+𒊯	pef4	12
+𒊯	pif4	4
+𒊯	sur4	11
+𒊰	habburudav	1
+𒊰	habrud3	2
+𒊰	habruda3	2
+𒊰	nanam2	1
+𒊲	nanam	2
+𒊲	nenim	1
+𒊲	ninim	1
+𒊳	fav	1
+𒊳	gudu5	4
+𒊴	pef13	3
+𒊵	habburudav	1
+𒊵	habrud4	1
+𒊵	habruda4	1
+𒊶	ber6	2
+𒊶	bir6	5
+𒊷	a10	6
+𒊷	fa6	17
+𒊷	fag5	3
+𒊷	gefimmar	1
+𒊷	gefnimbar	1
+𒊷	gifimmar	1
+𒊷	had3	2
+𒊷	hud4	1
+𒊷	jefimmar	1
+𒊷	jefnimbar	1
+𒊷	jifimmar	1
+𒊷	jifnimbar	1
+𒊷	nimbar	1
+𒊷	pa9	4
+𒊷	sa6	17
+𒊷	sag9	5
+𒊷	seg6	11
+𒊷	sig6	12
+𒊷𒌉	suhufv	1
+𒊸	fab0	5
+𒊸	fab6	1
+𒊸	fap0	3
+𒊸	fap6	1
+𒊹	1far2	10
+𒊹	1far2c	10
+𒊹	1fargal	1
+𒊹	1fargalc	1
+𒊹	far2	18
+𒊹	far2c	11
+𒊹	fara6	3
+𒊹	fargal	2
+𒊹	sar2	8
+𒊹	sara2	1
+𒊹	sare2	1
+𒊺	afnan2	1
+𒊺	fe	26
+𒊺	niga	1
+𒊺	nigan	1
+𒊺	nigu	1
+𒊺	nigv	1
+𒊺	sagv	1
+𒊺	u20	13
+𒊺𒁑	munu6	2
+𒊺𒄷𒌉	bibad	1
+𒊺𒄷𒌉	bibe	1
+𒊺𒅆𒌉	isinv	1
+𒊺𒆕	henbur2	2
+𒊺𒆥	gurv	1
+𒊺𒆥	kinv	1
+𒊺𒆥	sagav	1
+𒊺𒆥	sigv	1
+𒊺𒆥𒆥	gurv	1
+𒊺𒆥𒆥	sagav	1
+𒊺𒈗	fesag	1
+𒊺𒉀	nidaba	2
+𒊺𒉀	nisaba	2
+𒊺𒉀	tuv	1
+𒊺𒉇	fufv	1
+𒊺𒉽𒉽	munuv	1
+𒊺𒊺𒆥	gurv	1
+𒊺𒊺𒉪	afnan	2
+𒊺𒊺𒉪	afnana	1
+𒊺𒊺𒉪	ezennav	1
+𒊺𒊺𒉪	ezim2	1
+𒊺𒊺𒉪	ezin2	1
+𒊺𒊺𒉪	ezina2	3
+𒊺𒊺𒉪	ezinu2	3
+𒊺𒋀	femuf	1
+𒊺𒋦	ubiv	1
+𒊻	bazbazv	1
+𒊻	uc	12
+𒊻	uf10	8
+𒊻	us	6
+𒊻	uz	5
+𒊻	uza	2
+𒊻	uzu3	2
+𒊼	garadin2	7
+𒊼	karadin2	7
+𒊽	garadin3	6
+𒊽	karadin3	6
+𒊾	feg9	7
+𒊾	fega9	1
+𒊾	fegga	1
+𒊾	fej9	2
+𒊾	fenbar	1
+𒊾	fenv	1
+𒊾	kifi6	13
+𒊾	sa21	2
+𒊾	seg14	5
+𒊾	segga	1
+𒊾	sig14	6
+𒊾	sigga	2
+𒊾𒁇	sabar	1
+𒊿	dur10	3
+𒊿	fen	6
+𒊿	fin	3
+𒊿	fun	4
+𒊿	rik4	1
+𒊿	rug	2
+𒊿	ruk	1
+𒊿	ruq	1
+𒊿	ruqu	1
+𒊿	san2	2
+𒊿	sun6	3
+𒊿	zin	1
+𒋀	ah2	5
+𒋀	aha2	2
+𒋀	ahi	2
+𒋀	fac	1
+𒋀	faf	1
+𒋀	fas	1
+𒋀	fe16	14
+𒋀	fec	1
+𒋀	fef	5
+𒋀	fes	1
+𒋀	fic	1
+𒋀	fif	2
+𒋀	fiz	1
+𒋀	muf5	6
+𒋀	mun4	4
+𒋀	nan	3
+𒋀	sas	2
+𒋀	ses	1
+𒋀	sif	1
+𒋀	sis	1
+𒋀	zahv	1
+𒋀	zav	1
+𒋀𒀊	ura16	1
+𒋀𒀊	uram2	1
+𒋀𒀊	uri5	1
+𒋀𒀊	urim5	2
+𒋀𒀊	uru15	6
+𒋀𒀊	urum6	5
+𒋀𒀕	ura15	2
+𒋀𒀕	uram	2
+𒋀𒀕	uri2	4
+𒋀𒀕	urim2	3
+𒋀𒀕	uru14	7
+𒋀𒀕	urum5	6
+𒋀𒄷𒄷	urinv	1
+𒋀𒅁	dugv	1
+𒋀𒅁	duv	1
+𒋀𒆠	nan2	2
+𒋀𒆠	nanna	2
+𒋁	fe8	21
+𒋁	fef2	4
+𒋁	fif2	1
+𒋂	feflam	2
+𒋃	ag3	2
+𒋃	aj3	1
+𒋃	ak3	2
+𒋃	aka3	2
+𒋃	alal2	4
+𒋃	alamu2	1
+𒋃	almu2	1
+𒋃	bisag2	3
+𒋃	bisaj2	2
+𒋃	bisan2	3
+𒋃	dilib	6
+𒋃	dim12	3
+𒋃	elal2	1
+𒋃	fanga	2
+𒋃	fe14	16
+𒋃	fed	13
+𒋃	fet	1
+𒋃	fid	4
+𒋃	fit	1
+𒋃	fita5	2
+𒋃	fiti	1
+𒋃	fitim2	1
+𒋃	fix	1
+𒋃	fub6	4
+𒋃	fud4	2
+𒋃	fudum	1
+𒋃	futumv	1
+𒋃	gir13	7
+𒋃	gud9	3
+𒋃	ka9	6
+𒋃	kas7	1
+𒋃	kid4	7
+𒋃	kiri8	3
+𒋃	la10	2
+𒋃	lag	1
+𒋃	lak	1
+𒋃	laka	1
+𒋃	laq	1
+𒋃	lik2	1
+𒋃	liq2	2
+𒋃	mer4	2
+𒋃	nesag2	2
+𒋃	nesaj2	2
+𒋃	nisag2	2
+𒋃	nisaj2	2
+𒋃	pa8	5
+𒋃	pisag2	3
+𒋃	pisaj2	2
+𒋃	pisan2	3
+𒋃	sagga	1
+𒋃	saja8	1
+𒋃	sajja	1
+𒋃	sanga	2
+𒋃	sangu	1
+𒋃	sid2	1
+𒋃	sila11	1
+𒋃	silag	1
+𒋃	silaj	1
+𒋃	sinv	1
+𒋃	sit2	1
+𒋃	subv	1
+𒋃	te6	5
+𒋃	tu14	13
+𒋃	tuba3	2
+𒋃	ubisag	2
+𒋃	umbisag	2
+𒋃	umbisaj	2
+𒋃	uttu2	5
+𒋃	uxu2	4
+𒋃	zadri	1
+𒋃	zadru	1
+𒋃	zandar	1
+𒋃	zandara	1
+𒋃𒊒	rigv	1
+𒋄	alal	5
+𒋄	alalmu	1
+𒋄	alamu	2
+𒋄	alav	1
+𒋄	almu	2
+𒋄	bisag3	2
+𒋄	bisaj3	1
+𒋄	bisan3	2
+𒋄	bizeg3	1
+𒋄	bizem3	1
+𒋄	elal	2
+𒋄	hubhub	2
+𒋄	kirbanu	1
+𒋄	mezeg	1
+𒋄	mezej	1
+𒋄	mezem	1
+𒋄	mizeg	1
+𒋄	mizem	1
+𒋄	pisag3	2
+𒋄	pisaj3	1
+𒋄	pisan3	2
+𒋄	ubisag2	1
+𒋄	umbisag2	1
+𒋄	umbisaj2	1
+𒋅	hubhub2	1
+𒋆	asila2	6
+𒋆	asilal2	6
+𒋆	asilla2	1
+𒋆	bappir2	2
+𒋆	bappira2	2
+𒋆	fem	6
+𒋆	fembi2	2
+𒋆	fembizi	1
+𒋆	fembizid	1
+𒋆	fembulugv	1
+𒋆	fi6	3
+𒋆	fim	2
+𒋆	fimbi2	2
+𒋆	fimbizi	1
+𒋆	lumgi	3
+𒋆	lunga	4
+𒋆	mud5	5
+𒋆	mulugv	1
+𒋆	ningi	3
+𒋆	nugv	1
+𒋆	nungi	3
+𒋆	reg	1
+𒋆	rek	1
+𒋆	req	1
+𒋆	rig	11
+𒋆	rik	3
+𒋆	riq	2
+𒋆	sem	1
+𒋆	sim	6
+𒋆	siraf	3
+𒋆	sirif	1
+𒋆	siris	5
+𒋆	su20	2
+𒋆𒀭𒈦	ligidba2	2
+𒋆𒀭𒊩𒌆𒅁	ligidba	3
+𒋆𒁄	fembulugv	1
+𒋇	dumgal	1
+𒋇	lumgi2	2
+𒋇	lunga2	3
+𒋇	ningi2	2
+𒋇	nungi2	2
+𒋇	siraf2	2
+𒋇	siris2	4
+𒋈	fembulug4	3
+𒋈	fimbulug4	2
+𒋉	fembulug5	2
+𒋉	femmug	1
+𒋉	fimbulug5	1
+𒋉	fimmug	1
+𒋊	nug2	2
+𒋋	bappir	3
+𒋋	bappira	3
+𒋋	birv	1
+𒋋	finv	1
+𒋋	lumgi3	1
+𒋋	lunga3	2
+𒋋	ningi3	1
+𒋋	nungi3	1
+𒋋	siraf3	1
+𒋋	siris3	3
+𒋌	fembulug3	4
+𒋌	fimbulug3	3
+𒋍	fembi	3
+𒋍	fimbi	3
+𒋎	fembulugv	1
+𒋏	faqa2	1
+𒋏	faqu2	2
+𒋏	fuquv	1
+𒋐	fimbulug2	4
+𒋐	nug	3
+𒋑	femefal	1
+𒋑	femfala	1
+𒋑	femmifla	1
+𒋑	fimefal	1
+𒋑	fimeffal	1
+𒋑	fimmefla	1
+𒋒	finig	1
+𒋓	af7	20
+𒋓	as5	3
+𒋓	fer	8
+𒋓	fir	10
+𒋓	fur3	5
+𒋓	gasav	1
+𒋓	sil8	4
+𒋓	sir4	2
+𒋓	siru	1
+𒋓	sirum	1
+𒋓𒄄	af7gi4	1
+𒋓𒄄	afgi	2
+𒋔𒋡	jizzal2	2
+𒋕	numma	1
+𒋖	efda3	2
+𒋖	fita	6
+𒋖	lidda	3
+𒋖	mev	1
+𒋖	nuv	1
+𒋖𒄑𒌆	efda2	3
+𒋖𒄑𒌆	eftav	1
+𒋖𒄑𒌆	i9	7
+𒋗	1fu	1
+𒋗	1fuc	1
+𒋗	fu	16
+𒋗	kat7	1
+𒋗	qad	4
+𒋗	qat	7
+𒋗	qata	1
+𒋗	sagiv	1
+𒋗𒀭	giri20	3
+𒋗𒁁	udu2	2
+𒋗𒁁	uf16	4
+𒋗𒁁	zapah	1
+𒋗𒁁	zipah2	2
+𒋗𒁍	dubul	1
+𒋗𒁍	dulu	1
+𒋗𒁍	ul7	4
+𒋗𒁲𒌋𒌋𒌋	fahab2	1
+𒋗𒁲𒌋𒌋𒌋	fuhub4	2
+𒋗𒁲𒌋𒌋𒌋	sahab2	2
+𒋗𒁲𒌋𒌋𒌋	suhub4	2
+𒋗𒁶	girah	1
+𒋗𒁹	fahab	2
+𒋗𒁹	sahab	3
+𒋗𒁹	suhub3	3
+𒋗𒂞𒈨	furmenv	1
+𒋗𒂵	suhub5	1
+𒋗𒃶	pef8	8
+𒋗𒃸	durunv	1
+𒋗𒃸	fukra	1
+𒋗𒃸	funigin	1
+𒋗𒃻𒌉𒇲	tukum	1
+𒋗𒃻𒌉𒇲	tukun	1
+𒋗𒃻𒌉𒇲𒁉	tukumbi	1
+𒋗𒃻𒌉𒇲𒁉	tukunbi	1
+𒋗𒄀	fugi	1
+𒋗𒄃	fugi	1
+𒋗𒄩	fukudv	1
+𒋗𒆒	pef14	2
+𒋗𒆗	fugbar	1
+𒋗𒆗	fugmaf	1
+𒋗𒆗	fukbar	1
+𒋗𒆗	liri	8
+𒋗𒆗	liru	8
+𒋗𒆗	lirum	9
+𒋗𒆸	tinurv	1
+𒋗𒆸𒈾	delen2	2
+𒋗𒆸𒈾	delena2	2
+𒋗𒆸𒈾	dilim4	2
+𒋗𒆸𒈾	dilin2	2
+𒋗𒆸𒈾	dilina2	2
+𒋗𒆸𒈾	durun3	2
+𒋗𒆸𒈾	duruna3	3
+𒋗𒆸𒈾	tinur2	3
+𒋗𒇽	giri19	4
+𒋗𒈗	giri21	2
+𒋗𒈜	suslug	1
+𒋗𒈨𒂞	furmen	2
+𒋗𒈨𒂞	furmin	1
+𒋗𒈫	qa4	2
+𒋗𒈫	qad2	3
+𒋗𒈫	qat2	6
+𒋗𒈫𒈨𒌋𒌋𒌋	qati	1
+𒋗𒉀	tu5	22
+𒋗𒉽𒉽	gefbu2	2
+𒋗𒉽𒉽	gefpu2	2
+𒋗𒉽𒉽	jefbav	1
+𒋗𒉽𒉽	jefbu2	2
+𒋗𒉽𒉽	jefpu2	2
+𒋗𒋛𒁲	sahabv	1
+𒋗𒌋	fuu	1
+𒋘	lilv	1
+𒋙	effa2	2
+𒋙	fu2	15
+𒋙	fubartin	1
+𒋙	fudul	6
+𒋙	fudulu	1
+𒋙	fudun	5
+𒋙	fuf2	6
+𒋙	futul	7
+𒋙	gala6	6
+𒋙𒀭	en2	8
+𒋙𒀭	fe9	20
+𒋙𒀭	fuhub	4
+𒋙𒀭	gibil7	2
+𒋙𒀭	gibir2	1
+𒋙𒀭	ifi2	1
+𒋙𒀭	kibir3	1
+𒋙𒀭	kunga2	2
+𒋙𒀭	kungi2	2
+𒋙𒀭	suhul	3
+𒋙𒀭	sulgar	1
+𒋙𒀭𒄲	kef3	7
+𒋙𒀭𒄲	kefi3	2
+𒋙𒀭𒄲	kifi3	16
+𒋙𒀯	fuhub	4
+𒋙𒀯	ifi2	1
+𒋙𒀯	kunga	3
+𒋙𒀯	kungi	3
+𒋙𒀯	suhub	5
+𒋙𒀯	suhul	3
+𒋙𒀯	sulgar	1
+𒋙𒀾	gibil2	7
+𒋙𒀾	gibir	2
+𒋙𒀾	kibir2	2
+𒋙𒁁	zipahv	1
+𒋙𒉀	feg8	8
+𒋙𒉀	kifi14	5
+𒋙𒉀	sa17	6
+𒋙𒉀	sigav	1
+𒋙𒉈	lal6	1
+𒋙𒉈	lil5	5
+𒋙𒉈	ne4	5
+𒋙𒌋𒌋𒌋	lal5	2
+𒋙𒌋𒌋𒌋	lil3	6
+𒋙𒌪	fudul3	4
+𒋙𒌪	fudun3	3
+𒋙𒌪	futul3	5
+𒋚	ceh	2
+𒋚	fah	3
+𒋚	faha	1
+𒋚	feh	1
+𒋚	fih	2
+𒋚	fubar	1
+𒋚	fubur	2
+𒋚	fubura	1
+𒋚	fuh2	1
+𒋚	sah2	6
+𒋚	sih	4
+𒋚	subar	1
+𒋚	subir	1
+𒋚	subur	3
+𒋚	zeh2	1
+𒋚	zih2	1
+𒋛	ci3	2
+𒋛	fe2	25
+𒋛	fi2	7
+𒋛	huv	1
+𒋛	oe	2
+𒋛	oi	3
+𒋛	se	11
+𒋛	seg9	8
+𒋛	si	22
+𒋛	sig9	9
+𒋛𒀀	dir	4
+𒋛𒀀	diri	2
+𒋛𒀀	dirig	1
+𒋛𒀀	du26	2
+𒋛𒀀	mal2	4
+𒋛𒀀	nindar	1
+𒋛𒀀	sa5	18
+𒋛𒀀	siv	1
+𒋛𒀀	ter4	2
+𒋛𒀀	tir4	3
+𒋛𒀀	uf15	5
+𒋛𒀀	ufub	1
+𒋛𒀀	xer	2
+𒋛𒀀	xir	5
+𒋛𒀀𒁔	sabu	1
+𒋜	gunuv	1
+𒋜	oi2	2
+𒋜	ou2	2
+𒋜	sa11	12
+𒋜	si4	19
+𒋜	su4	17
+𒋜	usan4	3
+𒋜𒀀	su9	12
+𒋝	bek	1
+𒋝	big	1
+𒋝	bik	1
+𒋝	epig	3
+𒋝	fag6	2
+𒋝	fak6	3
+𒋝	fej	6
+𒋝	fek	2
+𒋝	fev	1
+𒋝	fi3	6
+𒋝	fig	3
+𒋝	fik	3
+𒋝	fiq	3
+𒋝	ipig	1
+𒋝	oe2	1
+𒋝	oi3	1
+𒋝	pik	1
+𒋝	piq	1
+𒋝	se11	7
+𒋝	seg	16
+𒋝	sek	1
+𒋝	si11	14
+𒋝	sig	17
+𒋝	siga	3
+𒋝	sik	3
+𒋝	siq	1
+𒋝	zig2	3
+𒋝	zik2	2
+𒋝	ziq2	1
+𒋝𒈬𒁍	mudrav	1
+𒋝𒈬𒁍	munzerv	1
+𒋞	bar5	5
+𒋞	eger6	1
+𒋞	egir6	1
+𒋞	fe27	4
+𒋞	feb4	1
+𒋞	fed16	3
+𒋞	feg12	4
+𒋞	gar8	9
+𒋞	gara8	5
+𒋞	jar8	1
+𒋞	kulla	1
+𒋞	kulluv	1
+𒋞	murgu	3
+𒋞	seg4	13
+𒋞	sig4	14
+𒋞𒅂	banda5	1
+𒋞𒅂	uru9	12
+𒋞𒅂	urumv	1
+𒋞𒋞𒋙	lahhufuv	1
+𒋟	fikahara	1
+𒋟	guhfu	2
+𒋟	hiv	1
+𒋟	lahhufu	2
+𒋠	fek2	1
+𒋠	feq2	1
+𒋠	fik2	2
+𒋠	fiq2	2
+𒋠	seg2	15
+𒋠	sig2	16
+𒋠	sik2	2
+𒋠	siki	3
+𒋠𒀸	dibv	1
+𒋠𒀸	furimv	1
+𒋠𒀸	furumv	1
+𒋠𒀸	furunv	1
+𒋠𒀸	furuv	1
+𒋠𒀸	ganamv	1
+𒋠𒀸	ganav	1
+𒋠𒀸	gayayuv	1
+𒋠𒀸	laharv	1
+𒋠𒀸	lahruv	1
+𒋠𒀸	mudru4	3
+𒋠𒀸	mudrum4	1
+𒋠𒀸	usv	1
+𒋠𒀸	uv	10
+𒋠𒀸	wav	1
+𒋠𒁍	mudra5	3
+𒋠𒁍	mudru5	2
+𒋠𒁍	suluhu2	4
+𒋠𒁍	sulumhi2	3
+𒋠𒁍	zuluhu2	3
+𒋠𒁍	zulumhi2	2
+𒋠𒇴	adkin	1
+𒋠𒇴	af6	21
+𒋠𒇴	fikin3	1
+𒋠𒇴	sikin	1
+𒋠𒇴	udkinv	1
+𒋠𒇴𒋦	af5	22
+𒋠𒇴𒋦	munfub2	1
+𒋠𒇴𒋦	munsub2	4
+𒋠𒇴𒋦	musub2	3
+𒋠𒇴𒋦	muzer	1
+𒋠𒇴𒋦	muzir	1
+𒋠𒈬𒁍	sagmunzer	1
+𒋠𒈬𒁍	sagmunzir	1
+𒋠𒉺𒅁	hamanzerv	1
+𒋠𒉺𒅁	hamanzirv	1
+𒋠𒋤	suluhu	5
+𒋠𒋤	sulumhi	4
+𒋠𒋤	zuluhu	4
+𒋠𒋤	zulumhi	3
+𒋠𒋦	munsubv	1
+𒋡	fal2	2
+𒋡	ga5	9
+𒋡	ka4	11
+𒋡	qa	5
+𒋡	qu	5
+𒋡	sal4	1
+𒋡	sala4	1
+𒋡	sil3	9
+𒋡	sila3	3
+𒋡𒋗𒃮	fagia	1
+𒋡𒋗𒃮	sagi	2
+𒋢	fu11	8
+𒋢	furuppakv	1
+𒋢	guf	1
+𒋢	kuf	11
+𒋢	kus	2
+𒋢	kuz	2
+𒋢	ou	3
+𒋢	su	20
+𒋢	sudv	1
+𒋢	sug6	5
+𒋢	sum3	5
+𒋢𒀀	aktum2	1
+𒋢𒆠𒇻𒂠𒆠	ugnimv	1
+𒋢𒆳	sudv	1
+𒋢𒆳𒊒	furipak	2
+𒋢𒆳𒊒	furippak	2
+𒋢𒆳𒊒	furupak	2
+𒋢𒆳𒊒	furuppag	1
+𒋢𒆳𒊒	furuppak	3
+𒋢𒆳𒊒	sud3	4
+𒋣	e6	8
+𒋣𒀀	e6a	1
+𒋤	fir8	4
+𒋤	fud	5
+𒋤	fut	1
+𒋤	fuv	2
+𒋤	fux	1
+𒋤	fuz	1
+𒋤	ou3	1
+𒋤	sar4	6
+𒋤	ser	3
+𒋤	sir	5
+𒋤	siv	1
+𒋤	su3	18
+𒋤	sud	6
+𒋤	sug4	7
+𒋤	zir0	4
+𒋤	zir4	1
+𒋤	zu6	4
+𒋤𒉺𒂖	sugv	1
+𒋥	adarv	1
+𒋥	fidav	1
+𒋥	fita3	4
+𒋥	fitanv	1
+𒋥	fufu	2
+𒋥	ildag	5
+𒋥	ra4	4
+𒋥	rad	1
+𒋥	rat	1
+𒋥	rata	1
+𒋥	rax	1
+𒋥	rit2	1
+𒋥	rud	1
+𒋥	rux	1
+𒋥	sud2	5
+𒋥	susu	1
+𒋥	susv	1
+𒋥	zusu	1
+𒋦	suh2	8
+𒋦	suhur	1
+𒋦	sumur2	3
+𒋦	ubi2	2
+𒋦	ugab	1
+𒋧	ari6	1
+𒋧	fe19	12
+𒋧	fum2	4
+𒋧	fumu2	2
+𒋧	fun4	1
+𒋧	oum2	1
+𒋧	sar8	2
+𒋧	se3	9
+𒋧	seg10	7
+𒋧	si3	20
+𒋧	sig10	8
+𒋧	sik10	1
+𒋧	sim2	5
+𒋧	su12	9
+𒋧	sum	7
+𒋧	sumu	2
+𒋧	sun3	6
+𒋧	zar3	5
+𒋧	zej	1
+𒋨	sumaf	1
+𒋨	ufbar4	5
+𒋨	ufbur4	4
+𒋨𒈦	ufbarv	1
+𒋨𒈨	gudu11	2
+𒋨𒈨	gudug2	1
+𒋨𒈨	luhfav	1
+𒋩	fur	7
+𒋩	our	2
+𒋩	sur	14
+𒋩	sura	5
+𒋩	xir3	3
+𒋪	sur9	6
+𒋪	sura9	4
+𒋪	surru	2
+𒋪	zur2	5
+𒋫	da2	13
+𒋫	ta	9
+𒋫	xa2	3
+𒋭	alammuf	1
+𒋭	alamuf	1
+𒋭	lal3	3
+𒋭	ru8	7
+𒋮	gansisv	1
+𒋯	gansis	2
+𒋯	ganzerv	1
+𒋯	kabta	1
+𒋰	dab2	6
+𒋰	dap2	1
+𒋰	dapa2	1
+𒋰	min6	2
+𒋰	tab	3
+𒋰	taba	1
+𒋰	tap	1
+𒋰	tapa	1
+𒋰	xab	3
+𒋰	xap	2
+𒋰𒀸	ef21	3
+𒋰𒆲	megida2	2
+𒋰𒆲	megidda2	1
+𒋰𒋰𒀸	ia7	4
+𒋰𒋰𒋰	af4	23
+𒋰𒋰𒋰𒀸	imin2	3
+𒋰𒋰𒋰𒀸	imina2	2
+𒋰𒋰𒋰𒀸	umun8	6
+𒋰𒋰𒋰𒋰	ussa2	2
+𒋰𒋰𒋰𒋰	ussu2	2
+𒋰𒋰𒋰𒋰𒀸	ilimmu2	4
+𒋰𒋾	megida	3
+𒋰𒋾	megidda	2
+𒋱	ubifaga	1
+𒋱	ubinigga	1
+𒋲	buruv	1
+𒋲	burv	10
+𒋲	gurinv	1
+𒋲	gurunv	1
+𒋲	kurunv	1
+𒋳	da6	9
+𒋳	daq6	1
+𒋳	fan2	1
+𒋳	ferid	1
+𒋳	ferim	3
+𒋳	fu14	5
+𒋳	fuf4	4
+𒋳	fum	5
+𒋳	fumu3	1
+𒋳	guruf4	2
+𒋳	oum	2
+𒋳	sub6	3
+𒋳	subu	1
+𒋳	suhv	1
+𒋳	sum6	2
+𒋳	suv	1
+𒋳	ta3	7
+𒋳	tag	3
+𒋳	taga	1
+𒋳	tak	4
+𒋳	taka	3
+𒋳	taq	3
+𒋳	tibir	6
+𒋳	tuku5	2
+𒋳	uttuv	1
+𒋳	zil2	2
+𒋳𒃵𒈨	fumgamme	1
+𒋳𒋳	ziz5	2
+𒋳𒌆	ferav	1
+𒋳𒌆	ferimv	1
+𒋵	silig4	3
+𒋵	tibir5	2
+𒋶	tibirv	1
+𒋷	tibir2	5
+𒋸	silig3	4
+𒋸	tibir4	3
+𒋸	uttu	6
+𒋸	utuv	1
+𒋸	uxu	5
+𒋹	silig2	5
+𒋹	tibir3	4
+𒋺	azad2	2
+𒋺	da13	2
+𒋺	dad	1
+𒋺	dat	1
+𒋺	erbura	1
+𒋺	furu6	2
+𒋺	furum6	2
+𒋺	fuv	2
+𒋺	gid6	2
+𒋺	gudibir	2
+𒋺	gudv	1
+𒋺	irbura	1
+𒋺	kamv	1
+𒋺	kid2	9
+𒋺	kit2	3
+𒋺	ta6	4
+𒋺	tad	1
+𒋺	tag4	1
+𒋺	tak4	1
+𒋺	taka4	2
+𒋺	tat	1
+𒋺	tukv	1
+𒋺	urv	1
+𒋺	xat	1
+𒋺𒀩	zermufkuv	1
+𒋺𒋺	dadda	1
+𒋺𒋺	tatge	1
+𒋻	dar6	1
+𒋻	far7	13
+𒋻	fel	2
+𒋻	fil	2
+𒋻	gud4	8
+𒋻	hac	2
+𒋻	haf	4
+𒋻	has	2
+𒋻	haz	2
+𒋻	hiz	1
+𒋻	hus2	1
+𒋻	ku5	13
+𒋻	kud	4
+𒋻	kudma	1
+𒋻	kuksu	2
+𒋻	kur5	10
+𒋻	kuru5	5
+𒋻	kurum5	4
+𒋻	kut	2
+𒋻	kutu	2
+𒋻	qadmav	1
+𒋻	qadmu	1
+𒋻	qud	1
+𒋻	qudma	2
+𒋻	qudmu	1
+𒋻	qumv	1
+𒋻	qut	1
+𒋻	qutu	1
+𒋻	sel	1
+𒋻	sil	11
+𒋻	sila	4
+𒋻	siv	1
+𒋻	sulu	1
+𒋻	tar	4
+𒋻	tara	2
+𒋻	tav	1
+𒋻	ter2	3
+𒋻	tir2	5
+𒋻	ursagsim	1
+𒋻	ursajsim	1
+𒋻	xar	3
+𒋻	xir2	4
+𒋻	zil0	3
+𒋻	zil3	1
+𒋼	de4	6
+𒋼	di12	2
+𒋼	gal5	5
+𒋼	gallav	1
+𒋼	gul3	1
+𒋼	mul2	3
+𒋼	te	10
+𒋼	teg3	1
+𒋼	tej3	2
+𒋼	temen	1
+𒋼	temennav	1
+𒋼	temv	1
+𒋼	ten	3
+𒋼	ti7	3
+𒋼	unuv	1
+𒋼	xe4	3
+𒋼	xi4	2
+𒋼𒀀	gar14	3
+𒋼𒀀	ka11	4
+𒋼𒀀	kar	6
+𒋼𒀀	kara	5
+𒋼𒀀	kir8	8
+𒋼𒀀	qar2	2
+𒋼𒀊	unu6	8
+𒋼𒀊	unug3	3
+𒋼𒀕	unu2	12
+𒋼𒀕	unug2	4
+𒋼𒇲	gal5la	2
+𒋼𒇲	galla	5
+𒋼𒇲	galu	1
+𒋼𒇲	gulla	1
+𒋼𒈨	mete	1
+𒋼𒈹	unuv	1
+𒋽	gar13	4
+𒋽	gur8	15
+𒋽	gura8	1
+𒋽	guru8	7
+𒋽	qurv	1
+𒋽	ru10	5
+𒋽	tev	1
+𒋽	ur12	4
+𒋽	uru5	16
+𒋽𒀕	unu7	7
+𒋽𒀕	unug4	2
+𒋾	de9	2
+𒋾	di3	9
+𒋾	te9	3
+𒋾	tej4	1
+𒋾	ti	8
+𒋾	tibnu	1
+𒋾	tig4	1
+𒋾	tij4	1
+𒋾	til3	8
+𒋾	tila3	1
+𒋾	xe6	1
+𒋾	xi3	3
+𒋿	tana	1
+𒋿	tibnu	1
+𒌀	fum4	2
+𒌀	fumun	2
+𒌀	sumun	2
+𒌀	sun	8
+𒌀	suna	3
+𒌀	tel	1
+𒌀	til	10
+𒌀	uf2	15
+𒌀	ug7	3
+𒌁	dir4	1
+𒌁	ezina3	2
+𒌁	ezinu3	2
+𒌁	fabu	2
+𒌁	fe15	15
+𒌁	gamun2	1
+𒌁	ninni8	2
+𒌁	panav	1
+𒌁	qifat	2
+𒌁	ter	4
+𒌁	tir	6
+𒌁	xer5	1
+𒌁	xir5	1
+𒌂	ezinav	1
+𒌂	ezinuv	1
+𒌃	garadin6	3
+𒌃	karadin6	3
+𒌃	nenni5	1
+𒌃	ninni5	5
+𒌃𒆸	garadin4	5
+𒌃𒆸𒆸	garadin4	5
+𒌃𒆸𒆸	karadin4	5
+𒌄	garadin	8
+𒌄	karadin	8
+𒌅	du2	22
+𒌅	dud2	1
+𒌅	dur11	2
+𒌅	hu2	5
+𒌅	huduf	1
+𒌅	namfefe	1
+𒌅	tu	26
+𒌅	tud	2
+𒌅	tum12	3
+𒌅	tur5	4
+𒌅	xu2	4
+𒌆	aflag2	6
+𒌆	azalag2	6
+𒌆	azlag2	6
+𒌆	dul5	7
+𒌆	i6	10
+𒌆	mu4	11
+𒌆	mur10	2
+𒌆	tafkarin	1
+𒌆	taskarin	1
+𒌆	te5	6
+𒌆	tifkarin	1
+𒌆	tifkarini	1
+𒌆	tu9	18
+𒌆	tubav	1
+𒌆	tug2	5
+𒌆	tuk2	5
+𒌆	tuku2	4
+𒌆	uf4	13
+𒌆	umuf	1
+𒌆𒁽	tugir	1
+𒌆𒌓	aflag	7
+𒌆𒌓	azalag	7
+𒌆𒌓	azlag	7
+𒌇	du12	12
+𒌇	duk2	1
+𒌇	raf2	1
+𒌇	tu12	15
+𒌇	tug	6
+𒌇	tuk	6
+𒌇	tuku	5
+𒌇	tuq	2
+𒌇𒌇	duddu	1
+𒌇𒌇	duttu	1
+𒌈	dam3	1
+𒌈	du4	20
+𒌈	dum	4
+𒌈	eb2	1
+𒌈	eger4	3
+𒌈	egir4	3
+𒌈	ep2	1
+𒌈	gefkadv	1
+𒌈	gifkadv	1
+𒌈	ib2	1
+𒌈	ip2	1
+𒌈	jefkadv	1
+𒌈	jifkadv	1
+𒌈	ri	11
+𒌈	suri	1
+𒌈	tam4	3
+𒌈	tim2	2
+𒌈	tu4	23
+𒌈	tum	12
+𒌈	xu4	2
+𒌈	xum	1
+𒌉	ban3	10
+𒌉	banda3	3
+𒌉	damu	2
+𒌉	di4	8
+𒌉	du13	11
+𒌉	dumu	1
+𒌉	dumv	1
+𒌉	fak7	2
+𒌉	fir6	5
+𒌉	ibila4	2
+𒌉	maru	1
+𒌉	pef7	9
+𒌉	suhufv	1
+𒌉	tu19	8
+𒌉	tul4	5
+𒌉	tur	8
+𒌉	tura	1
+𒌉	turu	1
+𒌉	xur3	3
+𒌉	zerv	1
+𒌉𒀴	ibila2	4
+𒌉𒁹	gena	1
+𒌉𒁹	genan	1
+𒌉𒁹	genna	1
+𒌉𒁹	gina	4
+𒌉𒁹	ginan	1
+𒌉𒁹	ginna	1
+𒌉𒁹	hibis	2
+𒌉𒁹	hibiz	2
+𒌉𒁹	ibilav	1
+𒌉𒂠	dumugi7	1
+𒌉𒂠	kuj5	2
+𒌉𒂠	kun5	5
+𒌉𒊕	ibila3	3
+𒌉𒊩𒌉𒌉	murumv	1
+𒌉𒌉	devdev	1
+𒌉𒌉	di4di4	1
+𒌉𒌉	du13du13	2
+𒌉𒌉	tilv	1
+𒌉𒌉	turtur	1
+𒌉𒍑	ibila	5
+𒌊	zazana	1
+𒌊	zazna	1
+𒌊	zezna	1
+𒌊	zizna	1
+𒌊	zizv	1
+𒌋	1bur3	9
+𒌋	1bur3c	5
+𒌋	1u	9
+𒌋	1uc	9
+𒌋	a6	10
+𒌋	barv	1
+𒌋	bu12	6
+𒌋	bur3	20
+𒌋	bur3c	6
+𒌋	buru3	11
+𒌋	burudv	1
+𒌋	buzur	5
+𒌋	fil3	1
+𒌋	fu4	13
+𒌋	fuf	7
+𒌋	ge14	13
+𒌋	gefburv	1
+𒌋	gibiru	1
+𒌋	giburu	1
+𒌋	giguru	3
+𒌋	guru12	6
+𒌋	ha3	7
+𒌋	hu3	4
+𒌋	puzur	5
+𒌋	u	31
+𒌋	ubuv	1
+𒌋	uc	12
+𒌋	ufur5	2
+𒌋	umun	13
+𒌋	un2	4
+𒌋	utahv	1
+𒌋	utuv	1
+𒌋𒀜	gir4	16
+𒌋𒀜	isi3	1
+𒌋𒀜	isim3	1
+𒌋𒀜	isimu3	2
+𒌋𒀜	kir13	3
+𒌋𒀜	kiriv	1
+𒌋𒁯	afdar	2
+𒌋𒁯	muf7	4
+𒌋𒁯	ugun	3
+𒌋𒁯	ugun3	1
+𒌋𒁯	ugunu	2
+𒌋𒁴	gakkul3	1
+𒌋𒁴	kakkul3	1
+𒌋𒁴	mun6	2
+𒌋𒁵	gakkul	3
+𒌋𒁵	kakkul	3
+𒌋𒁵	mun5	3
+𒌋𒂔	bahar3	4
+𒌋𒂙	efgarv	1
+𒌋𒂙	efgiri	2
+𒌋𒂙	efkiri	2
+𒌋𒂙	fibir	2
+𒌋𒂙	ganu	1
+𒌋𒂙	girv	1
+𒌋𒂙	kir12	4
+𒌋𒂙	kirruv	1
+𒌋𒂙	sibir	2
+𒌋𒂙	ufbar5	4
+𒌋𒂙	ufbur5	3
+𒌋𒂵	dimna	1
+𒌋𒂵	sagv	1
+𒌋𒂵	u14	18
+𒌋𒂵	ud6	2
+𒌋𒂵	ulv	1
+𒌋𒂵	ut6	1
+𒌋𒂵	utah	2
+𒌋𒂵	utu2	5
+𒌋𒂵	zagv	1
+𒌋𒂵	zahan2	1
+𒌋𒂵𒄭	zahan	2
+𒌋𒃶	fagan	2
+𒌋𒃶	fajan	1
+𒌋𒃶	fakan	7
+𒌋𒃶	faman2	1
+𒌋𒃶	saman4	3
+𒌋𒄥	nergalv	1
+𒌋𒄥	ugur	3
+𒌋𒅗	ele	2
+𒌋𒅗	eli	1
+𒌋𒅗	mah3	1
+𒌋𒅗	muh	4
+𒌋𒅗	ugu	6
+𒌋𒅗	ugun3	1
+𒌋𒆤	fagv	1
+𒌋𒆤	fakv	1
+𒌋𒆤	fita4	3
+𒌋𒆤	fudul6	1
+𒌋𒆤	futul6	2
+𒌋𒆤	niginv	1
+𒌋𒈦𒆏	gira	3
+𒌋𒈬	udul8	5
+𒌋𒈬	udun	1
+𒌋𒈬	umun10	4
+𒌋𒈬	utul8	6
+𒌋𒈬	utun	1
+𒌋𒊊	kifi10	9
+𒌋𒊊	kuf5	7
+𒌋𒊊	kufu	5
+𒌋𒊊	kufum4	2
+𒌋𒊕	sagdul	1
+𒌋𒊕	sagfu	1
+𒌋𒊕	sagtufv	1
+𒌋𒊕	sajfu	1
+𒌋𒊕	uguv	1
+𒌋𒊬	baharv	1
+𒌋𒊬	bakiru	1
+𒌋𒊬	bakirum	1
+𒌋𒊬	mahar2	1
+𒌋𒊭	sagv	1
+𒌋𒊭	urum7	4
+𒌋𒊭	usagv	1
+𒌋𒊭	zav	1
+𒌋𒌆	dul	11
+𒌋𒌆	fudul2	5
+𒌋𒌆	fudun2	4
+𒌋𒌆	futul2	6
+𒌋𒌆	tul	7
+𒌋𒌋	2bur3	8
+𒌋𒌋	2bur3c	4
+𒌋𒌋	2u	8
+𒌋𒌋	2uc	8
+𒌋𒌋	amna2	1
+𒌋𒌋	buzur2	4
+𒌋𒌋	famaf2	1
+𒌋𒌋	far4	16
+𒌋𒌋	farru2	1
+𒌋𒌋	fufana2	1
+𒌋𒌋	fufanaku	1
+𒌋𒌋	gefv	10
+𒌋𒌋	gifv	1
+𒌋𒌋	mam	3
+𒌋𒌋	man	3
+𒌋𒌋	mana	1
+𒌋𒌋	mefv	1
+𒌋𒌋	men5	2
+𒌋𒌋	mim3	2
+𒌋𒌋	min3	5
+𒌋𒌋	mina3	1
+𒌋𒌋	naf	1
+𒌋𒌋	nef	2
+𒌋𒌋	nes	1
+𒌋𒌋	nif	2
+𒌋𒌋	nis	2
+𒌋𒌋	niz	1
+𒌋𒌋	puzur2	4
+𒌋𒌋	tab4	1
+𒌋𒌋	utu3	4
+𒌋𒌋	wan	1
+𒌋𒌋𒌋𒐋	bangafv	1
+𒌋𒌓	fu16	3
+𒌋𒌓	nigin4	9
+𒌋𒌓	nim3	3
+𒌋𒌓	ningin4	1
+𒌋𒌓	ufu2	2
+𒌋𒌓	uzu5	1
+𒌋𒌓𒆤	ni9	3
+𒌋𒌓𒆤	nig6	2
+𒌋𒌓𒆤	nigar	1
+𒌋𒌓𒆤	nigin3	10
+𒌋𒌓𒆤	nij6	1
+𒌋𒌓𒆤	nijar	1
+𒌋𒌓𒆤	nijin3	6
+𒌋𒌓𒆤	nimgin3	1
+𒌋𒌓𒆤	ningin3	2
+𒌋𒌪	futulv	1
+𒌋𒍠	buzur3	3
+𒌋𒍠	puzur3	3
+𒌋𒐊	udilia	1
+𒌋𒐊	uia	1
+𒌋𒐊	uya	1
+𒌌	du7	17
+𒌌	mul4	1
+𒌌	rav	1
+𒌌	ru5	10
+𒌌	ul	10
+𒌌	ula	3
+𒌌	ullu	2
+𒌌	ullu3	1
+𒌌	ulu	4
+𒌌	ur6	10
+𒌍	3bur3	7
+𒌍	3bur3c	3
+𒌍	3u	7
+𒌍	3uc	7
+𒌍	ba3	13
+𒌍	batu	1
+𒌍	cin	1
+𒌍	ef	23
+𒌍	efa2	4
+𒌍	efe	7
+𒌍	es2	3
+𒌍	fib0	4
+𒌍	fip0	2
+𒌍	if3	9
+𒌍	is5	1
+𒌍	nan3	1
+𒌍	sin	4
+𒌍	uf18	2
+𒌍	ufu3	1
+𒌎	garadin10	1
+𒌎	karadin10	1
+𒌏	garadin9	2
+𒌏	karadin9	2
+𒌐	bargi	1
+𒌐	mafgi	1
+𒌑	ba6	10
+𒌑	bu11	7
+𒌑	fam	5
+𒌑	hazabur	1
+𒌑	kazab	1
+𒌑	kazabu	1
+𒌑	kazabur	1
+𒌑	kazbi	1
+𒌑	kazbu	1
+𒌑	kefv	1
+𒌑	kilibu	1
+𒌑	kuf3	9
+𒌑	kufumv	1
+𒌑	kuzbi	1
+𒌑	kuzbu	1
+𒌑	mafammi	1
+𒌑	maffam	1
+𒌑	matfammi	1
+𒌑	pu11	1
+𒌑	sam	3
+𒌑	tefbi	1
+𒌑	u2	30
+𒌑	ugav	1
+𒌑	wa3	4
+𒌑	wuv	1
+𒌑𒄉	ad5	3
+𒌑𒄉	adda3	3
+𒌑𒄉	addu2	3
+𒌑𒄉	axu	1
+𒌑𒄉	kif16	1
+𒌑𒄉	kifa	2
+𒌑𒄉	kifeg	2
+𒌑𒄉	kifek	1
+𒌑𒄉	kifi16	3
+𒌑𒄉	kifig	2
+𒌑𒄉	kifik	2
+𒌑𒄑𒈪	dimmuf	2
+𒌑𒄑𒈪	dimuf	1
+𒌑𒄑𒊬	muthum	1
+𒌑𒅗	musug2	3
+𒌑𒅗	muzug2	2
+𒌑𒅗	usug2	4
+𒌑𒅗	uzug2	5
+𒌑𒆠𒋧𒂵	gud3	9
+𒌑𒆳𒉌𒌇𒆠	musug4	2
+𒌑𒆳𒉌𒌇𒆠	muzug4	1
+𒌑𒆳𒉌𒌇𒆠	usug4	2
+𒌑𒆳𒉌𒌇𒆠	uzug4	3
+𒌑𒆳𒊏	fembirida	1
+𒌑𒆳𒊏	fimbirida	1
+𒌑𒆳𒍝𒈽𒆠	namri	1
+𒌑𒆳𒍝𒈽𒆠	namru	1
+𒌑𒉀𒂵	uga	5
+𒌑𒊓	didav	1
+𒌑𒊓	pihuv	1
+𒌑𒊓𒅗𒆕	pihuv	1
+𒌑𒊕	muzug	3
+𒌑𒊕	uzug3	4
+𒌑𒌫	ufbarv	1
+𒌑𒍝𒈹	fubav	1
+𒌑𒍝𒈹	fubuv	1
+𒌒	ar2	5
+𒌒	ara2	7
+𒌒	ub	7
+𒌒	uba	3
+𒌒	ubda	2
+𒌒	ubu2	2
+𒌒	up	2
+𒌒	warv	1
+𒌒𒈨	ummav	1
+𒌒𒊑	zamin	1
+𒌓	a12	4
+𒌓	ah3	4
+𒌓	al5	4
+𒌓	amna	2
+𒌓	ara7	2
+𒌓	ayav	1
+𒌓	bab2	1
+𒌓	babar	2
+𒌓	babbar	2
+𒌓	bar6	4
+𒌓	barav	1
+𒌓	bef12	1
+𒌓	ber2	3
+𒌓	bir2	9
+𒌓	citu	1
+𒌓	da7	8
+𒌓	dag2	5
+𒌓	dam2	2
+𒌓	e8	6
+𒌓	famaf	2
+𒌓	farag	2
+𒌓	gal8	4
+𒌓	ha5	5
+𒌓	had2	3
+𒌓	hada2	1
+𒌓	haf3	2
+𒌓	hef	3
+𒌓	hif	4
+𒌓	his	1
+𒌓	hud2	3
+𒌓	kum4	2
+𒌓	la7	4
+𒌓	lah	8
+𒌓	lih	4
+𒌓	luhv	1
+𒌓	macit	1
+𒌓	par	6
+𒌓	para	10
+𒌓	pef12	4
+𒌓	per	1
+𒌓	pir	4
+𒌓	pirig2	2
+𒌓	pirij2	2
+𒌓	ra3	5
+𒌓	sa16	7
+𒌓	salah	1
+𒌓	siki2	2
+𒌓	ta5	5
+𒌓	tam	6
+𒌓	tu2	25
+𒌓	u4	28
+𒌓	ud	6
+𒌓	ug4	6
+𒌓	ul6	5
+𒌓	um2	2
+𒌓	un5	1
+𒌓	ut	4
+𒌓	uta	1
+𒌓	utu	6
+𒌓	ux	1
+𒌓	wacit	1
+𒌓	xam2	1
+𒌓	zalag	2
+𒌓	zalaga	1
+𒌓	zalah	1
+𒌓	zalaqav	1
+𒌓	zalav	1
+𒌓𒀀	pef9	7
+𒌓𒀊	ararama2	1
+𒌓𒀊	ararma2	1
+𒌓𒀊	larsa2	1
+𒌓𒀊	larsam2	1
+𒌓𒀕	arar	1
+𒌓𒀕	ararama	2
+𒌓𒀕	ararma	2
+𒌓𒀕	larsa	2
+𒌓𒀕	larsam	2
+𒌓𒀭𒋀𒆠	id4	6
+𒌓𒀭𒋀𒆠	it4	1
+𒌓𒀭𒋀𒆠	itav	1
+𒌓𒀭𒋀𒆠	iti6	3
+𒌓𒀭𒋀𒆠	itudv	1
+𒌓𒀭𒌓	ferrida	1
+𒌓𒁺	ara4	5
+𒌓𒁺	e3	11
+𒌓𒁺	ed2	3
+𒌓𒁺	edav	1
+𒌓𒁺	i10	6
+𒌓𒁺	saguf	1
+𒌓𒁺	sagus	1
+𒌓𒁺𒁍	a12ra2bu	1
+𒌓𒃶	gidi6	1
+𒌓𒄒𒉣	buranun	1
+𒌓𒄒𒉣	buranuna	1
+𒌓𒄒𒉣	buranunu	1
+𒌓𒄒𒉣	burunun	1
+𒌓𒄒𒉣	burununa	1
+𒌓𒄒𒉣	sippar	1
+𒌓𒄒𒉣	zimbir	1
+𒌓𒄯	kaz9	1
+𒌓𒄷𒄭𒉣	abbununna	1
+𒌓𒄷𒄭𒉣	abbununnu	1
+𒌓𒄷𒄭𒉣	ibbanunna	1
+𒌓𒅗𒁇	sipar	1
+𒌓𒅗𒁇	zabar	3
+𒌓𒅗𒁇	zibar	2
+𒌓𒆤	niginv	1
+𒌓𒈣𒀏	sirara4	4
+𒌓𒈣𒀏𒆠𒋳	sirara6	2
+𒌓𒈣𒀏𒋓	sirara2	6
+𒌓𒈣𒀏𒋳	sirara3	5
+𒌓𒉌	abnu	1
+𒌓𒉌	atumv	1
+𒌓𒉌	nav	1
+𒌓𒉌	yav	1
+𒌓𒉌	zav	1
+𒌓𒉣	adab	1
+𒌓𒉣	adaba	1
+𒌓𒉣	arab	1
+𒌓𒉣	darengal	1
+𒌓𒉣	durungal	1
+𒌓𒉣	isurungal	1
+𒌓𒉣	suruengal	1
+𒌓𒉣	surugal	1
+𒌓𒉣	surungal	1
+𒌓𒉣	turungal	1
+𒌓𒉣	usab	1
+𒌓𒊩𒄸	algamef	1
+𒌓𒊩𒄸	algames	1
+𒌓𒊩𒄸	algamis	1
+𒌓𒊬	faragv	1
+𒌓𒊬	farav	1
+𒌓𒊬	u4sakar	1
+𒌓𒋀𒆠	idv	1
+𒌓𒋀𒆠	itiv	1
+𒌓𒌓	babar2	1
+𒌓𒌓	babbar2	1
+𒌓𒌓	dadag	1
+𒌓𒌓	hahad	1
+𒌓𒌓	hahhadv	1
+𒌓𒌓	huhud	1
+𒌓𒌓	larag2	1
+𒌓𒌓𒀝	larag	2
+𒌔	ah6	1
+𒌔	akfak	4
+𒌔	garu	1
+𒌔	huya	1
+𒌔	kef18	2
+𒌔	kefi18	1
+𒌔	kua2	1
+𒌔	kufav	1
+𒌔	kufu3	3
+𒌔	kuia	1
+𒌔	kuwa2	1
+𒌔	kuya2	2
+𒌔	u,4	1
+𒌔	uh2	5
+𒌔	uhu2	1
+𒌕	itudv	1
+𒌖	itima2	2
+𒌖	utima2	1
+𒌗	a13	3
+𒌗	arhu	1
+𒌗	du16	8
+𒌗	id8	2
+𒌗	iti	8
+𒌗	itid	2
+𒌗	itu	4
+𒌗	itud	3
+𒌗	u22	11
+𒌗𒀭𒋀𒆠	iti7	2
+𒌘	murubv	1
+𒌘	muruv	1
+𒌘	murv	1
+𒌘	nesajv	1
+𒌘	nisajv	1
+𒌘	sajv	1
+𒌘	zajv	1
+𒌙	muru13	2
+𒌙	murub6	2
+𒌙	murv	1
+𒌙	nesag3	1
+𒌙	nisag3	1
+𒌙	sagv	1
+𒌚	itudv	1
+𒌚𒆤	ni11	1
+𒌚𒆤	nigin10	3
+𒌚𒆵	akfak3	2
+𒌛	iti2	7
+𒌛	itid2	1
+𒌛	itu2	3
+𒌛	itud2	2
+𒌜	fedu	3
+𒌜	fedu2	2
+𒌜	gidim4	2
+𒌜	rabicu	1
+𒌜	udug	2
+𒌜	uduv	1
+𒌜	utug	3
+𒌝	deh2	2
+𒌝	dehi2	3
+𒌝	dih2	2
+𒌝	dihi2	2
+𒌝	fumugv	1
+𒌝	samag	7
+𒌝	sumug	6
+𒌝	teh2	1
+𒌝	tehi2	3
+𒌝	u16	17
+𒌝	um	3
+𒌝	umu	1
+𒌝𒆸	samagv	1
+𒌝𒆸	sumugv	1
+𒌝𒈨	eme2	8
+𒌝𒈨	emeda	2
+𒌝𒈨	ummeda	2
+𒌞	samag5	3
+𒌞	sumug5	2
+𒌟	emeda3	1
+𒌟	ummeda2	1
+𒌠	samag2	6
+𒌠	sumug2	5
+𒌡	samag3	5
+𒌡	sumug3	4
+𒌡𒆸	samag4	4
+𒌡𒆸	sumug4	3
+𒌢	sigv	1
+𒌢	umbin	1
+𒌣	simug	1
+𒌣	umum	1
+𒌣	umun2	12
+𒌤	abzuv	1
+𒌤	da9	6
+𒌤	de2	8
+𒌤	di8	4
+𒌤	dim6	9
+𒌤	du19	6
+𒌤	mum	1
+𒌤	mun2	6
+𒌤	ninagal	1
+𒌤	si7	16
+𒌤	siu	1
+𒌤	xe5	2
+𒌥	dev	1
+𒌦	kalam	3
+𒌦	kalama	1
+𒌦	kanaj	1
+𒌦	kanam	1
+𒌦	u12	20
+𒌦	ug3	7
+𒌦	uga3	3
+𒌦	uj3	2
+𒌦	uku3	3
+𒌦	umv	1
+𒌦	un	5
+𒌦	unu4	10
+𒌧	kalamv	1
+𒌨	a8	8
+𒌨	aia3	2
+𒌨	aya3	3
+𒌨	daf	4
+𒌨	das	1
+𒌨	def3	3
+𒌨	dulv	1
+𒌨	fuzi	1
+𒌨	kalbu	1
+𒌨	leq	1
+𒌨	li7	6
+𒌨	lig	1
+𒌨	lik	2
+𒌨	liki	1
+𒌨	liq	3
+𒌨	lu6	6
+𒌨	nigv	1
+𒌨	ru7	8
+𒌨	surv	1
+𒌨	tac	1
+𒌨	taf	3
+𒌨	tafa	1
+𒌨	tan8	1
+𒌨	tas	1
+𒌨	taz	1
+𒌨	tef2	1
+𒌨	tes2	1
+𒌨	tic2	1
+𒌨	tif2	1
+𒌨	tis2	1
+𒌨	tiz2	1
+𒌨	ur	15
+𒌨	ura	6
+𒌨	uru13	8
+𒌨	xaf	1
+𒌨𒈤	nefa	1
+𒌩	liri8	1
+𒌩	liru8	1
+𒌩	lirum8	2
+𒌩	urbigu	3
+𒌩	urbingu	3
+𒌩	urur	1
+𒌪	dul9	3
+𒌪	fudul4	3
+𒌪	fudul5	2
+𒌪	fudun5	1
+𒌪	futul5	3
+𒌪	futun5	1
+𒌪	tul7	2
+𒌫	ur2	14
+𒌫	uru8	13
+𒌬	urum9	2
+𒌯	eren8	1
+𒌯	erim7	2
+𒌯	erin9	1
+𒌯	urum4	7
+𒌯	uruv	1
+𒌰	ufbar	8
+𒌰	ufbur	7
+𒌱	ufbar7	2
+𒌱	ufbur7	1
+𒌱	urum8	3
+𒌲	muru4	8
+𒌲	murum4	5
+𒌲	ufbar3	6
+𒌲	ufbur3	5
+𒌲	ur9	7
+𒌲	uru7	14
+𒌲	urum2	9
+𒌳	ar	6
+𒌴	gur15	8
+𒌴	ur4	12
+𒌴	ura4	4
+𒌵	ari	5
+𒌵	kinda2	1
+𒌵	tila	2
+𒌵	tilla	6
+𒌵	ur10	6
+𒌵	uri	5
+𒌵	uru19	2
+𒌶	uri3	3
+𒌶	urimv	1
+𒌶	urin	2
+𒌶	uru3	18
+𒌶	urun	2
+𒌷	al8	2
+𒌷	ala	4
+𒌷	ale	1
+𒌷	ali	1
+𒌷	alu	1
+𒌷	er4	7
+𒌷	ere	4
+𒌷	eri	9
+𒌷	figv	1
+𒌷	ir4	10
+𒌷	iri	5
+𒌷	lu8	4
+𒌷	re2	7
+𒌷	ri2	10
+𒌷	ru9	6
+𒌷	u19	14
+𒌷	ulu4	1
+𒌷	uru	20
+𒌷𒈨𒌋𒌋𒌋	ala2	3
+𒌸	ararim	2
+𒌸	arv	1
+𒌸	nagv	1
+𒌸	ru14	1
+𒌸	uru18	3
+𒌸	urua	1
+𒌺	barimv	1
+𒌺	kin5	4
+𒌺	ukken	1
+𒌺	ukkin	1
+𒌺	unken	1
+𒌺	unkin	1
+𒌼	fakir3	2
+𒌼	fakira3	1
+𒌼	fikira3	1
+𒌽	araliv	1
+𒌽	urugalv	1
+𒌾	ru11	4
+𒌾	ubv	1
+𒌾	uru11	10
+𒌾	urub	1
+𒌾	urutamga	2
+𒌿	erim3	6
+𒌿	erimmav	1
+𒌿	erin3	6
+𒌿	irimmav	1
+𒍀	fakir	3
+𒍀	fakira	3
+𒍀	fakiri	1
+𒍀	fegv	1
+𒍀	figv	1
+𒍀	furumv	1
+𒍀	gur5	18
+𒍀	guru5	10
+𒍀	guruf3	3
+𒍀	kur12	4
+𒍁	irifeb	1
+𒍁	urufeb	1
+𒍁	urufib	2
+𒍂	asal	2
+𒍂	asar	2
+𒍂	asara	1
+𒍂	asari	1
+𒍂	asaru	1
+𒍂	asav	1
+𒍂	banfurv	1
+𒍂	filig	3
+𒍂	ifhuru2	4
+𒍂	ilumer2	2
+𒍂	nurili	1
+𒍂	silig	6
+𒍃	bunv	1
+𒍇	gal3	7
+𒍇	gifgal	1
+𒍇	jifgal	1
+𒍇	lu7	5
+𒍇	qal3	2
+𒍇	suk3	1
+𒍇	u18	15
+𒍇	ul12	2
+𒍇	ulu3	2
+𒍇	uru17	4
+𒍇	zik3	1
+𒍉	fegv	1
+𒍉	figv	1
+𒍋	feg5	11
+𒍋	fig5	2
+𒍋	sigv	1
+𒍋𒍋	feffeg	1
+𒍍	ararimv	1
+𒍍	erarimv	1
+𒍍	erim6	3
+𒍍	erin6	3
+𒍍	eriv	1
+𒍍	ru4	11
+𒍍	uru2	19
+𒍍	urufibv	1
+𒍍	urumv	1
+𒍍	ururim	1
+𒍍	urutamga2	1
+𒍎	banfur	4
+𒍎	banfura	1
+𒍎	bansur	3
+𒍎	filig5	2
+𒍎	panfur	1
+𒍎	silig5	2
+𒍏	da5	10
+𒍏	dab6	2
+𒍏	fen2	5
+𒍏	mebulug	3
+𒍏	menbulug	3
+𒍏	minbulug	3
+𒍏	urud	2
+𒍏	uruda	1
+𒍏	urudu	2
+𒍐	samagv	1
+𒍐	sumugv	1
+𒍐𒆸	samagv	1
+𒍐𒆸	sumugv	1
+𒍐𒌋	samagv	1
+𒍑	gef3	12
+𒍑	gif3	2
+𒍑	gurufv	1
+𒍑	if10	2
+𒍑	jef3	1
+𒍑	jif3	1
+𒍑	mefv	1
+𒍑	mifv	1
+𒍑	ned	1
+𒍑	net	1
+𒍑	nex	1
+𒍑	nid	1
+𒍑	ninta	2
+𒍑	nintah	3
+𒍑	nintahu	1
+𒍑	nit	1
+𒍑	nita	5
+𒍑	nitah	3
+𒍑	nitahu	1
+𒍑	nittav	1
+𒍑	nix	1
+𒍑	uc2	11
+𒍑	uf	16
+𒍑	unu8	6
+𒍑	uo	1
+𒍑	us2	5
+𒍑	usa2	2
+𒍑	usu2	2
+𒍑	uz2	4
+𒍑𒁇	uttu5	3
+𒍑𒁇	uxu5	2
+𒍑𒁍𒁕	arahv	1
+𒍑𒁮	gidlam2	3
+𒍑𒁮	gitlam2	3
+𒍑𒁮	jidlam2	3
+𒍑𒁮	jitlam2	2
+𒍑𒁮	madav	1
+𒍑𒁮	nidalam2	3
+𒍑𒁮	nidlam2	3
+𒍑𒁮	nitadam2	3
+𒍑𒁮	nitalam2	3
+𒍑𒁮	nitlam2	3
+𒍑𒂵	bunga	1
+𒍑𒂵	bungu	1
+𒍑𒆪	gala	11
+𒍑𒆪	galv	1
+𒍑𒆪	nitav	1
+𒍑𒊓	dida2	2
+𒍑𒊓	pihu5	3
+𒍑𒊩𒁮	gidlam3	2
+𒍑𒊩𒁮	gitlam3	2
+𒍑𒊩𒁮	jidlam3	2
+𒍑𒊩𒁮	jitlam3	1
+𒍑𒊩𒁮	nidalam3	2
+𒍑𒊩𒁮	nidlam3	2
+𒍑𒊩𒁮	nitalam3	2
+𒍑𒊩𒁮	nitlam3	2
+𒍑𒌆𒉿	uftu2	1
+𒍑𒌆𒉿	uftug2	1
+𒍒	kaf3	4
+𒍒	kisi	2
+𒍓	galav	1
+𒍔	gefv	10
+𒍕	dan6	2
+𒍕	tan6	3
+𒍖	ufv	1
+𒍗	addav	1
+𒍘	ufumv	1
+𒍙	utudi	1
+𒍙	utuki	1
+𒍚	surv	1
+𒍚	ud5	3
+𒍚	uda5	2
+𒍚	us3	4
+𒍚	ut5	2
+𒍚	uz3	3
+𒍚	uza3	1
+𒍚	uzud	1
+𒍚𒆜	guana	1
+𒍛	mev	1
+𒍛	qablu	1
+𒍜	fer4	5
+𒍜	feru	1
+𒍜	fir4	7
+𒍜	firam	1
+𒍜	firim	1
+𒍜	firu	1
+𒍜	firum	1
+𒍜	usuv	1
+𒍜	uzu	4
+𒍝	ca	2
+𒍝	sa3	20
+𒍝	za	7
+𒍝	zagga2	1
+𒍝𒀭𒈽	fubav	1
+𒍝𒀭𒈽	zannaruv	1
+𒍝𒂆	nir2	7
+𒍝𒂇	nir7	2
+𒍝𒄢	gagv	1
+𒍝𒄢	gug	7
+𒍝𒄢	guq	1
+𒍝𒅁	nir5	4
+𒍝𒆳	geftaev	1
+𒍝𒆳	gifta,e2	1
+𒍝𒆳	gifta,i2	1
+𒍝𒆳	nira2	2
+𒍝𒆳𒀀	zagindur	1
+𒍝𒈹	fub8	2
+𒍝𒈹	fuba2	5
+𒍝𒈹	fubuv	1
+𒍝𒈹	halbav	1
+𒍝𒈹	suba2	3
+𒍝𒈹	zanaru2	1
+𒍝𒈹	zannaru2	2
+𒍝𒈹𒀕	sugal2	6
+𒍝𒈹𒀕	zabala2	6
+𒍝𒈹𒀕	zabalam2	5
+𒍝𒈽	fub7	3
+𒍝𒈽	fuba	6
+𒍝𒈽	halba3	4
+𒍝𒈽	halbi3	4
+𒍝𒈽	halbu3	3
+𒍝𒈽	suba	4
+𒍝𒈽	zannaru	3
+𒍝𒈽𒀕	panu	1
+𒍝𒈽𒀕	sugal	7
+𒍝𒈽𒀕	unu11	3
+𒍝𒈽𒀕	zabala	7
+𒍝𒈽𒀕	zabalam	6
+𒍝𒈽𒂞	fufuv	1
+𒍝𒉏	nir3	6
+𒍝𒉏	nira3	1
+𒍝𒋢	nir4	5
+𒍞	ad4	4
+𒍞	addav	1
+𒍞	addu4	1
+𒍟	geftae	2
+𒍟	gifta,e	2
+𒍟	gifta,i	2
+𒍟	giftae	1
+𒍟	jeftae	1
+𒍠	bute	1
+𒍠	buti	1
+𒍠	butu	1
+𒍠	cak	1
+𒍠	en7	3
+𒍠	puta	1
+𒍠	pute	1
+𒍠	puti	1
+𒍠	putu	1
+𒍠	sak6	1
+𒍠	sav	1
+𒍠	za3	5
+𒍠	zag	4
+𒍠	zak	2
+𒍠	zaq	3
+𒍠	zik0	3
+𒍠𒀭	usug	5
+𒍠𒀭	uzug	6
+𒍠𒂵	budu	1
+𒍠𒄩	budu	1
+𒍠𒄩	effad	1
+𒍠𒄩	efsad	1
+𒍠𒄩	enku	2
+𒍠𒄩	enkud	1
+𒍠𒄩	essad	1
+𒍡	zamv	1
+𒍢	ce	2
+𒍢	ci	4
+𒍢	se20	4
+𒍢	si20	6
+𒍢	ze2	2
+𒍢	zi2	6
+𒍣	ce2	1
+𒍣	ci2	3
+𒍣	se2	10
+𒍣	si2	21
+𒍣	ze	3
+𒍣	zi	7
+𒍣	zid	2
+𒍣	zig3	2
+𒍣𒈨𒌋𒌋𒌋	ballatu	1
+𒍤𒀀	afkiv	1
+𒍤𒀀	fubv	1
+𒍤𒀀	fumun	2
+𒍤𒀀	ginv	1
+𒍤𒀀	gugv	1
+𒍤𒀀	lamahufv	1
+𒍤𒀀	mudv	1
+𒍤𒀀	numunv	1
+𒍤𒀀	suluhu3	3
+𒍤𒀀	sulumhi3	2
+𒍤𒀀	zukum	2
+𒍤𒀀	zuluhu3	2
+𒍤𒀀	zulumhi3	1
+𒍤𒂠	fub5	5
+𒍤𒆸	afki	2
+𒍤𒆸	fub5	5
+𒍤𒆸	fumun	2
+𒍤𒆸	gin4	6
+𒍤𒆸	gug4	4
+𒍤𒆸	lamahuf	2
+𒍤𒆸	mud7	3
+𒍤𒆸	numun2	3
+𒍤𒆸	suluhu3	3
+𒍤𒆸	sulumhi3	2
+𒍤𒆸	zukum	2
+𒍤𒆸	zuluhu3	2
+𒍤𒆸	zulumhi3	1
+𒍥	guruv	1
+𒍥	gurv	1
+𒍥	karav	1
+𒍥	karv	1
+𒍥	kiriv	1
+𒍥	zi3	5
+𒍥	zid2	1
+𒍥	zuv	1
+𒍥𒈖	titabv	1
+𒍦	cib	2
+𒍦	cibi	1
+𒍦	cip	1
+𒍦	fib4	1
+𒍦	kad6	2
+𒍦	sib3	1
+𒍦	sip3	2
+𒍦	sum5	3
+𒍦	zeb	3
+𒍦	zib	4
+𒍦	zip	2
+𒍦	zub2	1
+𒍧	bag4	2
+𒍧	sumv	1
+𒍨	cib2	1
+𒍨	haf2	3
+𒍨	hef2	2
+𒍨	hif2	3
+𒍨	zaq4	1
+𒍨	zeb2	2
+𒍨	zib2	3
+𒍨	zig	4
+𒍨	zik	4
+𒍨	ziq	2
+𒍨	ziqi	1
+𒍩	ziz2	5
+𒍪	cu2	1
+𒍪	ka14	2
+𒍪	ki6	3
+𒍪	su2	19
+𒍪	zav	1
+𒍪	zu	9
+𒍪𒀊	absu	1
+𒍪𒀊	abzu	2
+𒍫	zu5	5
+𒍬	azu	1
+𒍬	ufbar2	7
+𒍬	ufbur2	6
+𒍬	uzu2	3
+𒍭	zabar2	2
+𒍭	zubur	1
+𒍮	cim	1
+𒍮	cu	2
+𒍮	cum	1
+𒍮	fu15	4
+𒍮	garig	1
+𒍮	gazum2	1
+𒍮	haf4	1
+𒍮	hal2	1
+𒍮	ri4	8
+𒍮	rig2	10
+𒍮	rij2	1
+𒍮	rik2	2
+𒍮	rimv	1
+𒍮	riq2	1
+𒍮	sim5	2
+𒍮	su14	7
+𒍮	sum2	6
+𒍮	zu3	7
+𒍮	zum	1
+𒐀	2af	13
+𒐀	2afc	14
+𒐀	2iku	7
+𒐁	3af	12
+𒐁	3afc	13
+𒐁	3iku	6
+𒐂	4af	10
+𒐂	4afc	10
+𒐂	4iku	4
+𒐃	5af	8
+𒐃	5afc	8
+𒐃	5iku	3
+𒐄	6af	7
+𒐄	6afc	7
+𒐅	7af	5
+𒐅	7afc	5
+𒐆	8af	3
+𒐆	8afc	3
+𒐇	9af	1
+𒐇	9afc	1
+𒐈	3dif	15
+𒐈	3difc	16
+𒐉	4barig	1
+𒐉	4bariga	1
+𒐉	4barigac	1
+𒐉	4barigc	1
+𒐉	4dif	14
+𒐉	4difc	15
+𒐉	limmu5	2
+𒐉	limu5	1
+𒐉	limv	1
+𒐉	nigidalimmu	1
+𒐉	nilimmu	1
+𒐊	5dif	12
+𒐊	5difc	12
+𒐊	i2	14
+𒐊	ia2	8
+𒐋	6dif	11
+𒐋	6difc	11
+𒐋	af3	24
+𒐋	afa3	2
+𒐋	affa3	1
+𒐋	defav	1
+𒐌	7dif	10
+𒐌	7difc	10
+𒐍	8dif	8
+𒐍	8difc	8
+𒐍	usa	3
+𒐍	ussu	3
+𒐎	9difca	2
+𒐎	9difd	1
+𒐎	elimmuv	1
+𒐎	ilimmuv	1
+𒐎	ilimv	1
+𒐏	4bur3	6
+𒐏	4bur3c	2
+𒐏	4u	6
+𒐏	4uc	6
+𒐏	fanabaku2	1
+𒐏	fanabi2	1
+𒐏	limmu3	4
+𒐏	limu3	3
+𒐏	nimin	3
+𒐏	nimina	1
+𒐏	nin5	6
+𒐏	nina4	1
+𒐐	5bur3	5
+𒐐	5bur3c	1
+𒐐	5u	5
+𒐐	5uc	5
+𒐐	illil2	1
+𒐐	kingusili2	1
+𒐐	ninniv	1
+𒐐	ninnu	3
+𒐐	ninuv	1
+𒐑	6bur3	4
+𒐑	6u	4
+𒐑	6uc	4
+𒐒	7bur3	3
+𒐒	7u	3
+𒐒	7uc	3
+𒐓	8bur3	2
+𒐓	8u	2
+𒐓	8uc	2
+𒐔	9bur3	1
+𒐔	9u	1
+𒐔	9uc	1
+𒐕	1gef2	9
+𒐕	1gef2c	9
+𒐕	gef2	13
+𒐕	gef2c	10
+𒐕	gefta	1
+𒐕	gi3	15
+𒐕	gif2	3
+𒐕	jef2	2
+𒐕	jef2c	1
+𒐕	jif2	2
+𒐖	2gef2	8
+𒐖	2gef2c	8
+𒐗	3gef2	7
+𒐗	3gef2c	7
+𒐘	4gef2	6
+𒐘	4gef2c	6
+𒐙	5gef2	5
+𒐙	5gef2c	5
+𒐚	6gef2	4
+𒐚	6gef2c	4
+𒐛	7gef2	3
+𒐛	7gef2c	3
+𒐜	8gef2	2
+𒐜	8gef2c	2
+𒐝	9gef2	1
+𒐝	9gef2c	1
+𒐞	1gef,u	5
+𒐞	1gef,uc	5
+𒐞	1gefu	5
+𒐞	1gefuc	5
+𒐞	gef,u	6
+𒐞	jef,u	1
+𒐞	jef,uc	1
+𒐟	2gef,u	4
+𒐟	2gef,uc	4
+𒐟	2gefu	4
+𒐟	2gefuc	4
+𒐠	3gef,u	3
+𒐠	3gef,uc	3
+𒐠	3gefu	3
+𒐠	3gefuc	3
+𒐡	4gef,u	2
+𒐡	4gef,uc	2
+𒐡	4gefu	2
+𒐡	4gefuc	2
+𒐢	5gef,u	1
+𒐢	5gef,uc	1
+𒐢	5gefu	1
+𒐢	5gefuc	1
+𒐣	2far2	9
+𒐣	2far2c	9
+𒐤	3far2	8
+𒐤	3far2c	8
+𒐥	3far2cv	7
+𒐥	3far2v	7
+𒐦	4far2	6
+𒐦	4far2c	6
+𒐧	5far2	5
+𒐧	5far2c	5
+𒐨	6far2	4
+𒐨	6far2c	4
+𒐩	7far2	3
+𒐩	7far2c	3
+𒐪	8far2	2
+𒐪	8far2c	2
+𒐫	9far2	1
+𒐫	9far2c	1
+𒐬	1far,u	6
+𒐬	1far,uc	6
+𒐬	1faru	6
+𒐬	1faruc	6
+𒐭	2far,u	5
+𒐭	2far,uc	5
+𒐭	2faru	5
+𒐭	2faruc	5
+𒐮	3far,u	4
+𒐮	3far,uc	4
+𒐮	3faru	4
+𒐮	3faruc	4
+𒐯	3far,ucv	3
+𒐯	3far,uv	3
+𒐯	3farucv	3
+𒐯	3faruv	3
+𒐰	4far,u	2
+𒐰	4far,uc	2
+𒐰	4faru	2
+𒐰	4faruc	2
+𒐱	5far,u	1
+𒐱	5far,uc	1
+𒐱	5faru	1
+𒐱	5faruc	1
+𒐲	fargaldif	1
+𒐳	fargalmin	1
+𒐴	1bur,u	6
+𒐴	1bur,uc	6
+𒐴	bur,u	7
+𒐴	bur,uc	7
+𒐵	2bur,u	5
+𒐵	2bur,uc	5
+𒐶	3bur,u	4
+𒐶	3bur,uc	4
+𒐷	3bur,ucv	3
+𒐷	3bur,uv	3
+𒐸	4bur,u	2
+𒐸	4bur,uc	2
+𒐹	5bur,u	1
+𒐹	5bur,uc	1
+𒐺	3afv	11
+𒐺	3afvc	11
+𒐺	ef16	8
+𒐻	3afcv	12
+𒐻	3afv	11
+𒐻	3ikuv	5
+𒐻	ef21	3
+𒐼	4difcv	14
+𒐼	4difv	13
+𒐼	lammu	3
+𒐼	limmu	6
+𒐼	limu	5
+𒐽	4afv	9
+𒐽	4afvc	9
+𒐽	limmu4	3
+𒐾	4difv	13
+𒐾	4difvc	13
+𒐾	limmuv	1
+𒐿	4difv	13
+𒐿	4difvc	13
+𒐿	limmuv	1
+𒑀	6afv	6
+𒑀	6afvc	6
+𒑀	af9	18
+𒑁	7afv	4
+𒑁	7afvc	4
+𒑁	imin3	2
+𒑂	7difcv	9
+𒑂	7difv	9
+𒑂	iminv	1
+𒑃	7difcvb	1
+𒑃	7difvb	1
+𒑃	iminv	1
+𒑄	8difv	7
+𒑄	ussu	3
+𒑅	8afv	2
+𒑅	8afvc	2
+𒑅	ussu3	1
+𒑆	9dif	6
+𒑆	9difc	7
+𒑆	ilimmu	5
+𒑇	9difcva	1
+𒑇	9difva	1
+𒑇	ilimmu3	3
+𒑈	9difcv	6
+𒑈	9difv	5
+𒑈	ilimmu4	2
+𒑉	9difv	5
+𒑉	9difvc	5
+𒑉	ilimmuv	1
+𒑊	2aft	5
+𒑊	2aftc	5
+𒑋	3aft	4
+𒑋	3aftc	4
+𒑌	4aft	3
+𒑌	4aftc	3
+𒑍	5aft	2
+𒑍	5aftc	2
+𒑎	6aft	1
+𒑎	6aftc	1
+𒑏	1ban2	7
+𒑏	1ban2c	9
+𒑏	ban2	12
+𒑏	ban2c	10
+𒑏	ban2v	11
+𒑏	banda2	4
+𒑏	sutu	1
+𒑐	2ban2	6
+𒑐	2ban2c	8
+𒑐	bamen	1
+𒑐	bamin	1
+𒑐	banmin	1
+𒑑	3ban2	5
+𒑑	3ban2c	7
+𒑒	4ban2	4
+𒑒	4ban2c	6
+𒑓	4ban2cv	5
+𒑓	4ban2v	3
+𒑓	4ban2vc	4
+𒑔	5ban2	2
+𒑔	5ban2c	3
+𒑕	5ban2cv	2
+𒑕	5ban2v	1
+𒑕	5ban2vc	1
+𒑖	2barig	3
+𒑖	2bariga	3
+𒑖	2barigac	3
+𒑖	2barigc	3
+𒑖	nigidamin	1
+𒑖	nimin3	2
+𒑗	3barig	2
+𒑗	3bariga	2
+𒑗	3barigac	2
+𒑗	3barigc	2
+𒑗	nief	1
+𒑗	nigidaef	1
+𒑘	1efe3	2
+𒑘	1efe3c	2
+𒑘	efe3c	3
+𒑙	2efe3	1
+𒑙	2efe3c	1
+𒑚	13dif	3
+𒑚	13difc	3
+𒑚	fudav	1
+𒑚	fufana	2
+𒑚	fuffanv	1
+𒑛	23dif	2
+𒑛	23difc	2
+𒑛	fanaba	1
+𒑛	fanabi	2
+𒑛	fanapi	1
+𒑛	fudaminv	1
+𒑜	56dif	1
+𒑜	56difc	1
+𒑜	kingusila	1
+𒑜	kingusili	2
+𒑜	qimku	1
+𒑝	13difc	3
+𒑞	23difc	2
+𒑟	18	1
+𒑟	noneovereight	1
+𒑠	14	3
+𒑠	14iku	1
+𒑠	noneoverfour	1
+𒑡	16	2
+𒑡	noneoversix	1
+𒑢	14	3
+𒑢	noneoverfour	1

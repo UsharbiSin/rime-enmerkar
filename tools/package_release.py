@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+from datetime import datetime, timedelta
 import hashlib
 import json
 from pathlib import Path
@@ -21,11 +22,24 @@ DOCUMENTS = (
     "LICENSES/Enmerkar.txt", "data/ogsl.lock.json", "data/dictionary-stats.json",
     "docs/install/common.md", "docs/install/linux.md", "docs/install/macos.md",
     "docs/install/windows.md", "docs/install/android.md", "docs/install/ios.md",
+    "docs/install/common.akk.md", "docs/install/common.zh-CN.md",
+    "docs/install/linux.akk.md", "docs/install/linux.zh-CN.md",
+    "docs/install/macos.akk.md", "docs/install/macos.zh-CN.md",
+    "docs/install/windows.akk.md", "docs/install/windows.zh-CN.md",
+    "docs/install/android.akk.md", "docs/install/android.zh-CN.md",
+    "docs/install/ios.akk.md", "docs/install/ios.zh-CN.md",
 )
 
 
 def digest(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
+
+
+def schema_timestamp(data: bytes) -> tuple[int, ...]:
+    # `RIME`𒌓𒊭𒁾𒄿𒁀𒅈𒊑.𒋳𒈠𒁾𒋗𒌦𒉡,𒌓𒇻𒌑𒊭𒉡𒌝.
+    ticks = 1 + int(digest(data)[:7], 16)
+    stamp = datetime(1980, 1, 1) + timedelta(seconds=2 * ticks)
+    return stamp.timetuple()[:6]
 
 
 def collect(root: Path = ROOT) -> dict[str, bytes]:
@@ -100,7 +114,9 @@ def build(root: Path = ROOT, destination: Path | None = None,
     with zipfile.ZipFile(archive, "w", compression=zipfile.ZIP_DEFLATED,
                          compresslevel=9) as output:
         for name, data in files.items():
-            entry = zipfile.ZipInfo(name, date_time=(1980, 1, 1, 0, 0, 0))
+            entry = zipfile.ZipInfo(name)
+            if name.endswith(".schema.yaml"):
+                entry.date_time = schema_timestamp(data)
             entry.create_system = 3
             entry.external_attr = 0o100644 << 16
             entry.compress_type = zipfile.ZIP_DEFLATED

@@ -47,13 +47,13 @@ Type a reading and select the intended sign from the candidates:
 | `en` | 𒂗 |
 | `me` | 𒈨 |
 | `ir` | 𒅕 |
-| `kar` | 𒃸 |
+| `kar2` | 𒃸 |
 | `fa` | 𒊭 |
 
-These examples identify available candidates, not guaranteed rankings.
-Number keys select a candidate; Space commits the current candidate.
-While a candidate menu is open, `-` moves to the previous page and `=` to
-the next page.
+After a reading, type its index with the number row or numeric keypad.
+Use the arrow keys to move the highlight and press `Space` to commit the
+selected sign. With the menu open, `-` goes back one page and `=` goes
+forward one page.
 
 ### Reading keys
 
@@ -64,10 +64,25 @@ the next page.
 | `j` | ŋ | `,` | ʾ |
 | `o` | ś | | |
 
-Ordinary sign lookup omits reading indices. For example, type `du` and
-use candidate annotations to distinguish indexed readings. Vowel length,
-accents and other reading marks are normalized in the generated input
-codes: the codes do not preserve every scholarly transliteration contrast.
+Type `du` to browse readings, or add digits to narrow the list.
+You can keep typing after the first digit. For example, `du10` displays
+`du₁₀` until you press `Space`. The table shows which sign each code
+commits with `Space`.
+
+| Keys | Display | Sign |
+| --- | --- | --- |
+| `e2` | e₂ | 𒂍 |
+| `du2` | du₂ | 𒌅 |
+| `du10` | du₁₀ | 𒄭 |
+| `fa3` | ša₃ | 𒊮 |
+
+For each reading the unindexed form comes first, followed by numeric
+indices in ascending order, then `ₓ` (typed `v`). For example, `du₉` precedes
+`du₁₀`. Signs with the same index keep their dictionary order. Choosing a
+sign repeatedly leaves the order unchanged.
+
+Input codes normalize vowel length, accents and other reading marks.
+Some distinctions in scholarly transliteration share a code.
 
 ### Numeric-only readings
 
@@ -80,10 +95,10 @@ Digits are spelled individually in English and `/` becomes `over`:
 | `1/6` | `noneoversix` | 𒑡 |
 | `1/4` | `noneoverfour` | 𒑢 |
 
-These are project input aliases, not ancient readings added to OGSL.
-The original numeric codes are retained, but number keys continue to select
-candidates rather than compose ordinary sign codes. The current build has
-9,023 source reading pairs plus 4 project aliases.
+These aliases belong to this project. OGSL's original numeric codes are
+retained in the dictionary. With no reading in progress, digits pass
+through to the application. Use the aliases above for fractions.
+The current build has 9,023 source reading pairs and 4 project aliases.
 
 ### Literal scholarly characters
 

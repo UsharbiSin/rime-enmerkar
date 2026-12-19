@@ -23,15 +23,15 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 
 | 系统 | RIME 客户端 | 安装教程 |
 | --- | --- | --- |
-| Linux | Fcitx5 Rime / IBus Rime | [Linux](docs/install/linux.md) |
-| macOS | 鼠须管 Squirrel | [macOS](docs/install/macos.md) |
-| Windows | 小狼毫 Weasel | [Windows](docs/install/windows.md) |
-| Android | 同文 Trime | [Android](docs/install/android.md) |
-| iOS | 仓 Hamster | [iOS](docs/install/ios.md) |
+| Linux | Fcitx5 Rime / IBus Rime | [Linux](docs/install/linux.zh-CN.md) |
+| macOS | 鼠须管 Squirrel | [macOS](docs/install/macos.zh-CN.md) |
+| Windows | 小狼毫 Weasel | [Windows](docs/install/windows.zh-CN.md) |
+| Android | 同文 Trime | [Android](docs/install/android.zh-CN.md) |
+| iOS | 仓 Hamster | [iOS](docs/install/ios.zh-CN.md) |
 
 通用流程是：安装客户端 → 复制三个文件到 RIME 用户目录 → 启用 `enmerkar`
 方案 → 重新部署 → 选择 **𒂗𒈨𒅕𒃸**。编辑现有配置前先备份，保留其他方案。
-详见 [通用配置](docs/install/common.md)。这些平台教程使用英文维护。
+详见 [通用配置](docs/install/common.zh-CN.md)。平台教程及通用配置均提供中文、英文和阿卡德语版本。
 
 ## 输入文字
 
@@ -42,11 +42,11 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 | `en` | 𒂗 |
 | `me` | 𒈨 |
 | `ir` | 𒅕 |
-| `kar` | 𒃸 |
+| `kar2` | 𒃸 |
 | `fa` | 𒊭 |
 
-候选可能不止一个，表格不表示固定排名。数字键用于选择候选，空格提交当前候选；
-候选菜单出现时，`-` 向前翻页，`=` 向后翻页。
+在读音后用主键盘数字行或小键盘输入下标。用方向键移动高亮，按空格提交选中的字形。
+候选框打开时，按 `-` 向前翻页，按 `=` 向后翻页。
 
 ### 特殊读音的键位
 
@@ -57,9 +57,20 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 | `j` | ŋ | `,` | ʾ |
 | `o` | ś | | |
 
-普通楔文输入不必键入读音下标：例如 `du` 可以查找带不同下标的读音，
-再通过候选注释区分。长元音、重音及其他读音标记在生成输入码时规范化；
-这不是逐字保存所有学术转写区别的编码。
+只输入 `du` 可以浏览同音候选，继续键入数字就能缩小范围。
+第一位数字后还可以接着输入。例如输入 `du10`，输入区显示 `du₁₀`，按空格后才提交 𒄭。
+
+| 按键 | 输入区显示 | 按空格上屏 |
+| --- | --- | --- |
+| `e2` | e₂ | 𒂍 |
+| `du2` | du₂ | 𒌅 |
+| `du10` | du₁₀ | 𒄭 |
+| `fa3` | ša₃ | 𒊮 |
+
+同一读音先列无下标的字形，再按下标数值从小到大排列，最后列出下标为 `ₓ`（按键 `v`）的字形。
+例如 `du₉` 排在 `du₁₀` 前面。同下标的字形按词库中的顺序排列，多次选用也不会改变顺序。
+
+生成输入码时会规范化长元音、重音及其他读音标记，部分不同的学术转写会共用一个输入码。
 
 ### 只有数值的读音
 
@@ -72,8 +83,8 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 | `1/6` | `noneoversix` | 𒑡 |
 | `1/4` | `noneoverfour` | 𒑢 |
 
-保留原来的数字码，但数字键仍用于选候选，不改变已有选字习惯。
-当前构建包含 9,023 条来源读音映射，以及 4 条项目输入别名。
+词库保留原始数字码。未输入读音时，数字键直接输入普通数字。输入分数字形请用上表中的别名。
+当前构建包含 9,023 条来源读音映射和 4 条项目输入别名。
 
 ### 直接输入拉丁学术符号
 
