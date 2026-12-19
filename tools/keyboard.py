@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 from collections import defaultdict
+from itertools import product
 import math
 import re
 import unicodedata
@@ -28,6 +29,7 @@ SHIFTED_US = (
 SUBSCRIPTS = str.maketrans("0123456789x", "₀₁₂₃₄₅₆₇₈₉ₓ")
 DIRECT = {key: letter.translate(SUBSCRIPTS)
           for key, letter in zip(SHIFTED_US, QWERTY, strict=True) if key != "+"}
+LOOKUP = {"š": "sz", "ṣ": "s,", "ṭ": "t,", "ś": "ss"}
 OGSL_CHARS = str.maketrans("₀₁₂₃₄₅₆₇₈₉ₓāēīūâêîûhy", "0123456789xaeiuaeiuḫj")
 BASE = re.compile(r"[a-uwyz,.'0-9x]+(?:v[0-9]+|[-=])?")
 VARIANT = re.compile(r"v([0-9]+)$")
@@ -42,7 +44,9 @@ def check_layout(data: bytes) -> None:
 
 
 def spellings(value: str) -> tuple[str, ...]:
-    return ("".join(KEYS[c] for c in value),)
+    # 𒀀𒈾𒆗𒄿𒀉𒁴𒅖𒋼𒂗𒄿𒈾𒅆𒈾𒋾𒇷𒆠.
+    choices = [(KEYS[c], LOOKUP[c]) if c in LOOKUP else (KEYS[c],) for c in value]
+    return tuple("".join(parts) for parts in product(*choices))
 
 
 def ogsl_value(value: str) -> str | None:

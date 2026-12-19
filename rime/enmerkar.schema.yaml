@@ -44,10 +44,12 @@ recognizer:
     indexed: >-
       (?x)^(?:
         [a-uwyz,.']+[0-9xv][a-z0-9,.']*
-        | (?:a2|alim|ance|asila|az|barim|ce26|cembi|cilam|cur2|dil2|gaz|gibil|
-           gir|gir5|giri16|gu7|huc|im2|kac4|kir|kuc2|lu7|maru|pec|su3|sud|
-           suhuc|sumur|sur2|te8|tum3|ug|ulu3|unu|unug|uru17|zulumhi)-
-        | (?:caman|camanur|du5|dun3|ha|piriy|samun|tu11|tun3|v)=
+        | (?:a2|alim|ance|ansze|asila|az|barim|ce26|cembi|cilam|cur2|dil2|gaz|
+           gibil|gir|gir5|giri16|gu7|huc|husz|im2|kac4|kasz4|kir|kuc2|kusz2|
+           lu7|maru|pec|pesz|su3|sud|suhuc|suhusz|sumur|sur2|sze26|szembi|
+           szilam|szur2|te8|tum3|ug|ulu3|unu|unug|uru17|zulumhi)-
+        | (?:caman|camanur|du5|dun3|ha|piriy|samun|szaman|szamanur|tu11|tun3|
+           v)=
       )$
     number: "^[x0-9/`][a-z0-9,/.']*$"
     symbols: "^;(?:v1?)?$|^[A-Z<>\"!@#$%^&*()~_{}|:?]$"
@@ -72,6 +74,11 @@ translator:
   preedit_format: &reading
     # 𒀉𒋫𒀜𒈬𒊭𒍣𒀉𒋫𒁴𒆠𒈠𒊭𒀜𒊏𒌑𒀫.
     - 'xform/^(non?|noneo?|noneove?|noneover[a-z]*)$/\U$1/'
+    - xform/sz/š/
+    - xform/s,/ṣ/
+    - xform/t,/ṭ/
+    - xform/^ss/ś/
+    - xform/ss(?=[0-9xv]*$)/ś/
     - xlit/hc.y',ox=/ḫšṭŋʾṣśₓ+/
     - 'xform/^(NO[A-Z]*)$/\L$1/'
     # 𒉿𒅈𒆠`v`𒈪𒉡𒌈𒊭𒍮𒊏𒁴.
@@ -99,6 +106,11 @@ number:
     - xform/^xx$/xₓ/
     - xform/^([0-9]+[a-uwyz]+)2/$1₂/
     - xform/^([0-9]+[a-uwyz]+)3/$1₃/
+    - xform/sz/š/
+    - xform/s,/ṣ/
+    - xform/t,/ṭ/
+    - xform/^ss/ś/
+    - xform/ss(?=[0-9xv]*$)/ś/
     - xlit/hc.y',o=/ḫšṭŋʾṣś+/
   comment_format: *quantity
 

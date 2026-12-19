@@ -45,6 +45,23 @@ class DictionaryTests(unittest.TestCase):
             with self.subTest(value=value):
                 self.assertEqual(spellings(value)[0], expected)
 
+    def test_oracc_aliases_are_optional_per_letter(self):
+        self.assertEqual(spellings("š"), ("c", "sz"))
+        self.assertEqual(spellings("ṣ"), (",", "s,"))
+        self.assertEqual(spellings("ṭ"), (".", "t,"))
+        self.assertEqual(spellings("ś"), ("o", "ss"))
+        self.assertEqual(spellings("gišmaš"), ("gicmac", "gicmasz", "giszmac", "giszmasz"))
+        self.assertEqual(spellings("lamassu"), ("lamassu",))
+
+    def test_aliases_cannot_override_an_original_composition(self):
+        with self.assertRaises(ValueError):
+            compose_dictionary(Extraction((), {}), {"ša": "𒊭", "sza": "𒍝"})
+        ogsl = Extraction((("𒄸", "ša"),), {})
+        result = compose_dictionary(ogsl, {"ša": "𒊭", "šav1": "𒃻"})
+        self.assertEqual({k: v for v, k in result.entries},
+                         {"ca": "𒊭", "sza": "𒊭", "cav1": "𒃻", "szav1": "𒃻",
+                          "cav2": "𒄸", "szav2": "𒄸"})
+
     def test_shift_layer_has_no_prefix(self):
         self.assertEqual(len(DIRECT), 46)
         self.assertTrue(all(len(key) == 1 for key in DIRECT))
@@ -314,6 +331,15 @@ class DictionaryTests(unittest.TestCase):
         self.assertEqual(stats["entries"], len(pairs))
         self.assertEqual(stats["direct_characters"], len(direct))
         self.assertEqual(stats["enmerkar_compositions"], 15574)
+        self.assertEqual(stats["enmerkar_aliases"], 3311)
+        replacements = {"c": "sz", ",": "s,", ".": "t,", "o": "ss"}
+        for sign, key in pairs:
+            if key.startswith(("noneover", "x")) or "s," in key or "t," in key:
+                continue
+            for i, char in enumerate(key):
+                if char in replacements:
+                    alias = key[:i] + replacements[char] + key[i + 1:]
+                    self.assertTrue((sign, alias) in pairs, (sign, key, alias))
         self.assertEqual(stats["unique_codes"], len({code for _, code in pairs}))
         self.assertEqual(stats["unique_sign_strings"],
                          len({g for g, _ in pairs if g != "\u200b"}))
