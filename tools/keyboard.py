@@ -19,7 +19,9 @@ QWERTY = (
     "asdfgḫjkl:ʾ"
     "zxšvbnmṣṭ/"
 )
-KEYS = dict(zip(QWERTY, US_KEYS, strict=True))
+ORACC_LAYOUT = QWERTY.translate(str.maketrans("ŋj", "yŋ"))
+KEYS = dict(zip(ORACC_LAYOUT, US_KEYS, strict=True))
+KEYS["j"] = KEYS.pop("y")
 SHIFTED_US = (
     "~!@#$%^&*()_+"
     "QWERTYUIOP{}|"
@@ -28,11 +30,11 @@ SHIFTED_US = (
 )
 SUBSCRIPTS = str.maketrans("0123456789x", "₀₁₂₃₄₅₆₇₈₉ₓ")
 SHIFT_DIRECT = {key: letter.translate(SUBSCRIPTS)
-                for key, letter in zip(SHIFTED_US, QWERTY, strict=True) if key != "+"}
+                for key, letter in zip(SHIFTED_US, ORACC_LAYOUT, strict=True) if key != "+"}
 
 # `[`𒄿𒈾𒇷𒅁𒁉𒅆𒅁𒊑𒅎𒈠𒊭𒆠𒅔.
 CAPS_DIRECT = {"[" + key: letter.upper()
-               for key, letter in zip(SHIFTED_US, QWERTY, strict=True)
+               for key, letter in zip(SHIFTED_US, ORACC_LAYOUT, strict=True)
                if key.isalpha() or key in "<>"}
 
 # 𒄿𒈾𒉺𒀭𒄿𒀉𒁴`_`𒇻𒌑`^`𒋗𒆪𒌦.
