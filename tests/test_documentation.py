@@ -150,6 +150,9 @@ class DocumentationTests(unittest.TestCase):
                 check = guide.read_text(encoding="utf-8")
                 self.assertIn("`_a_A^a^A16`", check)
                 self.assertIn("`āĀâÂ₁₆`", check)
+                self.assertIn("`enmerkar.custom.yaml`", check)
+                self.assertIn('"key_binder/bindings/+": { __include: enmerkar.schema:/eng_key/y }',
+                              check)
                 self.assertIn("`manifest.json`", check)
                 self.assertIn("`version`", check)
 

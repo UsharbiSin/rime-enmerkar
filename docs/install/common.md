@@ -41,6 +41,23 @@ Use the frontend's **Deploy / Redeploy** command, then open its scheme
 switcher and select **𒂗𒈨𒅕𒃸**. Desktop RIME defaults commonly provide
 `Ctrl+grave` or `F4`; frontend or user settings can change those keys.
 
+### Choose the key for ŋ
+
+By default, `j` types ŋ and `y` types y. To type ŋ with `y` and y with `j`, create
+or edit `enmerkar.custom.yaml` in your RIME user directory. Back up any
+existing file and merge the indented line into the existing `patch:` mapping.
+Avoid duplicate keys and keep your other settings.
+
+```yaml
+patch:
+  "key_binder/bindings/+": { __include: enmerkar.schema:/eng_key/y }
+```
+
+Save as UTF-8, redeploy and select the scheme. Now `yal2` gives 𒅅 and `ja` gives 𒉿.
+With Caps Lock off, `Shift+Y` types ŋ. With Caps Lock on, `y` types ŋ and
+`Shift+Y` types Ŋ. To restore the default, replace the final `/y` with `/j`,
+save and redeploy. The checks below assume the defaults.
+
 ## Check the result
 
 With `Caps Lock` off, type `en` to find **𒂗**. Use these checks after installation or upgrade.
