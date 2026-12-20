@@ -29,7 +29,7 @@ def sign(character="𒀀", hex_value="x12000", reading="a") -> str:
 
 class DictionaryTests(unittest.TestCase):
     def test_qwerty_keyboard_mapping(self):
-        self.assertEqual(clean_to_safe_ascii("ḫṣṭšŋʾś₀₁₂₃₄₅₆₇₈₉ₓ"), "h,.cy'o0123456789x")
+        self.assertEqual(clean_to_safe_ascii("ḫṣṭšŋʾś₀₁₂₃₄₅₆₇₈₉ₓ"), "h,.cj'o0123456789x")
         self.assertEqual(clean_to_safe_ascii("ŠA₂"), "ca2")
 
     def test_vowels_and_normalization(self):
@@ -41,10 +41,19 @@ class DictionaryTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             check_layout(QWERTY.replace("š", "c").encode())
         for value, expected in [("ša", "ca"), ("ṣa", ",a"), ("ṭup", ".up"),
-                                ("ʾa", "'a"), ("ŋal2", "yal2"), ("ja", "ja"),
+                                ("ʾa", "'a"), ("ŋal2", "jal2"), ("ja", "ya"),
                                 ("du5+", "du5="), ("1/2", "1/2"), ("uxv1", "uxv1")]:
             with self.subTest(value=value):
                 self.assertEqual(spellings(value)[0], expected)
+
+    def test_oracc_eng_and_y_have_distinct_keys(self):
+        self.assertEqual(spellings("ŋa3"), ("ja3",))
+        self.assertEqual(spellings("ja3"), ("ya3",))
+        self.assertEqual(clean_to_safe_ascii("ŋa₃"), "ja3")
+        self.assertEqual(clean_to_safe_ascii("ya₃"), "ya3")
+        self.assertEqual(spellings("piriŋ+"), ("pirij=",))
+        self.assertEqual(spellings("diŋir"), ("dijir",))
+        self.assertEqual(spellings("ajaŋ"), ("ayaj",))
 
     def test_oracc_aliases_are_optional_per_letter(self):
         self.assertEqual(spellings("š"), ("c", "sz"))
@@ -67,15 +76,15 @@ class DictionaryTests(unittest.TestCase):
         self.assertEqual(len(SHIFT_DIRECT), 46)
         self.assertTrue(all(len(key) == 1 for key in SHIFT_DIRECT))
         self.assertNotIn(";", SHIFT_DIRECT)
-        for key, expected in zip('AC<>HOYX!"',
-                                 'ašṣṭḫśŋₓ₁ʾ', strict=True):
+        for key, expected in zip('AC<>HOJYX!"',
+                                 'ašṣṭḫśŋyₓ₁ʾ', strict=True):
             self.assertEqual(SHIFT_DIRECT[key], expected)
 
     def test_caps_lock_codes_are_separate_from_physical_shift_keys(self):
         self.assertEqual(len(CAPS_DIRECT), 28)
         self.assertTrue(set(SHIFT_DIRECT).isdisjoint(CAPS_DIRECT))
         self.assertTrue(all(len(key) == 2 and key.startswith("[") for key in CAPS_DIRECT))
-        self.assertEqual(set(CAPS_DIRECT.values()), set("ABŠDEFGḪIJKLMNŚPQRSTUVWXŊZṢṬ"))
+        self.assertEqual(set(CAPS_DIRECT.values()), set("ABŠDEFGḪIŊKLMNŚPQRSTUVWXYZṢṬ"))
 
     def test_vowel_prefixes_have_only_precomposed_outputs(self):
         self.assertEqual(len(VOWELS), 20)

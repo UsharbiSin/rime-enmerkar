@@ -93,9 +93,9 @@ class SchemaTests(unittest.TestCase):
         for keys in ("abcdefghijklmnopqrstuvwxyz", "ABCDEFGHIJKLMNOPQRSTUVWXYZ"):
             with self.subTest(keys=keys):
                 self.assert_commit("".join("{Lock+" + k + "}" for k in keys),
-                                   "abšdefgḫijklmnśpqrstuvwₓŋz")
+                                   "abšdefgḫiŋklmnśpqrstuvwₓyz")
                 self.assert_commit("".join("{Lock+Shift+" + k + "}" for k in keys),
-                                   "ABŠDEFGḪIJKLMNŚPQRSTUVWXŊZ")
+                                   "ABŠDEFGḪIŊKLMNŚPQRSTUVWXYZ")
         self.assert_commit("{Lock+comma}{Lock+period}{Lock+apostrophe}", "ṣṭʾ")
         for symbols in ("{Lock+Shift+less}{Lock+Shift+greater}",
                         "{Lock+Shift+comma}{Lock+Shift+period}"):
@@ -177,7 +177,7 @@ class SchemaTests(unittest.TestCase):
     def test_qwerty_keys(self):
         for keys, reading, glyph in [
             ("ca", "ša", "𒊭"), (",a", "ṣa", "𒍝"), (".up", "ṭup", "𒁾"),
-            ("yal2", "ŋal₂", "𒅅"), ("ja", "ja", "𒉿"), ("'a", "ʾa", "𒀪"),
+            ("jal2", "ŋal₂", "𒅅"), ("ya", "ya", "𒉿"), ("'a", "ʾa", "𒀪"),
             ("oa", "śa", "𒊓"), ("ha", "ḫa", "𒄩"), ("carrum", "šarrum", "𒈗"),
         ]:
             with self.subTest(keys=keys):
@@ -187,9 +187,38 @@ class SchemaTests(unittest.TestCase):
             self.assert_commit(key + " ", glyph)
         self.assertNotIn("𒊭", self.probe("fa")["CANDIDATE"])
 
+    def test_oracc_eng_and_y_are_distinct_across_modes(self):
+        for keys, reading, sign in [
+            ("dijir", "diŋir", "𒀭"), ("ju10", "ŋu₁₀", "𒈬"),
+            ("ja3", "ŋa₃", "𒃷"), ("ya3", "ya₃", "𒉌"),
+            ("aja2", "aŋa₂", "𒉘"), ("aya2", "aya₂", "𒀀"),
+            ("aja3", "aŋa₃", "𒂆"), ("aya3", "aya₃", "𒌨"),
+            ("jaxv1", "ŋaₓv1", "𒂍"), ("yaxv1", "yaₓv1", "𒀀𒀀"),
+            ("ja10", "ŋa₁₀", "𒀀"), ("ya10", "ya₁₀", "𒀀"),
+            ("pirij=", "piriŋ+", "𒊌"),
+        ]:
+            with self.subTest(keys=keys):
+                self.assertEqual(self.probe(keys)["PREEDIT"], [reading])
+                self.assert_commit(keys + " ", sign)
+        self.assertEqual(self.probe("ja")["COMMENT"][0], "ŋa₂")
+        self.assertEqual(self.probe("ya")["COMMENT"][0], "ya")
+        self.assert_commit("JY", "ŋy")
+        self.assert_commit("{Lock+j}{Lock+y}{Lock+Shift+j}{Lock+Shift+y}", "ŋyŊY")
+        self.assert_commit("ja2{Lock+y}ya{Lock+j}", "𒂷y𒉿ŋ")
+
+    def test_akkadian_glide_readings(self):
+        for keys, glyph in {
+            "ya": "𒉿", "ye": "𒉿", "yi": "𒉿", "yu": "𒉿", "ya3": "𒉌",
+            "ya4": "𒎎", "ya10": "𒀀", "yaxv1": "𒀀𒀀", "yaxv2": "𒌓𒉌",
+            "yi2": "𒅀", "yi3": "𒂊",
+        }.items():
+            with self.subTest(keys=keys):
+                self.assert_commit(keys + " ", glyph)
+        self.assert_commit("CIPRIYA", "šipriya")
+
     def test_shift_keys(self):
-        for key, expected in [("C", "š"), ("<", "ṣ"), (">", "ṭ"), ("Y", "ŋ"),
-                              ("X", "ₓ"), ("J", "j"), ('"', "ʾ"), ("@", "₂")]:
+        for key, expected in [("C", "š"), ("<", "ṣ"), (">", "ṭ"), ("J", "ŋ"),
+                              ("X", "ₓ"), ("Y", "y"), ('"', "ʾ"), ("@", "₂")]:
             with self.subTest(key=key):
                 self.assert_commit(key, expected)
         self.assert_commit("A", "a")
