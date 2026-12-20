@@ -80,6 +80,15 @@ that `lamassu` and `dussa2` retain both s characters. Recheck the rules
 when refreshing either source. The RIME scheme uses `f` for the female
 determinative, `v` for variants, `j` for ŋ and `y` for y.
 
+### Optional physical key swap
+
+The `eng_key` lists in the schema are inactive until a user includes one
+from `enmerkar.custom.yaml`. The `j` list is empty. Appending the `y` list
+redirects both physical keys before spelling and overrides their Lock bindings.
+Use the `/+` suffix to keep the other bindings. RIME displays the resulting
+reading, so typing `ja` with the swap active shows ya. No alias or extra
+dictionary is needed. See the [configuration example](../install/common.md).
+
 ### Reading sources
 
 Enmerkar has priority. Only direct `v` children of encoded OGSL `sign`

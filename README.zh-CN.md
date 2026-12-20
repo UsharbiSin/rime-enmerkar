@@ -6,6 +6,7 @@
 方案标识为 `enmerkar`，方案菜单显示名称为 **𒂗𒈨𒅕𒃸**。
 键位以 [Enmerkar 原版](https://github.com/eggrobin/Enmerkar#layout) 的美式布局为基础。
 查字和直接转写均按 [Oracc 字表](https://oracc.museum.upenn.edu/osl/signlist/) 的习惯，用 `j` 输入 ŋ，`y` 输入 y。
+想用 `y` 输入 ŋ，可按[通用配置](docs/install/common.zh-CN.md)互换 J 和 Y 键。
 输入读音可以查找楔文。需要少量转写字符时按住 `Shift`，整段转写时打开 `Caps Lock`。
 
 主词表来自 Enmerkar 正式版 `𒀭𒄑𒉈𒂵𒈩`，补充读音来自 **OGSL (Oracc Global Sign List)**。

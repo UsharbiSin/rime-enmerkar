@@ -7,6 +7,7 @@ Its schema ID is `enmerkar`; its display name is **𒂗𒈨𒅕𒃸**.
 The US layout adapts [Enmerkar](https://github.com/eggrobin/Enmerkar#layout).
 For both lookup and direct typing, use `j` for ŋ and `y` for y, following the
 [Oracc sign list](https://oracc.museum.upenn.edu/osl/signlist/).
+To use `y` for ŋ, [swap the J and Y keys](docs/install/common.md).
 Type readings for cuneiform. Hold `Shift` for a few
 transliteration characters or turn on `Caps Lock` for a longer passage.
 

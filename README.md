@@ -7,6 +7,7 @@
 𒋛𒀉𒊏𒄠𒊭𒌑𒉡𒌓𒆷𒉺𒁴𒊭<br>
 [`Enmerkar`](https://github.com/eggrobin/Enmerkar#layout)𒊭<br>
 `US QWERTŊ`𒇷𒆠. [`Oracc`](https://oracc.museum.upenn.edu/osl/signlist/) · `j` → `ŋ`, `y` → `y`.<br>
+[`j` ⇄ `y`](docs/install/common.akk.md)<br>
 `Shift`𒍝𒁀𒀜𒈠𒀉𒋫𒁴𒊭`Latin`𒋗𒌅𒌨.
 𒋼𒅕𒌓𒀭𒉌𒌓𒄿𒈾𒀸𒊑𒅎𒊭𒉌𒅎𒊭𒅗𒉆𒋼𒇷𒂊. 𒋼𒅕𒌈𒅆𒄿𒅆𒅁𒊒𒌝𒊭𒆷𒉺𒁴𒊭𒄿𒈾𒊏𒈠𒉌𒋗𒅋𒆷𒆪𒌌𒅆𒄿.
 
