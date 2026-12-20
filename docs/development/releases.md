@@ -12,8 +12,9 @@ and check their consistency. They do not choose which number to increment.
 In `X.Y.Z`, `X` is the major component, `Y` the minor component and `Z` the
 patch component. The project is in initial development, so `X` remains zero.
 A new input mode advances the minor component and resets the patch to zero.
+Version `0.5.0` adds the option to exchange the J and Y keys.
 A compatible fix alone advances the patch component. For example, a fix
-to `0.4.0` (`𒑱.𒐉.𒑱`) would give `0.4.1` (`𒑱.𒐉.𒁹`).
+to `0.5.0` (`𒑱.𒐊.𒑱`) would give `0.5.1` (`𒑱.𒐊.𒁹`).
 
 ### Cuneiform version tags
 
@@ -27,6 +28,7 @@ uses absolute-value groups, so no positional padding is needed.
 | 2 | 𒈫 |
 | 3 | 𒐈 |
 | 4 | 𒐉 |
+| 5 | 𒐊 |
 | 10 | 𒌋 |
 | 60 | 𒐕 |
 | 61 | 𒐕𒁹 |

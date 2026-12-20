@@ -4,8 +4,11 @@
 
 A RIME input scheme for typing Sumero-Akkadian cuneiform with Latin keys.
 Its schema ID is `enmerkar`; its display name is **𒂗𒈨𒅕𒃸**.
-Use the US **QWERTŊ** layout from [Enmerkar](https://github.com/eggrobin/Enmerkar#layout)
-with a RIME frontend. Type readings for cuneiform. Hold `Shift` for a few
+The US layout adapts [Enmerkar](https://github.com/eggrobin/Enmerkar#layout).
+For both lookup and direct typing, use `j` for ŋ and `y` for y, following the
+[Oracc sign list](https://oracc.museum.upenn.edu/osl/signlist/).
+To use `y` for ŋ, [swap the J and Y keys](docs/install/common.md).
+Type readings for cuneiform. Hold `Shift` for a few
 transliteration characters or turn on `Caps Lock` for a longer passage.
 
 The primary table comes from Enmerkar release `𒀭𒄑𒉈𒂵𒈩`.
@@ -83,7 +86,7 @@ menu open, `-` and `=` otherwise go back and forward one page.
 | --- | --- | --- | --- |
 | `c` | š | `,` | ṣ |
 | `.` | ṭ | `h` | ḫ |
-| `y` | ŋ | `'` | ʾ |
+| `j` | ŋ | `'` | ʾ |
 | `o` | ś | `x` | ₓ |
 
 Four additional spellings come from the
@@ -102,7 +105,11 @@ You can mix spellings. For gišmaš, `gicmac`, `giszmac`, `gicmasz` and
 After the complete reading, RIME may show additional matches for shorter
 prefixes. These depend on which keys you typed.
 
-The physical `j` key keeps the letter j. Type `d`, `m` or `f` and confirm
+Type `dijir` for diŋir and press `Space` for 𒀭. For the Akkadian glide
+written j in some sources, use y. Enter `ya`, `ye`, `yi` or `yu` for 𒉿.
+Switch to English mode to type literal Latin j or J.
+
+Type `d`, `m` or `f` and confirm
 to enter the determinatives 𒀭, 𒁹 or 𒊩. An apostrophe enters ʾ.
 
 Type `du` to browse readings, or add digits to narrow the list.
@@ -118,9 +125,10 @@ commits with `Space`.
 | `ca3` | ša₃ | 𒊮 |
 | `,a` | ṣa | 𒍝 |
 | `.up` | ṭup | 𒁾 |
-| `yal2` | ŋal₂ | 𒅅 |
+| `dijir` | diŋir | 𒀭 |
+| `jal2` | ŋal₂ | 𒅅 |
 | `'a` | ʾa | 𒀪 |
-| `ja` | ja | 𒉿 |
+| `ya` | ya | 𒉿 |
 | `emexgir2` | emeₓgir₂ | 𒅨 |
 | `duxv1` | duₓv1 | 𒄸 |
 
@@ -159,10 +167,10 @@ US keyboard key to write the corresponding character immediately.
 | --- | --- | --- | --- |
 | `Shift+C` | š | `Shift+,` | ṣ |
 | `Shift+.` | ṭ | `Shift+H` | ḫ |
-| `Shift+Y` | ŋ | `Shift+O` | ś |
+| `Shift+J` | ŋ | `Shift+O` | ś |
 | `Shift+'` | ʾ | `Shift+X` | ₓ |
 | `Shift+2` | ₂ | `Shift+0` | ₀ |
-| `Shift+A` | a | `Shift+J` | j |
+| `Shift+A` | a | `Shift+Y` | y |
 
 Type `carrum` and press `Space` for 𒈗. Hold `Shift` throughout `carrum`
 to write `šarrum` directly. The same gesture with `ku3sig17` produces
@@ -179,7 +187,7 @@ again to resume cuneiform input.
 
 | US keys | Caps Lock on | With Shift |
 | --- | --- | --- |
-| `c , . h y o` | `š ṣ ṭ ḫ ŋ ś` | `Š Ṣ Ṭ Ḫ Ŋ Ś` |
+| `c , . h j o y` | `š ṣ ṭ ḫ ŋ ś y` | `Š Ṣ Ṭ Ḫ Ŋ Ś Y` |
 
 Type `carrum` for `šarrum`. Hold `Shift` on the first key for `Šarrum` or
 throughout the word for `ŠARRUM`.
@@ -227,8 +235,8 @@ extracts each sign's `utf8` value and direct `v` children, converts reading
 codes, deduplicates and sorts the pairs, and writes the dictionary.
 
 The release generator `tools/build_dictionary.py` verifies both source
-revisions and SHA-256 hashes. It maps the original compositions to US
-keys and supplements them from OGSL without overriding existing codes.
+revisions and SHA-256 hashes. It maps the original compositions to this scheme’s
+US keys and supplements them from OGSL without overriding existing codes.
 Additional strings with occupied readings receive project variant
 numbers. One dictionary holds both cuneiform and transliteration entries.
 
@@ -245,7 +253,7 @@ script's behavior and the distinction between the two entry points.
 ## Versions and layout
 
 Versions contain three integers, displayed as cuneiform tags: for example,
-`𒑱.𒐉.𒑱` represents `0.4.0`. Sixty is `𒐕`, without a hyphen or trailing
+`𒑱.𒐊.𒑱` represents `0.5.0`. Sixty is `𒐕`, without a hyphen or trailing
 zero; zero itself is `𒑱`. Integer components are stored in `VERSION.json`,
 so version order does not depend on Unicode lexical sorting.
 See [building and releasing](docs/development/releases.md).

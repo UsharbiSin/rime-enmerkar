@@ -4,7 +4,9 @@
 
 使用拉丁键位输入苏美尔语、阿卡德语楔形文字的 RIME 输入方案。
 方案标识为 `enmerkar`，方案菜单显示名称为 **𒂗𒈨𒅕𒃸**。
-本方案采用 [Enmerkar 原版](https://github.com/eggrobin/Enmerkar#layout) 的美式 **QWERTŊ** 布局。
+键位以 [Enmerkar 原版](https://github.com/eggrobin/Enmerkar#layout) 的美式布局为基础。
+查字和直接转写均按 [Oracc 字表](https://oracc.museum.upenn.edu/osl/signlist/) 的习惯，用 `j` 输入 ŋ，`y` 输入 y。
+想用 `y` 输入 ŋ，可按[通用配置](docs/install/common.zh-CN.md)互换 J 和 Y 键。
 输入读音可以查找楔文。需要少量转写字符时按住 `Shift`，整段转写时打开 `Caps Lock`。
 
 主词表来自 Enmerkar 正式版 `𒀭𒄑𒉈𒂵𒈩`，补充读音来自 **OGSL (Oracc Global Sign List)**。
@@ -75,7 +77,7 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 | --- | --- | --- | --- |
 | `c` | š | `,` | ṣ |
 | `.` | ṭ | `h` | ḫ |
-| `y` | ŋ | `'` | ʾ |
+| `j` | ŋ | `'` | ʾ |
 | `o` | ś | `x` | ₓ |
 
 还可以用 [Oracc 字表检索栏](https://oracc.museum.upenn.edu/osl/signlist/) 的四组替代拼法。
@@ -92,7 +94,11 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 `giszmasz` 都能输入 𒀣。`lamassu` 中的两个 s 会照常保留。
 完整读音的候选之后，RIME 还可能列出根据开头几个按键匹配的短读音，具体取决于实际拼法。
 
-`j` 保留 j 的读法。单独输入 `d`、`m`、`f` 并确认，依次得到限定符 𒀭、𒁹、𒊩。
+`dijir` 显示为 diŋir，按空格得到 𒀭。阿卡德语资料中用 j 表示的滑音，请用 y 查字。
+例如 ja、je、ji、ju 分别键入 `ya`、`ye`、`yi`、`yu`，均可输入 𒉿。
+要原样键入拉丁字母 j 或 J，请切换到英文模式。
+
+单独输入 `d`、`m`、`f` 并确认，依次得到限定符 𒀭、𒁹、𒊩。
 单引号用于输入 ʾ。
 
 只输入 `du` 可以浏览同音候选，继续键入数字就能缩小范围。
@@ -106,9 +112,10 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 | `ca3` | ša₃ | 𒊮 |
 | `,a` | ṣa | 𒍝 |
 | `.up` | ṭup | 𒁾 |
-| `yal2` | ŋal₂ | 𒅅 |
+| `dijir` | diŋir | 𒀭 |
+| `jal2` | ŋal₂ | 𒅅 |
 | `'a` | ʾa | 𒀪 |
-| `ja` | ja | 𒉿 |
+| `ya` | ya | 𒉿 |
 | `emexgir2` | emeₓgir₂ | 𒅨 |
 | `duxv1` | duₓv1 | 𒄸 |
 
@@ -143,10 +150,10 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 | --- | --- | --- | --- |
 | `Shift+C` | š | `Shift+,` | ṣ |
 | `Shift+.` | ṭ | `Shift+H` | ḫ |
-| `Shift+Y` | ŋ | `Shift+O` | ś |
+| `Shift+J` | ŋ | `Shift+O` | ś |
 | `Shift+'` | ʾ | `Shift+X` | ₓ |
 | `Shift+2` | ₂ | `Shift+0` | ₀ |
-| `Shift+A` | a | `Shift+J` | j |
+| `Shift+A` | a | `Shift+Y` | y |
 
 输入 `carrum` 后按空格，得到 𒈗。按住 `Shift` 连续输入 `carrum`，直接得到 `šarrum`。
 同样，按住 `Shift` 输入 `ku3sig17` 得到 `ku₃sig₁₇`。松开 `Shift` 就能继续输入楔文。
@@ -160,7 +167,7 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 
 | 美式键盘键位 | 打开 Caps Lock 后 | 同时按住 Shift |
 | --- | --- | --- |
-| `c , . h y o` | `š ṣ ṭ ḫ ŋ ś` | `Š Ṣ Ṭ Ḫ Ŋ Ś` |
+| `c , . h j o y` | `š ṣ ṭ ḫ ŋ ś y` | `Š Ṣ Ṭ Ḫ Ŋ Ś Y` |
 
 输入 `carrum` 得到 `šarrum`。只在第一个字母上按住 `Shift` 得到 `Šarrum`，
 全程按住则得到 `ŠARRUM`。
@@ -204,7 +211,7 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 转换输入码，去重排序后输出词库。
 
 正式构建使用 `tools/build_dictionary.py`，校验两份来源记录中的提交和 SHA-256。
-先按原版键位生成输入码，再从 OGSL 补充读音。与原版重码且尚无其他输入途径的字形
+先把原版读音转换为本方案的输入码，再从 OGSL 补充读音。与原版重码且尚无其他输入途径的字形
 会获得本项目的补充异体编号。楔文和转写字符共用一个词库。
 
 ```sh
@@ -219,7 +226,7 @@ python3 -m unittest discover -s tests -v
 
 ## 版本与文件
 
-版本按三个整数递增，对外使用楔文标签，例如 `𒑱.𒐉.𒑱` 对应 `0.4.0`。
+版本按三个整数递增，对外使用楔文标签，例如 `𒑱.𒐊.𒑱` 对应 `0.5.0`。
 `60` 写作 `𒐕`，不添加连字符或尾部零；数值零使用 `𒑱`。
 内部以 `VERSION.json` 保存整数，避免按 Unicode 字符顺序比较版本。
 详见 [构建与发布](docs/development/releases.md)。

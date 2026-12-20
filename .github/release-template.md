@@ -35,6 +35,11 @@
 𒇻𒌑𒌓𒊭𒁾𒌍𒋗𒁴𒄿𒈾𒉺𒀭𒌓𒊭𒁾𒈠𒄴𒊒𒁴𒊭𒆠𒅔,𒈫𒁾𒅖𒋼𒉌𒅖𒋗𒆪𒌦𒈠`Redeploy`𒂊𒁍𒍑.𒉿𒅈𒆠𒋗`ca`𒋗𒌅𒌨𒈠𒊭𒇷𒆠.`,a`𒋗<br>
 𒌅𒌨𒈠𒍝𒇷𒆠.
 
+`j` → `ŋ`, `y` → `y`. `jal2` → 𒅅, `ya` → 𒉿.<br>
+`enmerkar.custom.yaml` · `docs/install/common.akk.md`<br>
+`/y` → `Redeploy` → `yal2` → 𒅅, `ja` → 𒉿.<br>
+`/j` → `Redeploy` → `jal2` → 𒅅, `ya` → 𒉿.
+
 `Caps Lock`𒆷𒊭𒆠𒅔.`du10`𒋗𒌅𒌨𒈠`du₁₀`𒀀𒈬𒌨.`Space`𒇻𒁍𒌓𒈠𒄭𒇷𒆠.`Shift`𒍝𒁀𒀜𒈠<br>
 `carrum`𒋗𒌅𒌨.`šarrum`𒋫𒈠𒅈.
 
