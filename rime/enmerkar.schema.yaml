@@ -53,7 +53,7 @@ recognizer:
            gibil|gir|gir5|giri16|gu7|huc|husz|im2|kac4|kasz4|kir|kuc2|kusz2|
            lu7|maru|pec|pesz|su3|sud|suhuc|suhusz|sumur|sur2|sze26|szembi|
            szilam|szur2|te8|tum3|ug|ulu3|unu|unug|uru17|zulumhi)-
-        | (?:caman|camanur|du5|dun3|ha|piriy|samun|szaman|szamanur|tu11|tun3|
+        | (?:caman|camanur|du5|dun3|ha|pirij|samun|szaman|szamanur|tu11|tun3|
            v)=
       )$
     number: "^[x0-9/`][a-z0-9,/.']*$"
@@ -84,7 +84,7 @@ translator:
     - xform/t,/ṭ/
     - xform/^ss/ś/
     - xform/ss(?=[0-9xv]*$)/ś/
-    - xlit/hc.y',ox=/ḫšṭŋʾṣśₓ+/
+    - xlit/hc.j',ox=/ḫšṭŋʾṣśₓ+/
     - 'xform/^(NO[A-Z]*)$/\L$1/'
     # 𒉿𒅈𒆠`v`𒈪𒉡𒌈𒊭𒍮𒊏𒁴.
     - xform/(?<!v)(?<!v[0-9])0/₀/
@@ -116,7 +116,7 @@ number:
     - xform/t,/ṭ/
     - xform/^ss/ś/
     - xform/ss(?=[0-9xv]*$)/ś/
-    - xlit/hc.y',o=/ḫšṭŋʾṣś+/
+    - xlit/hc.j',o=/ḫšṭŋʾṣś+/
   comment_format: *quantity
 
 symbols:
@@ -144,6 +144,8 @@ key_binder:
     # 𒆷𒄠𒊭𒁕𒅈𒄿𒀉𒁴𒌍𒊺𒁴𒄿𒀉𒌓𒈠𒄴𒊑𒌓𒇷𒆠.
     # `[`𒄿𒈾𒇷𒅁𒁉𒅆𒅁𒊑𒅎𒈠𒊭𒆠𒅔.
     - { when: always, accept: bracketleft, send: braceleft }
+    - { when: always, accept: Shift+j, send: J }
+    - { when: always, accept: Shift+y, send: Y }
     - { when: always, accept: asciicircum, send_sequence: "[^" }
     - { when: always, accept: Shift+asciicircum, send_sequence: "[^" }
     - { when: always, accept: Shift+6, send_sequence: "[^" }
