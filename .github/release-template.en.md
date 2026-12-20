@@ -35,6 +35,7 @@ installation needs neither Python nor a fresh download of OGSL.
 Replace both files even if the extracted copies have earlier timestamps.
 After redeployment, `ca` should give 𒊭 and `,a` should give 𒍝.
 
+Use `j` for ŋ and `y` for y in both modes. Try `jal2` → 𒅅 and `ya` → 𒉿.
 With `Caps Lock` off, type `du10` to see `du₁₀`, then press `Space` to
 commit 𒄭. Hold `Shift` throughout `carrum` to write `šarrum` directly.
 

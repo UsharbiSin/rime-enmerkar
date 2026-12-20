@@ -49,6 +49,8 @@ With `Caps Lock` off, type `en` to find **𒂗**. Use these checks after install
 | --- | --- |
 | `ca` or `sza`, then `Space` | 𒊭 (ša) |
 | `,a` or `s,a`, then `Space` | 𒍝 (ṣa) |
+| `jal2` or `ya`, then `Space` | ŋal₂ → 𒅅, ya → 𒉿 |
+| `Shift+J`, `Shift+Y` | ŋ, y |
 | `du10`, then `Space` | Both digits stay in `du₁₀` until you commit 𒄭. |
 | Hold `Shift` throughout `carrum` | `šarrum` appears immediately. |
 

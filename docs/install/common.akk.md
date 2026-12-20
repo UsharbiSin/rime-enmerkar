@@ -42,6 +42,7 @@ patch:
 ## 𒁀𒊒𒌝𒊭𒊭𒅗𒉏
 
 `Caps Lock`𒆷𒊭𒆠𒅔.`en`𒋗𒌅𒌨𒈠𒂗𒀀𒈬𒌨.`ca`𒇻𒌑`sza`𒋗𒌅𒌨𒈠𒊭𒀀𒈬𒌨.`,a`𒇻𒌑`s,a`𒋗𒌅𒌨𒈠𒍝𒀀𒈬𒌨<br>
+.`jal2` → `ŋal₂` → 𒅅, `ya` → `ya` → 𒉿. `Shift+J` → `ŋ`, `Shift+Y` → `y`<br>
 .`du10`𒋗𒌅𒌨𒈠`du₁₀`𒀀𒈬𒌨.`Space`𒇻𒁍𒌓𒈠𒄭𒇷𒆠.`Shift`𒍝𒁀𒀜𒈠`carrum`𒋗𒌅𒌨.`šarrum`𒋫<br>
 𒈠𒅈.
 

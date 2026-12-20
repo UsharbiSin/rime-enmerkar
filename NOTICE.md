@@ -32,7 +32,7 @@ The primary composition table and US QWERTŊ keyboard layout are adapted from
 [The source lock](data/enmerkar.lock.json) identifies the exact files.
 Enmerkar credits the [OGSL project](https://github.com/oracc/osl)
 for its sign list under CC BY-SA 3.0, with upstream adjustments.
-This project converts its compositions to US keystrokes and supplements
+This project adapts the US layout to use `j` for ŋ and `y` for y and supplements
 the table with the OGSL export described above.
 The upstream copyright and license notice is retained in
 `LICENSES/Enmerkar.txt`. No upstream fonts are included.
