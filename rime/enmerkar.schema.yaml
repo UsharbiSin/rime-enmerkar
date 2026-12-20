@@ -386,3 +386,23 @@ key_binder:
     # 𒄿𒈾`[`𒅇`]`𒅖𒌅𒉺𒉏𒀀𒈾𒉺𒉏𒀀𒌨.
     - { when: has_menu, accept: bracketleft, send: Page_Up }
     - { when: has_menu, accept: bracketright, send: Page_Down }
+
+eng_key:
+  j: []
+  y:
+    - { when: always, accept: j, send: y }
+    - { when: always, accept: Shift+j, send: Y }
+    - { when: always, accept: Lock+j, send_sequence: "{space}Y" }
+    - { when: always, accept: Lock+Shift+j, send_sequence: "{space}[Y" }
+    - { when: always, accept: J, send: Y }
+    - { when: always, accept: Shift+J, send: Y }
+    - { when: always, accept: Lock+J, send_sequence: "{space}Y" }
+    - { when: always, accept: Lock+Shift+J, send_sequence: "{space}[Y" }
+    - { when: always, accept: y, send: j }
+    - { when: always, accept: Shift+y, send: J }
+    - { when: always, accept: Lock+y, send_sequence: "{space}J" }
+    - { when: always, accept: Lock+Shift+y, send_sequence: "{space}[J" }
+    - { when: always, accept: Y, send: J }
+    - { when: always, accept: Shift+Y, send: J }
+    - { when: always, accept: Lock+Y, send_sequence: "{space}J" }
+    - { when: always, accept: Lock+Shift+Y, send_sequence: "{space}[J" }
