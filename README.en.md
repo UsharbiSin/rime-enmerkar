@@ -253,7 +253,7 @@ script's behavior and the distinction between the two entry points.
 ## Versions and layout
 
 Versions contain three integers, displayed as cuneiform tags: for example,
-`𒑱.𒐉.𒑱` represents `0.4.0`. Sixty is `𒐕`, without a hyphen or trailing
+`𒑱.𒐊.𒑱` represents `0.5.0`. Sixty is `𒐕`, without a hyphen or trailing
 zero; zero itself is `𒑱`. Integer components are stored in `VERSION.json`,
 so version order does not depend on Unicode lexical sorting.
 See [building and releasing](docs/development/releases.md).
