@@ -216,6 +216,40 @@ class SchemaTests(unittest.TestCase):
                 self.assert_commit(keys + " ", glyph)
         self.assert_commit("CIPRIYA", "šipriya")
 
+    def test_custom_eng_key_round_trip(self):
+        previous = self.user
+        with tempfile.TemporaryDirectory(dir=self.directory) as tmp:
+            self.user = Path(tmp)
+            try:
+                for name in ("enmerkar.dict.yaml", "enmerkar.schema.yaml", "default.custom.yaml"):
+                    shutil.copy2(previous / name, self.user / name)
+                patch = self.user / "enmerkar.custom.yaml"
+                for index, key in enumerate(("j", "y", "j")):
+                    patch.write_text(
+                        'patch:\n  "key_binder/bindings/+": '
+                        '{ __include: enmerkar.schema:/eng_key/' + key + ' }\n',
+                        encoding="utf-8")
+                    os.utime(patch, (1700000000 + index,) * 2)
+                    subprocess.run(["rime_deployer", "--build", str(self.user),
+                                    str(self.shared), str(self.user / "build")],
+                                   check=True, capture_output=True, timeout=120)
+                    other = "y" if key == "j" else "j"
+                    self.assertEqual(self.probe(key + "al2")["PREEDIT"], ["ŋal₂"])
+                    self.assertEqual(self.probe(other + "a")["PREEDIT"], ["ya"])
+                    for code, glyph in ((key + "al2", "𒅅"), (key + "a3", "𒃷"),
+                                        (other + "a3", "𒉌"), ("piri" + key + "=", "𒊌"),
+                                        ("di" + key + "ir", "𒀭"), ("du10", "𒄭")):
+                        self.assert_commit(code + " ", glyph)
+                    self.assert_commit(key.upper() + other.upper(), "ŋy")
+                    for k, pair in ((key, "ŋŊ"), (other, "yY")):
+                        for reported in (k, k.upper()):
+                            self.assert_commit("{Shift+" + reported + "}", pair[0])
+                            self.assert_commit("{Lock+" + reported + "}{Lock+Shift+"
+                                               + reported + "}", pair)
+                    self.assert_commit("du{Down}{Lock+" + key + "}", "𒌅ŋ")
+            finally:
+                self.user = previous
+
     def test_shift_keys(self):
         for key, expected in [("C", "š"), ("<", "ṣ"), (">", "ṭ"), ("J", "ŋ"),
                               ("X", "ₓ"), ("Y", "y"), ('"', "ʾ"), ("@", "₂")]:
