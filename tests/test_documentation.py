@@ -125,7 +125,7 @@ class DocumentationTests(unittest.TestCase):
         for name in READMES:
             text = (ROOT / name).read_text(encoding="utf-8")
             with self.subTest(name=name):
-                for code in ("ca3", ",a", ".up", "yal2", "ja", "'a", "emexgir2", "duxv1"):
+                for code in ("ca3", ",a", ".up", "jal2", "ya", "dijir", "'a", "emexgir2", "duxv1"):
                     row = next(line for line in text.splitlines()
                                if line.startswith(f"| `{code}` |"))
                     self.assertEqual(row.strip("| ").split("|")[-1].strip(" `"), first[code])
@@ -138,7 +138,11 @@ class DocumentationTests(unittest.TestCase):
             with self.subTest(name=name):
                 body = (ROOT / name).read_text(encoding="utf-8")
                 self.assertIn("`Caps Lock`", body)
-                self.assertIn("| `c , . h y o` | `š ṣ ṭ ḫ ŋ ś` | `Š Ṣ Ṭ Ḫ Ŋ Ś` |", body)
+                self.assertIn("| `c , . h j o y` | `š ṣ ṭ ḫ ŋ ś y` | `Š Ṣ Ṭ Ḫ Ŋ Ś Y` |", body)
+                for key, output in (("Shift+J", "ŋ"), ("Shift+Y", "y")):
+                    self.assertIn(f"{key} | {output} |", body.replace("`", ""))
+                for code in ("ya", "ye", "yi", "yu"):
+                    self.assertIn(f"`{code}`", body)
                 for code, glyph in VOWELS.items():
                     self.assertIn(f"`{code}` → {glyph}", body)
                 for sample in ("Shift+-", "Shift+6", "₁₂₃₄₅₆₇₈₉₀", "b_itum", "c^u"):

@@ -6,7 +6,8 @@
 𒈬𒋼𒅕𒁴 `enmerkar`; 𒈬 **𒂗𒈨𒅕𒃸** 𒌑𒆗𒆷𒈬𒌑.
 𒋛𒀉𒊏𒄠𒊭𒌑𒉡𒌓𒆷𒉺𒁴𒊭<br>
 [`Enmerkar`](https://github.com/eggrobin/Enmerkar#layout)𒊭<br>
-`US QWERTŊ`𒇷𒆠.`Shift`𒍝𒁀𒀜𒈠𒀉𒋫𒁴𒊭`Latin`𒋗𒌅𒌨.
+`US QWERTŊ`𒇷𒆠. [`Oracc`](https://oracc.museum.upenn.edu/osl/signlist/) · `j` → `ŋ`, `y` → `y`.<br>
+`Shift`𒍝𒁀𒀜𒈠𒀉𒋫𒁴𒊭`Latin`𒋗𒌅𒌨.
 𒋼𒅕𒌓𒀭𒉌𒌓𒄿𒈾𒀸𒊑𒅎𒊭𒉌𒅎𒊭𒅗𒉆𒋼𒇷𒂊. 𒋼𒅕𒌈𒅆𒄿𒅆𒅁𒊒𒌝𒊭𒆷𒉺𒁴𒊭𒄿𒈾𒊏𒈠𒉌𒋗𒅋𒆷𒆪𒌌𒅆𒄿.
 
 𒁾𒊭𒀉𒋫𒁴𒅇𒈬𒅆𒈾𒅖𒌅𒂗𒈨𒅕𒃸`𒀭𒄑𒉈𒂵𒈩`𒇷𒆠.𒈬𒊭𒉡𒌈𒅖𒌅`OGSL (Oracc Global Sign List)`𒇷𒄣𒌑.
@@ -79,7 +80,7 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 | --- | --- | --- | --- |
 | `c` | `š` | `,` | `ṣ` |
 | `.` | `ṭ` | `h` | `ḫ` |
-| `y` | `ŋ` | `'` | `ʾ` |
+| `j` | `ŋ` | `'` | `ʾ` |
 | `o` | `ś` | `x` | `ₓ` |
 
 𒄿𒈾[`Oracc`](https://oracc.museum.upenn.edu/osl/signlist/)`4`𒈬𒊭𒉡𒌈𒊭𒊭𒁕𒊑<br>
@@ -96,7 +97,9 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 `giszmasz`→𒀣.𒄿𒈾`lamassu`,`ss`𒆠𒈠𒉺𒈾.𒉿𒅈𒆠𒀉𒋫𒁴𒊭𒈬𒂵𒄠𒊑𒅎`RIME`𒀉𒋫𒁴𒊭𒊑𒌍𒈬𒌑𒆗𒇴.𒋳𒈠𒊭𒁕𒊏<br>
 𒄠𒌅𒊭𒀭𒈾,𒀉𒋫𒌈𒀭𒉌𒀀𒌈𒊭𒈾𒀀.
 
-`j`𒆠𒈠𒉺𒈾.`d`,`m`𒇻𒌑`f`𒋗𒌅𒌨𒈠`Space`𒇻𒁍𒌓.`d`→ 𒀭,`m`→ 𒁹,`f`→ 𒊩.
+`dijir` → `diŋir` → 𒀭. `ya`, `ye`, `yi`, `yu` → 𒉿. `ASCII` → `j`, `J`.
+
+`d`,`m`𒇻𒌑`f`𒋗𒌅𒌨𒈠`Space`𒇻𒁍𒌓.`d`→ 𒀭,`m`→ 𒁹,`f`→ 𒊩.
 
 `du`𒋗𒌅𒌨𒈠𒀉𒋫𒁴𒀀𒈬𒌨.𒋳𒈠𒈪𒈾𒁴𒋫𒊭𒀜𒁕𒅈,𒅆𒅁𒊒𒌝𒀉𒋫𒁴𒊭𒈪𒈾𒁴𒅆𒈾𒋾𒄿𒊭𒀀𒌑𒆗𒆷𒄠.𒉿𒅈𒆠𒄿𒀉𒁴𒈠𒄴𒊑𒁴𒊭𒈪𒉡𒁴𒊭𒉌𒌓𒊭𒁕𒊏<br>
 𒄠𒋼𒇷𒌑.𒀀𒈾𒆰𒇻𒊩,𒋳𒈠`du10`𒋫𒊭𒀜𒁕𒅈,𒀀𒁲`Space`𒋫𒆷𒀊𒉺𒌅`du₁₀`𒋫𒈠𒅈.𒄿𒈾𒁾𒀭𒉌𒅎𒀉𒋫𒁴𒊭𒄿𒈾𒆷𒉺𒀜<br>
@@ -110,9 +113,10 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 | `ca3` | `ša₃` | `𒊮` |
 | `,a` | `ṣa` | `𒍝` |
 | `.up` | `ṭup` | `𒁾` |
-| `yal2` | `ŋal₂` | `𒅅` |
+| `dijir` | `diŋir` | `𒀭` |
+| `jal2` | `ŋal₂` | `𒅅` |
 | `'a` | `ʾa` | `𒀪` |
-| `ja` | `ja` | `𒉿` |
+| `ya` | `ya` | `𒉿` |
 | `emexgir2` | `emeₓgir₂` | `𒅨` |
 | `duxv1` | `duₓv1` | `𒄸` |
 
@@ -148,10 +152,10 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 | --- | --- | --- | --- |
 | `Shift+C` | `š` | `Shift+,` | `ṣ` |
 | `Shift+.` | `ṭ` | `Shift+H` | `ḫ` |
-| `Shift+Y` | `ŋ` | `Shift+O` | `ś` |
+| `Shift+J` | `ŋ` | `Shift+O` | `ś` |
 | `Shift+'` | `ʾ` | `Shift+X` | `ₓ` |
 | `Shift+2` | `₂` | `Shift+0` | `₀` |
-| `Shift+A` | `a` | `Shift+J` | `j` |
+| `Shift+A` | `a` | `Shift+Y` | `y` |
 
 `carrum`𒋗𒌅𒌨𒈠`Space`𒇻𒁍𒌓.𒈗𒋼𒇷𒅅𒆠.`Shift`𒍝𒁀𒀜𒈠𒀀𒁲𒈬𒌅𒂵𒄠𒈠𒊒𒆷𒌅𒈠𒀸𒊬.`carrum`→<br>
 `šarrum`·`ku3sig17`→`ku₃sig₁₇`.`Space`𒌌𒋫𒄩𒀸𒊭𒄴.
@@ -168,7 +172,7 @@ OGSL_XML_URL = "https://raw.githubusercontent.com/oracc/coredata/master/sign/ogs
 
 | 𒀉𒋫𒌈𒊭𒆷𒉺𒁴 | `Caps Lock` | `Caps Lock` 𒅇 `Shift` |
 | --- | --- | --- |
-| `c , . h y o` | `š ṣ ṭ ḫ ŋ ś` | `Š Ṣ Ṭ Ḫ Ŋ Ś` |
+| `c , . h j o y` | `š ṣ ṭ ḫ ŋ ś y` | `Š Ṣ Ṭ Ḫ Ŋ Ś Y` |
 
 `carrum`𒋗𒌅𒌨𒈠`šarrum`𒀀𒈬𒌨.𒋳𒈠𒄿𒈾𒆷𒉺𒀜`c`𒈠`Shift`𒋫𒍝𒀊𒁀𒀜,`Šarrum`𒋫𒈠𒅈.𒋳𒈠𒀀𒁲𒈬𒌅𒂵𒄠<br>
 𒈠𒊒`Shift`𒆷𒌅𒈠𒀸𒊬,`ŠARRUM`𒋫𒈠𒅈.

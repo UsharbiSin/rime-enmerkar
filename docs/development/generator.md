@@ -58,7 +58,10 @@ It checks the bytes before replacing a stale cache. An explicit
 The first 47 characters of the layout, ignoring whitespace and the byte
 order mark, correspond to the unshifted keys of a US keyboard in row order.
 The build verifies this layout against `tools/keyboard.py` before translating
-each composition into its physical keys. The table parser rejects duplicate
+each composition into its physical keys. The locked layout remains unchanged.
+`ORACC_LAYOUT` assigns ŋ to the US J key and y to the Y key. The source
+composition table writes the glide as j, so `KEYS` indexes that value under
+source j and maps it to the Y key. The table parser rejects duplicate
 compositions, unknown keys and invalid outputs. The only non-cuneiform
 output in the composition table is the zero-width space on `/`.
 
@@ -74,8 +77,8 @@ collisions before supplemental readings are added.
 The pinned tables use ś initially or at the end of a reading before its
 index or variant. The display rules restrict `ss` to these positions so
 that `lamassu` and `dussa2` retain both s characters. Recheck the rules
-when refreshing either source. Enmerkar keeps `f` as a determinative,
-`v` for variants, `j` for j and `y` for ŋ.
+when refreshing either source. The RIME scheme uses `f` for the female
+determinative, `v` for variants, `j` for ŋ and `y` for y.
 
 ### Reading sources
 
@@ -86,7 +89,10 @@ Nested `form` readings remain separate. A sign omitted from this XML pass
 can still have an independent entry in Enmerkar.
 
 The builder normalizes case and combining marks. It folds vowel length
-and accents, maps `h` to ḫ and `y` to j, and retains the slash in fractions.
+and accents, maps `h` to ḫ, normalizes OGSL y to the source spelling j before
+key conversion, and retains the slash in fractions. Thus both sources yield
+`ya` for the glide followed by a and `ja2` for ŋa₂. The two keys are distinct
+throughout lookup, preedit, comments and direct typing.
 For lookup it omits punctuation such as the hyphens separating components.
 Readings containing `@` or `~` modifiers are excluded from this pass.
 The keyboard uses `x` for ₓ. Pure integer and fraction readings can also
@@ -102,7 +108,7 @@ separately and excludes the zero-width space from the sign count.
 
 ### Direct transliteration
 
-`SHIFT_DIRECT` pairs the shifted US keys with their QWERTŊ characters.
+`SHIFT_DIRECT` pairs the shifted US keys with their `ORACC_LAYOUT` characters.
 `CAPS_DIRECT` supplies the capital letters. `VOWELS` maps each mark
 (`_` or `^`) and one of `aeiouAEIOU` to a single precomposed character.
 The report counts all direct outputs separately from composition codes.

@@ -12,8 +12,9 @@ python3 -m tools.build_dictionary --check
 
 The dictionary is generated from the files pinned in `data/enmerkar.lock.json`
 and `data/ogsl.lock.json`. Edit the generator and regenerate the entries.
-Keep the primary codes aligned with the pinned US QWERTŊ layout. Add regression
-tests when changing extraction, normalization or version conversion.
+Verify the pinned US layout before applying the Oracc `j` → ŋ and `y` → y keys.
+Add regression tests for changes to keyboard mapping, extraction,
+normalization or version conversion.
 
 Do not include user dictionaries, learned frequencies, credentials or RIME
 runtime databases. Release archives contain portable source schemas, not
